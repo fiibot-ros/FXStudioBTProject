@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_robot_recover">
+    <include path="smt_workflow.xml"/>
+    <include path="smt_move_to_tranfer_area.xml"/>
+    <include path="smt_pick_reel.xml"/>
+    <include path="smt_scan_barcode.xml"/>
+    <include path="smt_put_reel_to_buffer.xml"/>
+    <include path="smt_move_to_rack.xml"/>
+    <include path="smt_put_reel_to_rack.xml"/>
+    <include path="smt_move_to_standby_area.xml"/>
+    <include path="smt_pick_reel_from_buffer.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_robot_recover">
+      <input_port name="json_output"></input_port>
+      <input_port name="robot_recover_resp"></input_port>
+      <input_port name="robot_recover_result"></input_port>
+      <input_port name="robot_recover_task_id"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_robot_recover">
+    <Sequence>
+      <Recv target="/ex/robot_recover" timeout="3600.0" response="{robot_recover_resp}"/>
+      <JsonGetString json="{robot_recover_resp}" path="/task_id" required="true" default="" value="{robot_recover_task_id}"/>
+      <Sequence>
+        <NavMoveRelative x="-0.30" y="0.0" theta="0.0" wait_time="0"/>
+        <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1.0" acc="0.3" planner_id="PTP" timeout="20.0" pos_check="true"/>
+        <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1.0" acc="0.3" planner_id="PTP" timeout="20.0" pos_check="true"/>
+      </Sequence>
+      <SetBlackboard output_key="{robot_recover_result}" value="Done"/>
+      <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{robot_recover_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{robot_recover_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{robot_recover_resp}"/>
+      <Send target="/fx/robot_recover" request="{robot_recover_resp}"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

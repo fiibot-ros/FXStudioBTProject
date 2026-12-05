@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="inbound_take_out_buffer_n3">
+    <include path="calulate_slot.xml"/>
+    <include path="subtree_scan_261107.xml"/>
+    <include path="inbound_put_to_buffer.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="inbound_take_out_buffer_n3">
+      <input_port name="slot_id_str"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="inbound_take_out_buffer_n3">
+    <Switch12 variable="{slot_id_str}" case_1="1" case_2="2" case_3="3" case_4="4" case_5="5" case_6="6" case_7="7" case_8="8" case_9="9" case_10="10" case_11="11" case_12="12">
+      <Sequence>
+        <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.6,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.8" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="3" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <GripperCmd side="right_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="41" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="143" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.05" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.03, 0.03" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="41" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="3" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.6,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.8" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="3" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <GripperCmd side="right_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="43" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="144" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="43" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="3" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.6,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="3" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <GripperCmd side="right_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="45" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="145" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.05" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="45" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="3" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.6,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.8" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="61" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="163" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="61" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="22" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.0, 0.0" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="6" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.6,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="63" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="164" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="63" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="22" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.0, 0.0" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="6" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="false" planner_id="PTP"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.6,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="65" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="165" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.08" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="65" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="22" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.0, 0.0" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="6" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <Sequence>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+        </Parallel>
+        <MoveJointContinueEx point_ids="16,17" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+        <GripperCmd side="right_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="37" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="31" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="133" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.05" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.03, 0.03" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="31" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointContinueEx point_ids="37,17,16" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true"/>
+      </Sequence>
+      <Sequence>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+        </Parallel>
+        <MoveJointContinueEx point_ids="16,17" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true"/>
+        <GripperCmd side="right_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="37" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="33" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="134" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="33" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointContinueEx point_ids="37,17,16" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+      </Sequence>
+      <Sequence>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="true" planner_id="PTP"/>
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+        </Parallel>
+        <MoveJointContinueEx point_ids="16,17" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+        <GripperCmd side="right_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="37" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="35" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="135" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.05" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="35" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointContinueEx point_ids="37,17,16" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true"/>
+      </Sequence>
+      <Sequence>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+        </Parallel>
+        <MoveJointContinueEx point_ids="25,29,59" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true"/>
+        <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="51" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="153" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="51" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointContinueEx point_ids="59,29,25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="22" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.0, 0.0" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,-0.35,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="6" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <Sequence>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+        </Parallel>
+        <MoveJointContinueEx point_ids="25,29,59" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true"/>
+        <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="53" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="154" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="53" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointContinueEx point_ids="59,29,25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="22" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.0, 0.0" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,-0.35,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="6" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <Sequence>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="false" planner_id="PTP"/>
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+        </Parallel>
+        <MoveJointContinueEx point_ids="25,29,59" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+        <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="55" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="155" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.08" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="55" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointContinueEx point_ids="59,29,25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="22" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="left_hand" positions="0.0, 0.0" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <Parallel success_threshold="2" failure_threshold="1">
+          <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,-0.35,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true" planner_id="PTP"/>
+        </Parallel>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="6" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+        <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+        <Wait msec="500"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="true" planner_id="PTP"/>
+      </Sequence>
+      <AlwaysFailure/>
+    </Switch12>
+  </BehaviorTree>
+</root>

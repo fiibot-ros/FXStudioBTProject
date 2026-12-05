@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="test_0929">
+  <TreeNodesModel>
+    <SubTree ID="test_0929">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="test_0929">
+    <Sequence>
+      <MoveJoints joints="jack_joint" positions="0.800" arm_group="waist" velocity_scaling="0.9" acc="0.1" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="81" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.022, 0.022" wait_time="0.5"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="15" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="14" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="9" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.3"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="2" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <Fallback>
+        <Sequence>
+          <MoveJointEx pt_id="8" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <GripperCmd side="right_hand" positions="0.022, 0.022" wait_time="0.5"/>
+          <Wait msec="1000"/>
+          <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="11" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5"/>
+          <Wait msec="1000"/>
+          <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+        </Sequence>
+      </Fallback>
+      <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="11" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.25" timeout="" pos_check="" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.022, 0.022" wait_time="0.5"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="37" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="31" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="32" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="31" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="37" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <NavMove id="1" wait_time="10000"/>
+      <MoveJointEx pt_id="19" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="18" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="16" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="17" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+      <GripperCmd side="right_hand" positions="0.022, 0.022" wait_time="0.5"/>
+      <Wait msec="500"/>
+      <MoveJointEx pt_id="16" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="18" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="19" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="83" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5"/>
+      <Wait msec="500"/>
+      <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <NavMove id="2" wait_time="10000"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

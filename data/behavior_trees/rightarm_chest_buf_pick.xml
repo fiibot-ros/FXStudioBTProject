@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="rightarm_chest_buf_pick">
+    <include path="calulate_slot.xml"/>
+    <include path="subtree_scan_261107.xml"/>
+    <include path="inbound_put_to_buffer.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="rightarm_chest_buf_pick">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="rightarm_chest_buf_pick">
+    <Sequence>
+      <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="20.0" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="6" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="20.0" pos_check="true" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.013, 0.013" velocity="0.5" effort="1.0" wait_time="0.1"/>
+      <MoveJointEx pt_id="2" yaml_file="points_vla_test.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5" velocity="0.5" effort="1.0"/>
+      <Wait msec="500"/>
+      <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="20.0" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="20.0" pos_check="" planner_id="PTP"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

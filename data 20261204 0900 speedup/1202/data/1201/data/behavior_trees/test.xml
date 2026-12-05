@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="test">
+  <TreeNodesModel>
+    <SubTree ID="test">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="test">
+    <Repeat num_cycles="-1">
+      <Sequence>  <!-- BT_EDITOR_HIDDEN
+          &#60;MoveToPoseEx pose=&#34;{point_4}&#34; arm_group=&#34;right_arm&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.05&#34; x_offset=&#34;0&#34; y_offset=&#34;0&#34; z_offset=&#34;0&#34; roll_offset=&#34;&#34; yaw_offset=&#34;&#34; pitch_offset=&#34;&#34; timeout=&#34;15&#34; pos_check=&#34;true&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+        <MoveJointEx pt_id="4" yaml_file="test.yaml" velocity_scaling="" acc="" timeout="" pos_check="true" planner_id="PTP"/>
+        <ReadPose pt_id="3" yaml_file="test.yaml" save_pose_name="point_3"/>
+        <!-- BT_EDITOR_HIDDEN
+          <MoveToPoseEx pose="{point_3}" arm_group="right_arm" velocity_scaling="1" acc="0.05" x_offset="0" y_offset="0" z_offset="0" roll_offset="" yaw_offset="" pitch_offset="" timeout="15" pos_check="true" __editor_hidden="true"/>
+        -->
+        <ReadPose pt_id="2" yaml_file="test.yaml" save_pose_name="point_2"/>
+        <!-- BT_EDITOR_HIDDEN
+          <MoveToPoseEx pose="{point_2}" arm_group="right_arm" velocity_scaling="1" acc="0.05" x_offset="0" y_offset="0" z_offset="0" roll_offset="" yaw_offset="" pitch_offset="" timeout="15" pos_check="true" __editor_hidden="true"/>
+        -->
+        <ReadPose pt_id="1" yaml_file="test.yaml" save_pose_name="point_1"/>
+        <ReadPose pt_id="4" yaml_file="test.yaml" save_pose_name="point_4"/>
+        <!-- BT_EDITOR_HIDDEN
+          <MoveToPoseEx pose="{point_1}" arm_group="right_arm" velocity_scaling="1" acc="0.05" x_offset="0" y_offset="0" z_offset="0" roll_offset="" yaw_offset="" pitch_offset="" timeout="15" pos_check="true" __editor_hidden="true"/>
+        -->
+        <MoveToPoseContinueEx pose="{point_3};{point_2};{point_3};{point_4}" arm_group="right_arm" x_offset="0;0;0;0" y_offset="0;0;0;0" z_offset="0;0;0;0" roll="0;0;0;0" pitch="0;0;0;0" yaw="0;0;0;0" blend_radius="0.001;0;0.001;0" plannerId="LIN" velocity_scaling="0.2" acc="0.05" allowed_planning_time="10" timeout="60"/>
+        <!-- BT_EDITOR_HIDDEN
+          <Wait msec="2000" __editor_hidden="true"/>
+        -->
+        <!-- BT_EDITOR_HIDDEN
+          <MoveToPoseEx pose="{point_2}" arm_group="right_arm" velocity_scaling="1" acc="0.05" x_offset="0" y_offset="0" z_offset="0" roll_offset="" yaw_offset="" pitch_offset="" timeout="15" pos_check="true" __editor_hidden="true"/>
+        -->
+        <!-- BT_EDITOR_HIDDEN
+          <MoveToPoseEx pose="{point_3}" arm_group="right_arm" velocity_scaling="1" acc="0.05" x_offset="0" y_offset="0" z_offset="0" roll_offset="" yaw_offset="" pitch_offset="" timeout="15" pos_check="true" __editor_hidden="true"/>
+        -->
+        <!-- BT_EDITOR_HIDDEN
+          <MoveToPoseEx pose="{point_4}" arm_group="right_arm" velocity_scaling="1" acc="0.05" x_offset="0" y_offset="0" z_offset="0" roll_offset="" yaw_offset="" pitch_offset="" timeout="15" pos_check="true" __editor_hidden="true"/>
+        -->
+      </Sequence>
+    </Repeat>
+  </BehaviorTree>
+</root>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="subtree_scan_261107">
+  <TreeNodesModel>
+    <SubTree ID="subtree_scan_261107">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="subtree_scan_261107">
+    <Sequence>
+      <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+      <MoveJointEx pt_id="9" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.3"/>
+      <Wait msec="1000"/>
+      <Parallel success_threshold="2" failure_threshold="1">
+        <MoveJoints joints="waist_pitch_joint" positions="-0.35" arm_group="waist" velocity_scaling="1.0" acc="0.5" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+      </Parallel>
+      <MoveJointEx pt_id="2" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+      <IfThenElse>  <!-- BT_EDITOR_HIDDEN
+          &#60;SenLon SN=&#34;{barcode}&#34; usb_number=&#34;0&#34; timeout=&#34;2.0&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+        <!-- BT_EDITOR_HIDDEN
+          <SenLon SN="{barcode}" usb_number="0" timeout="2.0" __editor_hidden="true"/>
+        -->
+        <AlwaysSuccess/>
+        <Sequence>  <!-- BT_EDITOR_HIDDEN
+            &#60;SenLon SN=&#34;{barcode}&#34; usb_number=&#34;0&#34; timeout=&#34;2.0&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+          <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+          <MoveJointEx pt_id="8" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+          <GripperCmd side="right_hand" positions="0.029, 0.029" wait_time="0.5"/>
+          <Wait msec="1000"/>
+          <Parallel success_threshold="2" failure_threshold="1">
+            <MoveJoints joints="waist_pitch_joint" positions="0.0" arm_group="waist" velocity_scaling="1.0" acc="0.5" timeout="" pos_check="true"/>
+            <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+          </Parallel>
+          <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+          <MoveJointEx pt_id="11" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+          <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5"/>
+          <Wait msec="1000"/>
+          <Parallel success_threshold="2" failure_threshold="1">
+            <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="" planner_id="PTP"/>
+            <MoveJoints joints="waist_pitch_joint" positions="-0.35" arm_group="waist" velocity_scaling="1.0" acc="0.5" timeout="" pos_check="true"/>
+          </Parallel>
+          <!-- BT_EDITOR_HIDDEN
+            <SenLon SN="{barcode}" usb_number="0" timeout="2.0" __editor_hidden="true"/>
+          -->
+          <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="2" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+        </Sequence>
+      </IfThenElse>
+      <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.4" timeout="" pos_check="true" planner_id="PTP"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

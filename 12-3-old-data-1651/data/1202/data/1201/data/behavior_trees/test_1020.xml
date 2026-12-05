@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="test_1020">
+  <TreeNodesModel>
+    <SubTree ID="test_1020">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="test_1020">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;Sequence __editor_hidden=&#34;true&#34;&#62;
+          &#60;MoveJointEx pt_id=&#34;4&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;11&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.25&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;GripperCmd side=&#34;right_hand&#34; positions=&#34;0.016, 0.016&#34; wait_time=&#34;0.5&#34;/&#62;
+          &#60;Wait msec=&#34;1000&#34;/&#62;
+          &#60;IsaacAttach robot_path=&#34;/World/fiibot_w2_fx&#34; arm=&#34;right&#34; object_path=&#34;/World/reals_07&#34; tcp_path=&#34;&#34; timeout=&#34;5&#34; retry_interval=&#34;0.5&#34; command_id=&#34;{isaac_command_id}&#34; result=&#34;{isaac_result}&#34; message=&#34;{isaac_message}&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;12&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;21&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;47&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;41&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;42&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;GripperCmd side=&#34;right_hand&#34; positions=&#34;0.00, 0.00&#34; wait_time=&#34;0.5&#34;/&#62;
+          &#60;Wait msec=&#34;1000&#34;/&#62;
+          &#60;IsaacDetach robot_path=&#34;/World/fiibot_w2_fx&#34; arm=&#34;right&#34; object_path=&#34;/World/reals_07&#34; follow_path=&#34;&#34; timeout=&#34;5&#34; retry_interval=&#34;0.5&#34; command_id=&#34;{isaac_command_id}&#34; result=&#34;{isaac_result}&#34; message=&#34;{isaac_message}&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;41&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;47&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;21&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;20&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;Wait msec=&#34;1000&#34;/&#62;
+          &#60;IsaacAttach robot_path=&#34;/World/fiibot_w2_fx&#34; arm=&#34;right&#34; object_path=&#34;/World/reals_07&#34; tcp_path=&#34;&#34; timeout=&#34;5&#34; retry_interval=&#34;0.5&#34; command_id=&#34;{isaac_command_id}&#34; result=&#34;{isaac_result}&#34; message=&#34;{isaac_message}&#34;/&#62;
+          &#60;NavMove id=&#34;1&#34; wait_time=&#34;10000&#34;/&#62;
+          &#60;Wait msec=&#34;5000&#34;/&#62;
+          &#60;IsaacDetach robot_path=&#34;/World/fiibot_w2_fx&#34; arm=&#34;right&#34; object_path=&#34;/World/reals_07&#34; follow_path=&#34;&#34; timeout=&#34;5&#34; retry_interval=&#34;0.5&#34; command_id=&#34;{isaac_command_id}&#34; result=&#34;{isaac_result}&#34; message=&#34;{isaac_message}&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;21&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;47&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;41&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;42&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;GripperCmd side=&#34;right_hand&#34; positions=&#34;0.016, 0.016&#34; wait_time=&#34;0.5&#34;/&#62;
+          &#60;Wait msec=&#34;500&#34;/&#62;
+          &#60;IsaacAttach robot_path=&#34;/World/fiibot_w2_fx&#34; arm=&#34;right&#34; object_path=&#34;/World/reals_07&#34; tcp_path=&#34;&#34; timeout=&#34;5&#34; retry_interval=&#34;0.5&#34; command_id=&#34;{isaac_command_id}&#34; result=&#34;{isaac_result}&#34; message=&#34;{isaac_message}&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;41&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;47&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;5&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;21&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;21&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;22&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;23&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;24&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;25&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;GripperCmd side=&#34;right_hand&#34; positions=&#34;0.00, 0.00&#34; wait_time=&#34;0.5&#34;/&#62;
+          &#60;Wait msec=&#34;500&#34;/&#62;
+          &#60;IsaacDetach robot_path=&#34;/World/fiibot_w2_fx&#34; arm=&#34;right&#34; object_path=&#34;/World/reals_07&#34; follow_path=&#34;&#34; timeout=&#34;5&#34; retry_interval=&#34;0.5&#34; command_id=&#34;{isaac_command_id}&#34; result=&#34;{isaac_result}&#34; message=&#34;{isaac_message}&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;21&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;MoveJointEx pt_id=&#34;20&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; planner_id=&#34;PTP&#34; timeout=&#34;&#34; pos_check=&#34;&#34;/&#62;
+          &#60;NavMove id=&#34;4&#34; wait_time=&#34;10000&#34;/&#62;
+        &#60;/Sequence&#62; -->
+      <MoveJoints joints="jack_joint" positions="0.600" arm_group="waist" velocity_scaling="0.9" acc="0.1" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <BBWriteInt value="10" out="{station_id}"/>
+      <BBWriteInt value="0" out="{tray_id}"/>
+      <BBWriteInt value="-1" out="{buffer_id}"/>
+      <ForLoop start="1" end="12" step="1" counter="{loop_count}">  <!-- BT_EDITOR_HIDDEN
+          &#38;#38;#38;#38;#60;Sequence __editor_hidden=&#38;#38;#38;#38;#34;true&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;MoveJointEx pt_id=&#38;#38;#38;#38;#34;4&#38;#38;#38;#38;#34; yaml_file=&#38;#38;#38;#38;#34;points_1014.yaml&#38;#38;#38;#38;#34; velocity_scaling=&#38;#38;#38;#38;#34;1&#38;#38;#38;#38;#34; acc=&#38;#38;#38;#38;#34;0.1&#38;#38;#38;#38;#34; timeout=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; pos_check=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; planner_id=&#38;#38;#38;#38;#34;PTP&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;MoveJointEx pt_id=&#38;#38;#38;#38;#34;11&#38;#38;#38;#38;#34; yaml_file=&#38;#38;#38;#38;#34;points_1014.yaml&#38;#38;#38;#38;#34; velocity_scaling=&#38;#38;#38;#38;#34;1&#38;#38;#38;#38;#34; acc=&#38;#38;#38;#38;#34;0.25&#38;#38;#38;#38;#34; timeout=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; pos_check=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; planner_id=&#38;#38;#38;#38;#34;PTP&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;GripperCmd side=&#38;#38;#38;#38;#34;right_hand&#38;#38;#38;#38;#34; positions=&#38;#38;#38;#38;#34;0.016, 0.016&#38;#38;#38;#38;#34; wait_time=&#38;#38;#38;#38;#34;0.5&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;Wait msec=&#38;#38;#38;#38;#34;1000&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;IsaacAttach robot_path=&#38;#38;#38;#38;#34;/World/fiibot_w2_fx&#38;#38;#38;#38;#34; arm=&#38;#38;#38;#38;#34;right&#38;#38;#38;#38;#34; object_path=&#38;#38;#38;#38;#34;/World/reals_07&#38;#38;#38;#38;#34; tcp_path=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; timeout=&#38;#38;#38;#38;#34;5&#38;#38;#38;#38;#34; retry_interval=&#38;#38;#38;#38;#34;0.5&#38;#38;#38;#38;#34; command_id=&#38;#38;#38;#38;#34;{isaac_command_id}&#38;#38;#38;#38;#34; result=&#38;#38;#38;#38;#34;{isaac_result}&#38;#38;#38;#38;#34; message=&#38;#38;#38;#38;#34;{isaac_message}&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;MoveJointEx pt_id=&#38;#38;#38;#38;#34;12&#38;#38;#38;#38;#34; yaml_file=&#38;#38;#38;#38;#34;points_1014.yaml&#38;#38;#38;#38;#34; velocity_scaling=&#38;#38;#38;#38;#34;1&#38;#38;#38;#38;#34; acc=&#38;#38;#38;#38;#34;0.1&#38;#38;#38;#38;#34; timeout=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; pos_check=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; planner_id=&#38;#38;#38;#38;#34;PTP&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;MoveJointEx pt_id=&#38;#38;#38;#38;#34;21&#38;#38;#38;#38;#34; yaml_file=&#38;#38;#38;#38;#34;points_1014.yaml&#38;#38;#38;#38;#34; velocity_scaling=&#38;#38;#38;#38;#34;1&#38;#38;#38;#38;#34; acc=&#38;#38;#38;#38;#34;0.1&#38;#38;#38;#38;#34; timeout=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; pos_check=&#38;#38;#38;#38;#34;&#38;#38;#38;#38;#34; planner_id=&#38;#38;#38;#38;#34;PTP&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;BBWriteInt value=&#38;#38;#38;#38;#34;0&#38;#38;#38;#38;#34; out=&#38;#38;#38;#38;#34;{pick_place}&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;CounterNode var_name=&#38;#38;#38;#38;#34;buffer_id&#38;#38;#38;#38;#34; initial=&#38;#38;#38;#38;#34;0&#38;#38;#38;#38;#34; step=&#38;#38;#38;#38;#34;1&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+            &#38;#38;#38;#38;#60;SubTree ID=&#38;#38;#38;#38;#34;SMT_Buffer_Action&#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#62;
+          &#38;#38;#38;#38;#60;/Sequence&#38;#38;#38;#38;#62; -->
+        <CounterNode var_name="station_id" initial="10" step="1"/>
+        <NavMove id="{station_id}" wait_time="10000"/>
+        <Wait msec="1000"/>
+        <Sequence>
+          <MoveJoints joints="jack_joint" positions="0.600" arm_group="waist" velocity_scaling="0.9" acc="0.1" timeout="" pos_check="true"/>
+          <CounterNode var_name="tray_id" initial="0" step="1"/>
+          <FormatNumber number="{tray_id}" prefix="/World/reals_" width="2" output="{reals_path}" suffix=""/>
+          <MoveJointEx pt_id="13" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="14" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="15" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <GripperCmd side="right_hand" positions="0.016, 0.016" wait_time="0.5"/>
+          <Wait msec="1000"/>
+          <IsaacAttach robot_path="/World/fiibot_w2_fx" arm="right" object_path="{reals_path}" tcp_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+          <Wait msec="1000"/>
+          <MoveJointEx pt_id="14" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="13" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <NavMove id="4" wait_time="10000"/>
+        </Sequence>
+        <Sequence>
+          <Sequence>
+            <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+            <MoveJointEx pt_id="9" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+            <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.3"/>
+            <Wait msec="1000"/>
+            <IsaacDetach robot_path="/World/fiibot_w2_fx" arm="right" object_path="{reals_path}" follow_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+            <MoveJointEx pt_id="26" yaml_file="points_1014.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+            <Wait msec="1000"/>
+          </Sequence>
+          <Fallback>
+            <Sequence>
+              <MoveJointEx pt_id="8" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <GripperCmd side="right_hand" positions="0.016, 0.016" wait_time="0.5"/>
+              <Wait msec="1000"/>
+              <IsaacAttach robot_path="/World/fiibot_w2_fx" arm="right" object_path="{reals_path}" tcp_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+              <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJointEx pt_id="11" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5"/>
+              <Wait msec="1000"/>
+              <IsaacDetach robot_path="/World/fiibot_w2_fx" arm="right" object_path="{reals_path}" follow_path="/World/fiibot_w2_fx/fiibot_w2_v1_dh_v3/base_link" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+              <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+            </Sequence>
+          </Fallback>
+        </Sequence>
+        <Sequence>
+          <IfThenElse>
+            <Fallback>
+              <CheckShelvesLevel shelves_level="{tray_id}" expected_level="1"/>
+              <CheckShelvesLevel shelves_level="{tray_id}" expected_level="2"/>
+              <CheckShelvesLevel shelves_level="{tray_id}" expected_level="3"/>
+              <CheckShelvesLevel shelves_level="{tray_id}" expected_level="4"/>
+              <CheckShelvesLevel shelves_level="{tray_id}" expected_level="5"/>
+              <CheckShelvesLevel shelves_level="{tray_id}" expected_level="6"/>
+            </Fallback>
+            <Sequence name="tray_pick_right_1_to_6">
+              <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJointEx pt_id="11" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.25" timeout="" pos_check="" planner_id="PTP"/>
+              <GripperCmd side="right_hand" positions="0.016, 0.016" wait_time="0.5"/>
+              <Wait msec="1000"/>
+              <IsaacAttach robot_path="/World/fiibot_w2_fx" arm="right" object_path="{reals_path}" tcp_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+              <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+            </Sequence>
+            <Sequence name="tray_pick_left_7_to_12">  <!-- Fill all four left-arm point IDs before running trays 7-12; point 0 is not taught. -->
+              <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJointEx pt_id="72" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJointEx pt_id="71" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.25" timeout="" pos_check="" planner_id="PTP"/>
+              <GripperCmd side="left_hand" positions="0.016, 0.016" wait_time="0.5"/>
+              <Wait msec="1000"/>
+              <IsaacAttach robot_path="/World/fiibot_w2_fx" arm="left" object_path="{reals_path}" tcp_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+              <MoveJointEx pt_id="72" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+            </Sequence>
+          </IfThenElse>
+          <BBWriteInt value="0" out="{pick_place}"/>
+          <CounterNode var_name="buffer_id" initial="-1" step="1"/>
+          <IntToString input="{buffer_id}" output="{buffer_id_str}"/>
+          <IntToString input="{pick_place}" output="{pick_place_str}"/>
+          <SubTreePlus ID="SMT_Buffer_Action" buffer_id_str="{buffer_id_str}" pick_place_str="{pick_place_str}" tray_id="{tray_id}"/>
+        </Sequence>
+      </ForLoop>
+      <!-- BT_EDITOR_HIDDEN
+        <Sequence __editor_hidden="true">
+          <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="11" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.25" timeout="" pos_check="" planner_id="PTP"/>
+          <GripperCmd side="right_hand" positions="0.016, 0.016" wait_time="0.5"/>
+          <Wait msec="1000"/>
+          <IsaacAttach robot_path="/World/fiibot_w2_fx" arm="right" object_path="/World/reals_07" tcp_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+          <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="47" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="41" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="42" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5"/>
+          <Wait msec="1000"/>
+          <IsaacDetach robot_path="/World/fiibot_w2_fx" arm="right" object_path="/World/reals_07" follow_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+          <MoveJointEx pt_id="41" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="47" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <Wait msec="1000"/>
+          <IsaacAttach robot_path="/World/fiibot_w2_fx" arm="right" object_path="/World/reals_07" tcp_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+          <NavMove id="1" wait_time="10000"/>
+          <Wait msec="5000"/>
+          <IsaacDetach robot_path="/World/fiibot_w2_fx" arm="right" object_path="/World/reals_07" follow_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+          <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="47" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="41" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="42" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+          <GripperCmd side="right_hand" positions="0.016, 0.016" wait_time="0.5"/>
+          <Wait msec="500"/>
+          <IsaacAttach robot_path="/World/fiibot_w2_fx" arm="right" object_path="/World/reals_07" tcp_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+          <MoveJointEx pt_id="41" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="47" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="22" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="23" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+          <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5"/>
+          <Wait msec="500"/>
+          <IsaacDetach robot_path="/World/fiibot_w2_fx" arm="right" object_path="/World/reals_07" follow_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}"/>
+          <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+          <NavMove id="4" wait_time="10000"/>
+        </Sequence>
+      -->
+    </Sequence>
+  </BehaviorTree>
+</root>

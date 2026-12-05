@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="test_vla_place">
+  <TreeNodesModel>
+    <SubTree ID="test_vla_place">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="test_vla_place">
+    <Sequence>
+      <vlaExecute policy_host="127.0.0.1" policy_port="5556" policy_api_token="" instruction="put the white plate into the slot above the blue light" results_dir="" max_timesteps="15000000" open_loop_horizon="10" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_confidence_threshold="0.9" stage_confirmation_frames="2" stage_reset_delay="10.0" arm_mode="right" command_route="controller" timeout="60.0"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

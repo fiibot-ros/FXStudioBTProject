@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_pick_reel">
+    <include path="smt_workflow.xml"/>
+    <include path="smt_move_to_tranfer_area.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_pick_reel">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_pick_reel">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;IfThenElse __editor_hidden=&#34;true&#34;&#62;
+          &#60;vlaExecute policy_host=&#34;127.0.0.1&#34; policy_port=&#34;5555&#34; instruction=&#34;pick the reel from the slot corresponding to the blue light&#34; open_loop_horizon=&#34;15&#34; stage_confidence_threshold=&#34;0.89&#34; stage_confirmation_frames=&#34;1&#34; policy_api_token=&#34;&#34; results_dir=&#34;&#34; max_timesteps=&#34;15000000&#34; mode=&#34;non-fusion&#34; buffer_horizon=&#34;3&#34; fusion_horizon=&#34;3&#34; debug=&#34;false&#34; verbose_log=&#34;false&#34; initial_stage=&#34;0&#34; stage_max=&#34;5&#34; stage_reset_delay=&#34;10.0&#34; command_route=&#34;controller&#34; timeout=&#34;30.0&#34; arm_mode=&#34;right&#34; offset=&#34;-0.0055&#34;/&#62;
+          &#60;Sequence __editor_comment=&#34;%E9%80%9A%E8%A8%8A&#34;&#62;
+            &#60;SetBlackboard output_key=&#34;pick_ok&#34; value=&#34;true&#34;/&#62;
+            &#60;JsonBuild fields=&#34;[{&#38;#34;key&#38;#34;:&#38;#34;task_id&#38;#34;,&#38;#34;input_port&#38;#34;:&#38;#34;{pick_reel_task_id}&#38;#34;,&#38;#34;type&#38;#34;:&#38;#34;string&#38;#34;},{&#38;#34;key&#38;#34;:&#38;#34;pick_ok&#38;#34;,&#38;#34;input_port&#38;#34;:&#38;#34;{pick_ok}&#38;#34;,&#38;#34;type&#38;#34;:&#38;#34;string&#38;#34;}]&#34; json=&#34;{pick_reel_resp}&#34;/&#62;
+            &#60;Send target=&#34;/fx/pick_reel&#34; request=&#34;{pick_reel_resp}&#34;/&#62;
+          &#60;/Sequence&#62;
+          &#60;Sequence __editor_comment=&#34;%E9%80%9A%E8%A8%8A&#34;&#62;
+            &#60;SetBlackboard output_key=&#34;pick_ok&#34; value=&#34;false&#34;/&#62;
+            &#60;JsonBuild fields=&#34;[{&#38;#34;key&#38;#34;:&#38;#34;task_id&#38;#34;,&#38;#34;input_port&#38;#34;:&#38;#34;{pick_reel_task_id}&#38;#34;,&#38;#34;type&#38;#34;:&#38;#34;string&#38;#34;},{&#38;#34;key&#38;#34;:&#38;#34;pick_ok&#38;#34;,&#38;#34;input_port&#38;#34;:&#38;#34;{pick_ok}&#38;#34;,&#38;#34;type&#38;#34;:&#38;#34;string&#38;#34;}]&#34; json=&#34;{pick_reel_resp}&#34;/&#62;
+            &#60;Send target=&#34;/fx/pick_reel&#34; request=&#34;{pick_reel_resp}&#34;/&#62;
+            &#60;AlwaysFailure/&#62;
+          &#60;/Sequence&#62;
+        &#60;/IfThenElse&#62; -->
+      <!-- BT_EDITOR_HIDDEN
+        <Sequence __editor_comment="%E9%80%9A%E8%A8%8A" __editor_hidden="true">
+          <Recv target="/ex/pick_reel" timeout="3600" response="{pick_reel_recv}"/>
+          <JsonGetString json="{pick_reel_recv}" path="/task_id" required="true" default="" value="{pick_reel_task_id}" output_type="string"/>
+          <JsonGetString json="{pick_reel_recv}" path="/x" required="true" default="" value="{x}" output_type="string"/>
+          <JsonGetString json="{pick_reel_recv}" path="/y" required="true" default="" value="{y}" output_type="string"/>
+          <JsonGetString json="{pick_reel_recv}" path="/theta" required="true" default="" value="{theta}" output_type="string"/>
+          <JsonGetString json="{pick_reel_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}" output_type="string"/>
+          <JsonGetString json="{pick_reel_recv}" path="/rack_type" required="true" default="" value="{rack_type}" output_type="string"/>
+        </Sequence>
+      -->
+      <SetBlackboard output_key="rack_type" value="fixed"/>
+      <SetBlackboard output_key="rack_layer" value="3"/>
+      <Switch2 variable="{rack_type}" case_1="fixed" case_2="moved">
+        <Switch6 variable="{rack_layer}" case_1="1" case_2="2" case_3="3" case_4="4" case_5="5" case_6="6">
+          <Sequence>
+            <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.58429,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.2" timeout="" pos_check="true"/>
+          </Sequence>
+          <Sequence>
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.90429,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+              <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+            </Parallel>
+          </Sequence>
+          <Sequence>
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.65529,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+              <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+            </Parallel>
+            <Sequence>
+              <Wait msec="1200"/>
+              <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+              <GripperCmd side="right_hand" positions=" 0.01525,  0.01525" wait_time="0.1" velocity="0.5" effort="1.0"/>
+              <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+              <MoveJointEx pt_id="121" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+              <Wait msec="1000"/>
+              <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+              <Wait msec="1000"/>
+              <MoveJointEx pt_id="121" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" planner_id="PTP" timeout="" pos_check="false"/>
+            </Sequence>
+          </Sequence>
+          <Sequence>
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.40629,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+              <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+            </Parallel>
+          </Sequence>
+          <Sequence>
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.15629,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+              <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+            </Parallel>
+          </Sequence>
+          <Sequence>
+            <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.15629,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          </Sequence>
+          <AlwaysFailure/>
+        </Switch6>
+        <Switch5 variable="{rack_layer}" case_1="1" case_2="2" case_3="3" case_4="4" case_5="5">
+          <Sequence>
+            <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.38629,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          </Sequence>
+          <Sequence>
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.70629,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+              <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+            </Parallel>
+          </Sequence>
+          <Sequence>  <!-- BT_EDITOR_HIDDEN
+              &#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#60;MoveJoints joints=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;jack_joint,waist_pitch_joint,waist_yaw_joint&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; positions=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;0.45729,-0.08722916169969855,0.00012&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; arm_group=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;waist&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; velocity_scaling=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;0.9&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; acc=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;0.2&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; timeout=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; pos_check=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;true&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; __editor_hidden=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;true&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#62; -->
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.65529,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+              <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+            </Parallel>
+            <Sequence>
+              <Wait msec="1500"/>
+              <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+              <GripperCmd side="right_hand" positions=" 0.01525,  0.01525" wait_time="0.1" velocity="0.5" effort="1.0"/>
+              <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+              <MoveJointEx pt_id="121" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+              <Wait msec="1500"/>
+              <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+              <Wait msec="1000"/>
+              <MoveJointEx pt_id="121" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" planner_id="PTP" timeout="" pos_check="false"/>
+            </Sequence>
+          </Sequence>
+          <Sequence>
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.20829,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+              <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="1" acc="0.9" timeout="" pos_check="true"/>
+            </Parallel>
+          </Sequence>
+          <Sequence>
+            <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.20829,-0.08722916169969855,0.00012" arm_group="waist" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+          </Sequence>
+          <AlwaysFailure/>
+        </Switch5>
+        <AlwaysFailure/>
+      </Switch2>
+      <!-- BT_EDITOR_HIDDEN
+        <DataTransform input="{rack_column}" output="{rack_column}" target_type="string" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <MoveBaseToPose target_x="{x}" target_y="{y}" target_theta="{theta}" position_tolerance="0.01" angle_tolerance="0.008" minimum_translation="0.0001" minimum_rotation="0.02" max_retry="5" action_timeout="10" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <IfThenElse __editor_hidden="true">
+          <vlaExecute policy_host="127.0.0.1" policy_port="5555" instruction="pick the reel from the slot corresponding to the blue light" open_loop_horizon="15" stage_confidence_threshold="0.89" stage_confirmation_frames="1" policy_api_token="" results_dir="" max_timesteps="15000000" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_reset_delay="10.0" command_route="controller" timeout="30.0" arm_mode="right" offset="-0.0055"/>
+          <Sequence __editor_comment="%E9%80%9A%E8%A8%8A">
+            <SetBlackboard output_key="pick_ok" value="true"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{pick_reel_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;pick_ok&#34;,&#34;input_port&#34;:&#34;{pick_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{pick_reel_resp}"/>
+            <Send target="/fx/pick_reel" request="{pick_reel_resp}"/>
+          </Sequence>
+          <Sequence __editor_comment="%E9%80%9A%E8%A8%8A">
+            <SetBlackboard output_key="pick_ok" value="false"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{pick_reel_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;pick_ok&#34;,&#34;input_port&#34;:&#34;{pick_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{pick_reel_resp}"/>
+            <Send target="/fx/pick_reel" request="{pick_reel_resp}"/>
+            <AlwaysFailure/>
+          </Sequence>
+        </IfThenElse>
+      -->
+    </Sequence>
+  </BehaviorTree>
+</root>

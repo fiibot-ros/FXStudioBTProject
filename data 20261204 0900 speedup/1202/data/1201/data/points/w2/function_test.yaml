@@ -1,0 +1,31 @@
+robot_model: w2
+points:
+- group: right_arm
+  comment: ''
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  - 0.0
+  ee_pose:
+    position:
+      x: 0.173644600008959
+      y: -0.9535012765466693
+      z: 0.724528615200613
+    orientation:
+      x: 0.7071067811519628
+      y: 3.896050977761682e-06
+      z: -6.49336105240631e-06
+      w: 0.7071067811805847
+  point_id: 1

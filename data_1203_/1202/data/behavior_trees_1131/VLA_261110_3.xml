@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="VLA_261110_3">
+  <TreeNodesModel>
+    <SubTree ID="VLA_261110_3">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="VLA_261110_3">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;NavMove id=&#34;10003&#34; wait_time=&#34;10000&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <Wait msec="3000"/>
+      <GripperCmd side="right_hand" positions=" 0.01525,  0.01525" wait_time="0.1"/>
+      <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.39679,-0.0872,-0.0" arm_group="waist" velocity_scaling="0.9" acc="0.2" timeout="" pos_check="true"/>
+      <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="0.9" acc="0.05" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="125" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" planner_id="PTP" timeout="" pos_check="true"/>
+      <Wait msec="3000"/>
+      <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <Wait msec="3000"/>
+      <MoveJointEx pt_id="125" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" planner_id="PTP" timeout="" pos_check="false"/>
+      <!-- BT_EDITOR_HIDDEN
+        <NavMove id="10002" wait_time="10000" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <vlaExecute policy_host="127.0.0.1" policy_port="5555" instruction="pick the reel from the slot corresponding to the blue light" open_loop_horizon="8" stage_confidence_threshold="0.89" stage_confirmation_frames="1" policy_api_token="" results_dir="" max_timesteps="15000000" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_reset_delay="10.0" command_route="direct" timeout="60.0" __editor_hidden="true"/>
+      -->
+      <Wait msec="1000"/>
+      <!-- BT_EDITOR_HIDDEN
+        <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <NavMove id="10003" wait_time="10000" __editor_hidden="true"/>
+      -->
+    </Sequence>
+  </BehaviorTree>
+</root>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="111">
+  <TreeNodesModel>
+    <SubTree ID="111">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="111">
+    <Sequence>
+      <MoveJointEx pt_id="1" yaml_file="points655.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="2" yaml_file="points655.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+    </Sequence>
+  </BehaviorTree>
+</root>

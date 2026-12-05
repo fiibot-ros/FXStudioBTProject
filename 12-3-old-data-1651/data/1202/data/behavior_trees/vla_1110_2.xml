@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="vla_1110_2">
+  <TreeNodesModel>
+    <SubTree ID="vla_1110_2">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="vla_1110_2">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;DualArmImpedanceConfigCmd mode=&#34;1&#34; left_joint_stiffness=&#34;12,12,12,8,4,4,4&#34; left_joint_damping=&#34;1,1,1,1,1,1,1&#34; right_joint_stiffness=&#34;12,12,12,8,4,4,4&#34; right_joint_damping=&#34;1,1,1,1,1,1,1&#34; left_cartesian_stiffness=&#34;2000,2000,2000,100,100,100&#34; left_cartesian_damping=&#34;0.1,0.1,0.1,0.1,0.1,0.1&#34; right_cartesian_stiffness=&#34;2000,2000,2000,100,100,100&#34; right_cartesian_damping=&#34;0.1,0.1,0.1,0.1,0.1,0.1&#34; left_mass=&#34;0&#34; right_mass=&#34;0&#34; left_com=&#34;0,0,0&#34; right_com=&#34;0,0,0&#34; wait_time=&#34;0.1&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <GripperCmd side="right_hand" positions="0.03, 0.03" wait_time="0.1"/>
+      <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <Wait msec="2000"/>
+      <MoveJointEx pt_id="123" yaml_file="points_1014.yaml" velocity_scaling="1" acc="points_1014.yaml" planner_id="PTP" timeout="" pos_check=""/>
+      <Wait msec="2000"/>
+      <!-- BT_EDITOR_HIDDEN
+        <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1" __editor_hidden="true"/>
+      -->
+      <Wait msec="2000"/>
+      <MoveJointEx pt_id="123" yaml_file="points_1014.yaml" velocity_scaling="1" acc="points_1014.yaml" planner_id="PTP" timeout="" pos_check=""/>
+    </Sequence>
+  </BehaviorTree>
+</root>

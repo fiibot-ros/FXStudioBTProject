@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_main_loop_motion">
+    <include path="smt_workflow.xml"/>
+    <include path="smt_move_to_tranfer_area.xml"/>
+    <include path="smt_pick_reel.xml"/>
+    <include path="smt_scan_barcode_odd.xml"/>
+    <include path="smt_scan_barcode_even.xml"/>
+    <include path="inbound_put_to_buffer_even.xml"/>
+    <include path="inbound_take_out_buffer_n3.xml"/>
+    <include path="smt_put_reel_to_rack.xml"/>
+    <include path="smt_move_to_rack.xml"/>
+    <include path="smt_move_to_standby_area.xml"/>
+    <include path="smt_robot_recover.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_main_loop_motion">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_main_loop_motion">
+    <Sequence>
+      <Sequence>  <!-- BT_EDITOR_HIDDEN
+            &#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#60;SubTreePlus ID=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;smt_robot_recover&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; json_output=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;{json_output}&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; robot_recover_resp=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;{robot_recover_resp}&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; robot_recover_result=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;{robot_recover_result}&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; robot_recover_task_id=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;{robot_recover_task_id}&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; __editor_hidden=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;true&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#38;#62; -->
+        <ForLoop start="1" end="12" step="1" counter="{counter}">
+          <Arithmetic a="{counter}" b="2" operation="/" result="{counter_half}"/>
+          <Arithmetic a="{counter_half}" b="2" operation="*" result="{counter_divisible_part}"/>
+          <Arithmetic a="{counter}" b="{counter_divisible_part}" operation="-" result="{counter_remainder}"/>
+          <DataTransform input="{counter_remainder}" output="{counter_remainder_str}" target_type="string"/>
+          <IfThenElse name="取料奇偶分流">
+            <StrCompare str1="{counter_remainder_str}" str2="1"/>
+            <Sequence name="奇數動作">
+              <SubTreePlus ID="smt_pick_reel" pick_reel_recv="{pick_reel_recv}" pick_reel_resp="{pick_reel_resp}" pick_reel_task_id="{pick_reel_task_id}" theta="{transfer_theta}" x="{transfer_x}" y="{transfer_y}"/>
+              <SubTreePlus ID="smt_scan_barcode_odd" scan_barcode_recv="{scan_barcode_recv}" scan_barcode_resp="{scan_barcode_resp}" scan_barcode_task_id="{scan_barcode_task_id}" barcode="{barcode}"/>
+            </Sequence>
+            <Sequence name="偶數動作">
+              <SubTreePlus ID="smt_pick_reel" pick_reel_recv="{pick_reel_recv}" pick_reel_resp="{pick_reel_resp}" pick_reel_task_id="{pick_reel_task_id}" theta="{transfer_theta}" x="{transfer_x}" y="{transfer_y}"/>
+              <SubTreePlus ID="smt_scan_barcode_even" scan_barcode_recv="{scan_barcode_recv}" scan_barcode_resp="{scan_barcode_resp}" scan_barcode_task_id="{scan_barcode_task_id}" barcode="{barcode}"/>
+              <DataTransform input="{counter}" output="{pair_slot_id_str}" target_type="string"/>
+              <SubTreePlus ID="inbound_put_to_buffer_even" slot_id_str="{pair_slot_id_str}"/>
+            </Sequence>
+          </IfThenElse>
+        </ForLoop>
+        <ForLoop name="從 buffer 取料並放回料架" start="1" end="12" step="1" counter="{return_slot_id}">
+          <DataTransform input="{return_slot_id}" output="{return_slot_id_str}" target_type="string"/>
+          <SubTreePlus ID="inbound_take_out_buffer_n3" slot_id_str="{return_slot_id_str}"/>
+          <SubTreePlus ID="smt_put_reel_to_rack" put_reel_to_rack_recv="{put_reel_to_rack_recv}" put_reel_to_rack_resp="{put_reel_to_rack_resp}" put_reel_to_rack_task_id="{put_reel_to_rack_task_id}" theta="{rack_theta}" x="{rack_x}" y="{rack_y}"/>
+          <Sequence name="放入料架槽位">  <!-- BT_EDITOR_HIDDEN
+              &#60;vlaExecute policy_host=&#34;127.0.0.1&#34; policy_port=&#34;5556&#34; policy_api_token=&#34;&#34; instruction=&#34;put the white plate into the slot above the blue light&#34; results_dir=&#34;&#34; max_timesteps=&#34;15000000&#34; open_loop_horizon=&#34;10&#34; mode=&#34;non-fusion&#34; buffer_horizon=&#34;3&#34; fusion_horizon=&#34;3&#34; debug=&#34;false&#34; verbose_log=&#34;false&#34; initial_stage=&#34;0&#34; stage_max=&#34;5&#34; stage_confidence_threshold=&#34;0.89&#34; stage_confirmation_frames=&#34;1&#34; stage_reset_delay=&#34;10.0&#34; arm_mode=&#34;right&#34; command_route=&#34;controller&#34; timeout=&#34;30.0&#34; offset=&#34;-0.007&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+            <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.330" arm_group="head" velocity_scaling="0.9" acc="0.9" timeout="" pos_check="true"/>
+            <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="" planner_id="PTP"/>
+            <MoveJointEx pt_id="123" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="" planner_id="PTP"/>
+            <Wait msec="1500"/>
+            <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0.6" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+            <MoveJointEx pt_id="123" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="" planner_id="PTP"/>
+            <!-- BT_EDITOR_HIDDEN
+              <vlaExecute policy_host="127.0.0.1" policy_port="5556" policy_api_token="" instruction="put the white plate into the slot above the blue light" results_dir="" max_timesteps="15000000" open_loop_horizon="10" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_confidence_threshold="0.89" stage_confirmation_frames="1" stage_reset_delay="10.0" arm_mode="right" command_route="controller" timeout="30.0" offset="-0.007" __editor_hidden="true"/>
+            -->
+            <GripperCmd side="right_hand" positions="0.0, 0.0" wait_time="0.1" velocity="0.5" effort="1.0"/>
+            <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+            <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="" planner_id="PTP"/>
+            <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.9" timeout="" pos_check="" planner_id="PTP"/>
+          </Sequence>
+        </ForLoop>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="test_1002">
+  <TreeNodesModel>
+    <SubTree ID="test_1002">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="test_1002">
+    <Sequence>
+      <!-- BT_EDITOR_HIDDEN
+        <MoveJoints joints="jack_joint" positions="0.600" arm_group="waist" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" __editor_hidden="true"/>
+      -->
+      <GripperCmd side="right_hand" positions="0.024, 0.024" wait_time="0.5"/>
+      <GripperCmd side="left_hand" positions="0.02, 0.02" wait_time="0.5"/>
+      <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#38;#60;MoveJointEx pt_id=&#38;#34;10&#38;#34; yaml_file=&#38;#34;points_1002.yaml&#38;#34; velocity_scaling=&#38;#34;1&#38;#34; acc=&#38;#34;0.3&#38;#34; planner_id=&#38;#34;PTP&#38;#34; timeout=&#38;#34;&#38;#34; pos_check=&#38;#34;&#38;#34; __editor_hidden=&#38;#34;true&#38;#34;/&#38;#62; -->
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.6" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="47" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="41" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="42" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="41" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="47" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.6" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="47" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="43" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="44" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="43" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="47" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.6" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="47" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="45" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="46" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="45" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="47" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.8" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="37" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="31" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="32" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="31" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="37" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.8" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="37" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="33" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="34" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="33" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="37" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.8" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="37" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="35" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="36" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="35" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="37" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="21" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.8" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="59" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="53" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="54" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="53" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="59" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.8" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="59" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="55" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="56" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="55" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="59" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.8" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="59" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="57" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="58" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="57" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="59" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.6" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="69" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="63" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="64" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="63" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="69" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.6" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="69" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="65" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="66" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="65" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="69" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+      <Sequence>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJoints joints="jack_joint" positions="0.6" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="69" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="67" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="68" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <Wait msec="1000"/>
+        <MoveJointEx pt_id="67" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="69" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+        <MoveJointEx pt_id="51" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>

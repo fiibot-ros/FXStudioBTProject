@@ -1,0 +1,218 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_pick_reel",
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 0,
+      "xml": "<DataTransform input=\"{rack_column}\" output=\"{rack_column}\" target_type=\"string\" __editor_hidden=\"true\" __editor_uuid=\"330d479e-2fca-4ae4-92e4-c2673af100d2\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 2,
+      "xml": "<SetBlackboard output_key=\"{rack_type}\" value=\"fixed\" __editor_hidden=\"true\" __editor_uuid=\"59fdc3dc-2830-46c9-a5d9-56ef1cbdbaea\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 3,
+      "xml": "<SetBlackboard output_key=\"{rack_layer}\" value=\"2\" __editor_hidden=\"true\" __editor_uuid=\"6c1fad64-3ebd-44c8-a7b5-aecdfbb51223\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 5,
+      "xml": "<DataTransform input=\"{rack_column}\" output=\"{rack_column}\" target_type=\"string\" __editor_hidden=\"true\" __editor_uuid=\"11196c0c-8be2-47cd-aa0c-4ce00040b4b5\"/>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "d0faefa1-9f23-4fb6-bf6e-4d2a99c59ed2",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "301cc8ba-f52b-4506-af5f-a113fe2e67e4",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "2e0790e3-3149-4a43-aeba-2df322204266",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "60f6eabb-2805-4eaf-b13e-6219b44a221e",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "uuid": "79498d9d-ebc5-444f-9892-467dfda7a0a1",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        3
+      ],
+      "uuid": "aee0ff17-cb12-425d-bca7-66cf28245145",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        4
+      ],
+      "uuid": "397d8f93-e537-4567-be58-f6a719643b5e",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        5
+      ],
+      "uuid": "c5912a63-405a-4762-afca-1d8f701191de",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        6
+      ],
+      "uuid": "da698133-d272-42b4-a116-30dea354e16c",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        7
+      ],
+      "uuid": "433b3348-ee92-43bb-a03a-a86ca3af0285",
+      "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "80303229-ebcc-4f7f-a4f0-4e154c548b0d",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "a9985284-178a-44b9-90f5-ba98e653b782",
+      "type": "MoveBaseToPose"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "c2e30181-1256-45d3-9c61-ceb444c4aa04",
+      "type": "IfThenElse"
+    },
+    {
+      "path": [
+        3,
+        0
+      ],
+      "uuid": "a247c293-61be-411a-b3a1-ef76bd6b8582",
+      "type": "vlaExecute"
+    },
+    {
+      "path": [
+        3,
+        1
+      ],
+      "uuid": "c939adf2-a065-4088-88e0-eee6e47bf3c0",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        3,
+        1,
+        0
+      ],
+      "uuid": "c1b98ad6-be0b-4979-9889-98e7da277bae",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        3,
+        1,
+        1
+      ],
+      "uuid": "ac71600a-e22e-4e80-9703-e82f978bc4dd",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        3,
+        1,
+        2
+      ],
+      "uuid": "3ab23682-6a60-4b69-a834-1c5b0f62a04c",
+      "type": "Send"
+    },
+    {
+      "path": [
+        3,
+        2
+      ],
+      "uuid": "cd3c5220-76fe-479c-a497-d873bfedc15b",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        3,
+        2,
+        0
+      ],
+      "uuid": "1ca30e23-235c-4ed7-915d-22fdb87b416a",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        3,
+        2,
+        1
+      ],
+      "uuid": "1b7097f3-7d47-4bcb-a558-d676d3e58291",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        3,
+        2,
+        2
+      ],
+      "uuid": "16380875-6072-4c32-ab1b-3d4e2beaa8bc",
+      "type": "Send"
+    },
+    {
+      "path": [
+        3,
+        2,
+        3
+      ],
+      "uuid": "affe14b2-09cf-4ccd-a67d-99c3688b6cb0",
+      "type": "AlwaysFailure"
+    }
+  ],
+  "source": "smt_pick_reel.xml",
+  "sourceDigest": "sha256:18c24513786170b49395a8cd0cc71967e209fc284e685268e568a09c2379aefd"
+}

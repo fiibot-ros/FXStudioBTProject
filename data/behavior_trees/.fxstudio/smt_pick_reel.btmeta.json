@@ -20,6 +20,11 @@
     },
     {
       "parentPath": [],
+      "order": 4,
+      "xml": "<MoveBaseToPose target_x=\"{x}\" target_y=\"{y}\" target_theta=\"{theta}\" position_tolerance=\"0.01\" angle_tolerance=\"0.008\" minimum_translation=\"0.0001\" minimum_rotation=\"0.02\" max_retry=\"1\" action_timeout=\"10\" __editor_hidden=\"true\" __editor_uuid=\"905033c4-ef3a-4044-a576-989ac73bdf98\"/>"
+    },
+    {
+      "parentPath": [],
       "order": 5,
       "xml": "<DataTransform input=\"{rack_column}\" output=\"{rack_column}\" target_type=\"string\" __editor_hidden=\"true\" __editor_uuid=\"616219b2-d368-413c-8dab-907f896e4936\"/>"
     },
@@ -46,15 +51,8 @@
       ],
       "uuid": "844aee81-ff2a-4c5f-86b9-3a8a47df6855",
       "type": "SubTreePlus"
-    },
-    {
-      "path": [
-        1
-      ],
-      "uuid": "905033c4-ef3a-4044-a576-989ac73bdf98",
-      "type": "MoveBaseToPose"
     }
   ],
   "source": "smt_pick_reel.xml",
-  "sourceDigest": "sha256:f77fc51738a693a02add82b1158ce92c1ec06b1c0926bc0de9fc0a1ce1cb5138"
+  "sourceDigest": "sha256:6a5f281af6559e9e8d7189946a80030db7f8ec62b356ccfa134b683354959993"
 }

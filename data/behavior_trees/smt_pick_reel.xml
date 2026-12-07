@@ -8,7 +8,6 @@
   <BehaviorTree ID="smt_pick_reel">
     <Sequence>
       <SubTreePlus ID="vla_initial_pose_pick" rack_layer="{rack_layer}" rack_type="{rack_type}"/>
-      <MoveBaseToPose target_x="{x}" target_y="{y}" target_theta="{theta}" position_tolerance="0.01" angle_tolerance="0.008" minimum_translation="0.0001" minimum_rotation="0.02" max_retry="1" action_timeout="10"/>
     </Sequence>
   </BehaviorTree>
 </root>

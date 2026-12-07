@@ -8,8 +8,8 @@
   </TreeNodesModel>
   <BehaviorTree ID="vla_initial_pose_place">
     <Sequence>
-      <SetBlackboard output_key="{rack_type}" value="fixed"/>
-      <SetBlackboard output_key="{rack_layer}" value="3"/>
+      <SetBlackboard output_key="rack_type" value="fixed"/>
+      <SetBlackboard output_key="rack_layer" value="3"/>
       <Switch2 variable="{rack_type}" case_1="fixed" case_2="moved">
         <Sequence>
           <SetBlackboard output_key="waist_pose_file" value="home_pose_007_waist_fix.yaml"/>

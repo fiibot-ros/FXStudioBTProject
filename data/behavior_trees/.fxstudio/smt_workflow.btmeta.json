@@ -1,0 +1,533 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_workflow",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "7bf53648-f8d4-4ca1-af84-b0454d10b55a",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "5a561f5e-57ab-4097-acb2-213662017755",
+      "type": "Repeat"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "ce0ed8f2-0bbc-4339-98e9-81f065fcf2ed",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "80059d9b-49c3-4c05-959e-415dcdad80fc",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "uuid": "6eb118e6-e375-493d-9049-a8e1f363cf3d",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "uuid": "414652d6-d9b2-473f-92f7-6571dfb72c06",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "uuid": "327f2ba0-ed6b-4fc5-a20a-dbb5ab809123",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "uuid": "76e2df38-cd9d-4ae6-831e-755f7e5c8118",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "uuid": "862404ec-312b-4fa3-9076-1037a61373a4",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "uuid": "fa16c567-7dbf-4a88-bb81-6914025e1368",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "uuid": "094ffc20-b5c0-4266-b98e-7a42aca05065",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "uuid": "91d243d8-b652-409d-a651-c33cf4e9e482",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "uuid": "21a57913-78e6-4d4e-a8d2-41d3b333bd1f",
+      "type": "Send"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1
+      ],
+      "uuid": "81eb94de-0ade-4e0b-a16d-2d5a04d9a33a",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "uuid": "32858178-191d-4165-a40a-040254445ce3",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "uuid": "d1be7e61-fb21-4388-b369-f0bf384f1d23",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "uuid": "116366ac-5529-4944-a860-b64b9ebfd1f5",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "uuid": "f2978902-0e39-428a-a234-774f46af21d7",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "uuid": "612724c1-34da-4346-a455-60363906c940",
+      "type": "Send"
+    },
+    {
+      "path": [
+        0,
+        0,
+        2
+      ],
+      "uuid": "8658c143-6bda-4b40-bbfb-d394184c4d4c",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "uuid": "e2500181-0bbb-4188-be08-920ee06e5a6e",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "uuid": "87f697a6-29ef-4bc0-aa6e-2844e51216a8",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "uuid": "350e9b1a-09f8-47f7-8bd8-3c471dc922f7",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "uuid": "4d68a40a-1ea6-4ff3-bd0d-e25da870e88c",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "uuid": "c16dcc8a-86b9-436d-8534-e455becbc353",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        0,
+        0,
+        2,
+        5
+      ],
+      "uuid": "bc833342-c01d-4a89-af47-ac0ecb7126b2",
+      "type": "Send"
+    },
+    {
+      "path": [
+        0,
+        0,
+        3
+      ],
+      "uuid": "ba295039-6710-4fbe-bb1a-6a22770233b2",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "uuid": "a9243190-220f-4ca6-a1cb-3c902f9e3376",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "uuid": "1b6087a5-da8a-4f9f-ae67-aa51a4e61c92",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        3,
+        2
+      ],
+      "uuid": "18d391db-33ab-4083-b563-11d0cb1f5c71",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "uuid": "5dffe191-9606-46e6-9c79-e0165a856568",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        0,
+        0,
+        3,
+        4
+      ],
+      "uuid": "f8514b2d-a030-446f-946d-5da0eb4c6304",
+      "type": "Send"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4
+      ],
+      "uuid": "de967635-f774-4c73-86d4-fe0676989a82",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "uuid": "64836f78-0017-4a84-b97f-083550987f30",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "uuid": "c8e97061-db34-4045-a26c-9c09837dfafa",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "uuid": "82972c76-8442-401a-be2a-f8ca5860bd15",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        3
+      ],
+      "uuid": "17ec7b4d-759b-4665-924a-558be9860bca",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        4
+      ],
+      "uuid": "2b5bb12a-502a-4014-bbaf-5df2b8dbe7a7",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        5
+      ],
+      "uuid": "a310ce4e-0297-4f9a-a674-46af933da36b",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        6
+      ],
+      "uuid": "1c280184-3499-4ea0-a8de-068406cfd429",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        7
+      ],
+      "uuid": "279f4ace-5d63-4e9f-b052-693798913606",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        0,
+        0,
+        4,
+        8
+      ],
+      "uuid": "1bcd7407-4676-4318-a850-9a11bcee6f03",
+      "type": "Send"
+    },
+    {
+      "path": [
+        0,
+        0,
+        5
+      ],
+      "uuid": "594f5421-7584-47ce-9d9b-9a935b4b8288",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0,
+        5,
+        0
+      ],
+      "uuid": "a62a6031-640d-453f-acd4-3a55b84f3e8e",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        0,
+        5,
+        1
+      ],
+      "uuid": "1ef426b2-f031-4a35-a5c5-b5322a4b9a10",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        5,
+        2
+      ],
+      "uuid": "3fb2eb9d-3af1-465c-b3a0-85ece307c671",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        0,
+        0,
+        5,
+        3
+      ],
+      "uuid": "d33abe3d-aa00-4a27-b87e-fdbcc618c319",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        0,
+        0,
+        5,
+        4
+      ],
+      "uuid": "7b61c8c9-38fd-4f37-a1d0-3c78fa1bd595",
+      "type": "Send"
+    },
+    {
+      "path": [
+        0,
+        0,
+        6
+      ],
+      "uuid": "05e905f3-bec7-49a8-b9d5-af8ff57f57dd",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "uuid": "686ef0df-efd4-4036-8b0a-b06f78b9c0e9",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        0,
+        6,
+        1
+      ],
+      "uuid": "95f9f512-354b-40fb-a45a-1b754c815104",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        0,
+        6,
+        2
+      ],
+      "uuid": "c0f47d57-afcb-4d71-b7bd-0326116a36b0",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        0,
+        0,
+        6,
+        3
+      ],
+      "uuid": "5d6e731f-c428-41cc-a527-a26e45701fa8",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        0,
+        0,
+        6,
+        4
+      ],
+      "uuid": "a5a707cb-9247-4dcb-87c6-708b9f73b962",
+      "type": "Send"
+    }
+  ],
+  "source": "smt_workflow.xml",
+  "sourceDigest": "sha256:38b505f17aaabd4a4bd23849751ad90b63ca19d0a27b930f058dd3078f9e9523"
+}

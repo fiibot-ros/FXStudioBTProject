@@ -1,0 +1,36 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "calulate_slot",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "8d8878fd-51db-4add-805f-1738ea674492",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "6461799a-8ebb-44d3-833f-ee260fc0b7a6",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "cdd7c453-df72-4782-8b93-a8fe1f82fc2d",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "734e4931-c47b-44b9-84d2-21e3c6e8519a",
+      "type": "Arithmetic"
+    }
+  ],
+  "source": "calulate_slot.xml",
+  "sourceDigest": "sha256:01ce4d376fbee82e945eceeac1ae637ee8942fd39224a71e54dd05d52448dc12"
+}

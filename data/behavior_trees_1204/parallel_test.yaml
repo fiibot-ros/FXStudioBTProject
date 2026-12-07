@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="parallel_test.yaml">
+  <TreeNodesModel>
+    <SubTree ID="parallel_test.yaml">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="parallel_test.yaml">
+    <Parallel success_threshold="2" failure_threshold="1">
+      <MoveJoints joints="jack_joint" positions="0.7" arm_group="waist" velocity_scaling="0.9" acc="" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="2" yaml_file="parallel_test.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+    </Parallel>
+  </BehaviorTree>
+</root>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_loop_motion">
+    <include path="smt_workflow.xml"/>
+    <include path="smt_move_to_tranfer_area.xml"/>
+    <include path="smt_pick_reel.xml"/>
+    <include path="smt_scan_barcode.xml"/>
+    <include path="smt_put_reel_to_buffer.xml"/>
+    <include path="smt_move_to_rack.xml"/>
+    <include path="smt_put_reel_to_rack.xml"/>
+    <include path="smt_move_to_standby_area.xml"/>
+    <include path="smt_pick_reel_from_buffer.xml"/>
+    <include path="smt_robot_recover.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_loop_motion">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_loop_motion">
+    <Repeat num_cycles="-1">
+      <Sequence>
+        <Sequence>  <!-- BT_EDITOR_HIDDEN
+            &#60;SetSlotState storage_name=&#34;buffer&#34; row=&#34;3&#34; col=&#34;1&#34; state=&#34;1&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+          <!-- BT_EDITOR_HIDDEN
+            <ClearStorage storage_name="buffer" __editor_hidden="true"/>
+          -->
+          <!-- BT_EDITOR_HIDDEN
+            <RemoveStorage storage_name="buffer" __editor_hidden="true"/>
+          -->
+          <AddStorage storage_name="buffer" rows="4" cols="3" state="empty"/>
+          <!-- BT_EDITOR_HIDDEN
+            <SetSlotState storage_name="buffer" row="4" col="3" state="1" __editor_hidden="true"/>
+          -->
+          <!-- BT_EDITOR_HIDDEN
+            <SetSlotState storage_name="buffer" row="3" col="2" state="1" __editor_hidden="true"/>
+          -->
+          <!-- BT_EDITOR_HIDDEN
+            <SetSlotState storage_name="buffer" row="3" col="1" state="1" __editor_hidden="true"/>
+          -->
+          <PrintStorage storage_name="buffer"/>
+        </Sequence>
+        <Repeat num_cycles="5000">
+          <RetryUntilSuccessful num_attempts="1000">
+            <Parallel success_threshold="1" failure_threshold="1">
+              <SubTreePlus ID="smt_move_to_tranfer_area" move_to_transfer_area_recv="{move_to_transfer_area_recv}" move_to_transfer_area_resp="{move_to_transfer_area_resp}" move_to_transfer_area_task_id="{move_to_transfer_area_task_id}" rack_layer="{rack_layer}" theta="{transfer_theta}" x="{transfer_x}" y="{transfer_y}"/>
+              <SubTreePlus ID="smt_pick_reel" pick_reel_recv="{pick_reel_recv}" pick_reel_resp="{pick_reel_resp}" pick_reel_task_id="{pick_reel_task_id}" theta="{transfer_theta}" x="{transfer_x}" y="{transfer_y}"/>
+              <SubTreePlus ID="smt_scan_barcode" scan_barcode_recv="{scan_barcode_recv}" scan_barcode_resp="{scan_barcode_resp}" scan_barcode_task_id="{scan_barcode_task_id}"/>
+              <SubTreePlus ID="smt_put_reel_to_buffer" put_reel_to_buffer_recv="{put_reel_to_buffer_recv}" put_reel_to_buffer_resp="{put_reel_to_buffer_resp}" put_reel_to_buffer_task_id="{put_reel_to_buffer_task_id}"/>
+              <SubTreePlus ID="smt_move_to_rack" move_to_rack_recv="{move_to_rack_recv}" move_to_rack_resp="{move_to_rack_resp}" move_to_rack_task_id="{move_to_rack_task_id}" rack_layer="{rack_layer}" theta="{rack_theta}" x="{rack_x}" y="{rack_y}"/>
+              <SubTreePlus ID="smt_pick_reel_from_buffer" put_reel_to_rack_recv="{put_reel_to_rack_recv}" put_reel_to_rack_task_id="{put_reel_to_rack_task_id}" slot_col="{slot_col}" slot_id="{slot_id}" slot_id_str="{slot_id_str}" slot_row="{slot_row}"/>
+              <SubTreePlus ID="smt_put_reel_to_rack" put_reel_to_rack_recv="{put_reel_to_rack_recv}" put_reel_to_rack_resp="{put_reel_to_rack_resp}" put_reel_to_rack_task_id="{put_reel_to_rack_task_id}" theta="{rack_theta}" x="{rack_x}" y="{rack_y}"/>
+              <SubTreePlus ID="smt_move_to_standby_area" move_to_standby_area_recv="{move_to_standby_area_recv}" move_to_standby_area_resp="{move_to_standby_area_resp}" move_to_standby_area_task_id="{move_to_standby_area_task_id}"/>
+              <SubTreePlus ID="smt_robot_recover" json_output="{json_output}" robot_recover_resp="{robot_recover_resp}" robot_recover_result="{robot_recover_result}" robot_recover_task_id="{robot_recover_task_id}"/>
+            </Parallel>
+          </RetryUntilSuccessful>
+        </Repeat>
+      </Sequence>
+    </Repeat>
+  </BehaviorTree>
+</root>

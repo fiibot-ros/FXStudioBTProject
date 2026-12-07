@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="vla_test">
+  <TreeNodesModel>
+    <SubTree ID="vla_test">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="vla_test">
+    <Repeat num_cycles="5000">
+      <Sequence>
+        <MoveJointEx pt_id="2" yaml_file="points_vla.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="1" yaml_file="points_vla.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check="true"/>
+        <vlaExecute policy_host="127.0.0.1" policy_port="5555" instruction="pick the reel from the slot corresponding to the blue light" open_loop_horizon="8" stage_confidence_threshold="0.89" stage_confirmation_frames="1"/>
+        <MoveJointEx pt_id="3" yaml_file="points_vla.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check="true"/>
+      </Sequence>
+    </Repeat>
+  </BehaviorTree>
+</root>

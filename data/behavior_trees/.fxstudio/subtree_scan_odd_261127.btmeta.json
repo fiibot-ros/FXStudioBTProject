@@ -1,0 +1,105 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "subtree_scan_odd_261127",
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 0,
+      "xml": "<IfThenElse __editor_comment=\"BT_EDITOR_HIDDEN%0A%20%20%20%20%20%20%20%20%20%20%3CSequence%20__editor_comment%3D%22BT_EDITOR_HIDDEN%250A%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%253CSenLon%2520SN%253D%2522%257Bbarcode%257D%2522%2520usb_number%253D%25220%2522%2520timeout%253D%25222.0%2522%2520__editor_hidden%253D%2522true%2522%252F%253E%22%20__editor_hidden%3D%22true%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%224%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%228%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.1%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CGripperCmd%20side%3D%22right_hand%22%20positions%3D%220.029%2C%200.029%22%20wait_time%3D%220.5%22%20velocity%3D%220.5%22%20effort%3D%221.0%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CWait%20msec%3D%221000%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CParallel%20success_threshold%3D%222%22%20failure_threshold%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJoints%20joints%3D%22waist_pitch_joint%22%20positions%3D%220.0%22%20arm_group%3D%22waist%22%20velocity_scaling%3D%221.0%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2210%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FParallel%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2212%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2211%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.1%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CGripperCmd%20side%3D%22right_hand%22%20positions%3D%220.00%2C%200.00%22%20wait_time%3D%220.5%22%20velocity%3D%220.5%22%20effort%3D%221.0%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CWait%20msec%3D%221000%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CParallel%20success_threshold%3D%222%22%20failure_threshold%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2212%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJoints%20joints%3D%22waist_pitch_joint%22%20positions%3D%22-0.35%22%20arm_group%3D%22waist%22%20velocity_scaling%3D%221.0%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FParallel%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CSenLon%20SN%3D%22%7Bbarcode%7D%22%20usb_number%3D%220%22%20timeout%3D%222.0%22%20__editor_hidden%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%224%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2210%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%222%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2FSequence%3E\" __editor_hidden=\"true\" __editor_uuid=\"c11d3209-8c0a-43ea-b058-e0059263742f\">\n  <SenLon SN=\"{barcode}\" usb_number=\"0\" timeout=\"2.0\" __editor_hidden=\"true\" __editor_uuid=\"14c32794-00b1-4f82-bb3f-93902fbd54a6\"/>\n  <AlwaysSuccess __editor_uuid=\"b9250ca0-55a1-41ca-b34c-2ed414f44937\"/>\n  <Sequence __editor_comment=\"BT_EDITOR_HIDDEN%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CSenLon%20SN%3D%22%7Bbarcode%7D%22%20usb_number%3D%220%22%20timeout%3D%222.0%22%20__editor_hidden%3D%22true%22%2F%3E\" __editor_uuid=\"5c3dbadc-dd69-4560-a6f5-eeb2c98a4d27\">\n    <MoveJointEx pt_id=\"4\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.5\" timeout=\"\" pos_check=\"true\" planner_id=\"PTP\" __editor_uuid=\"391527ec-d3ac-402a-88c5-55a959ec8ebd\"/>\n    <MoveJointEx pt_id=\"8\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.1\" timeout=\"\" pos_check=\"true\" planner_id=\"PTP\" __editor_uuid=\"ab04fc4f-fd6f-4978-b278-49e053208aaf\"/>\n    <GripperCmd side=\"right_hand\" positions=\"0.029, 0.029\" wait_time=\"0.5\" velocity=\"0.5\" effort=\"1.0\" __editor_uuid=\"b21dfb25-95da-43be-b264-1cc540549925\"/>\n    <Wait msec=\"1000\" __editor_uuid=\"44078b07-4127-4a4e-abe9-145ae44440e7\"/>\n    <Parallel success_threshold=\"2\" failure_threshold=\"1\" __editor_uuid=\"16572830-6747-4ff0-a5e9-4575251e747f\">\n      <MoveJoints joints=\"waist_pitch_joint\" positions=\"0.0\" arm_group=\"waist\" velocity_scaling=\"1.0\" acc=\"0.5\" timeout=\"\" pos_check=\"true\" __editor_uuid=\"e0aa1333-8c67-4452-a204-6bc49c78b8ca\"/>\n      <MoveJointEx pt_id=\"10\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.3\" timeout=\"\" pos_check=\"true\" planner_id=\"PTP\" __editor_uuid=\"20b8884f-ffcc-45fe-b122-5a453fa3cd9e\"/>\n    </Parallel>\n    <MoveJointEx pt_id=\"12\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.5\" timeout=\"\" pos_check=\"true\" planner_id=\"PTP\" __editor_uuid=\"65eb2826-d732-4672-aac1-d46f641e9b01\"/>\n    <MoveJointEx pt_id=\"11\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.1\" timeout=\"\" pos_check=\"true\" planner_id=\"PTP\" __editor_uuid=\"eca3e9e3-65a7-4e2f-abbe-4166c6fe76cf\"/>\n    <GripperCmd side=\"right_hand\" positions=\"0.00, 0.00\" wait_time=\"0.5\" velocity=\"0.5\" effort=\"1.0\" __editor_uuid=\"72aed77c-23db-4780-8978-9f1e8b515256\"/>\n    <Wait msec=\"1000\" __editor_uuid=\"0d0b46b9-2027-4a96-b669-7373564f91a1\"/>\n    <Parallel success_threshold=\"2\" failure_threshold=\"1\" __editor_uuid=\"f0819d95-3afd-4b89-9570-ec7a89374ace\">\n      <MoveJointEx pt_id=\"12\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.3\" timeout=\"\" pos_check=\"\" planner_id=\"PTP\" __editor_uuid=\"85531942-9821-460b-b900-631342ba0d96\"/>\n      <MoveJoints joints=\"waist_pitch_joint\" positions=\"-0.35\" arm_group=\"waist\" velocity_scaling=\"1.0\" acc=\"0.5\" timeout=\"\" pos_check=\"true\" __editor_uuid=\"1ec68150-4652-4ed0-b3ac-24b9d82833a9\"/>\n    </Parallel>\n    <SenLon SN=\"{barcode}\" usb_number=\"0\" timeout=\"2.0\" __editor_hidden=\"true\" __editor_uuid=\"40668e04-ac76-4c42-861b-537b6c811291\"/>\n    <MoveJointEx pt_id=\"4\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.5\" timeout=\"\" pos_check=\"\" planner_id=\"PTP\" __editor_uuid=\"03d357c8-425f-46aa-8a46-3ec2f4000af0\"/>\n    <MoveJointEx pt_id=\"10\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.3\" timeout=\"\" pos_check=\"\" planner_id=\"PTP\" __editor_uuid=\"676cf5f5-558d-4c6f-8f5a-9c60f778d1ba\"/>\n    <MoveJointEx pt_id=\"2\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.5\" timeout=\"\" pos_check=\"true\" planner_id=\"PTP\" __editor_uuid=\"4cdb0d19-e4f5-4b11-82d1-c87ca30a4a39\"/>\n  </Sequence>\n</IfThenElse>"
+    },
+    {
+      "parentPath": [],
+      "order": 9,
+      "xml": "<SenLon SN=\"{barcode}\" usb_number=\"0\" timeout=\"2.0\" __editor_hidden=\"true\" __editor_uuid=\"98a2bed9-da31-48de-8edd-0daef6380986\"/>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "5db50720-7ad7-4362-9880-53cc86e563ab",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "157e65d8-3329-4037-b505-63fdbdec23f9",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "e7434dad-d89d-4425-84ef-9d4eab6ade02",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "497528b7-9749-431e-8e0f-5667bd6cd9f6",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "64c482bd-1d92-4f7e-b4d4-57232613d145",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "082dbf25-58e7-4246-894d-298c46828696",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "1606dae8-9ac5-47bc-ac1a-e2ca6ea5947c",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "25ecd0fa-6950-484a-8546-b90c1022c6e2",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        6,
+        0
+      ],
+      "uuid": "c23c3d13-ae9b-4416-bf54-d9920faa1ff4",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        6,
+        1
+      ],
+      "uuid": "3bca0344-f6b5-4ae4-9e9b-2655bf2c7b43",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        7
+      ],
+      "uuid": "716d16fb-1953-4867-a415-2e2c3c120843",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        8
+      ],
+      "uuid": "97bae069-8d9e-409c-b43e-0ca3dff729cf",
+      "type": "MoveJointEx"
+    }
+  ],
+  "source": "subtree_scan_odd_261127.xml",
+  "sourceDigest": "sha256:a294b341c64c3e39a7fb1b5d5a58c82cfdcd9a5c74a35de310e93e916c67dea0"
+}

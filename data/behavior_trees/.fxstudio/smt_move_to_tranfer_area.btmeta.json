@@ -1,0 +1,93 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_move_to_tranfer_area",
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 0,
+      "xml": "<NavMove id=\"10003\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"52c3ec28-23e5-4398-a3be-c4dd0388c1f5\"/>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "56eeb8de-8d16-473d-83f8-217f69a52364",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "80865466-c117-4f16-9ae9-0e6fc47fe831",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "0b12f199-6f9a-4c68-82b8-823912249cbb",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "8c37dc4b-06d9-4cce-8d8a-0f3dc483ee50",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "uuid": "e31ef745-c8e9-4c6c-919a-a19093462b63",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        3
+      ],
+      "uuid": "4a021217-46a1-49e0-8d78-1eead49a0a03",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "1e2fc399-fea5-41a1-baf1-96caf4c1fed4",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        1,
+        0
+      ],
+      "uuid": "eb0672d5-f5d8-478f-9198-5f1a48015cf4",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        1,
+        1
+      ],
+      "uuid": "0189e1c5-9da6-4481-bac8-e886bf9ea294",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        1,
+        2
+      ],
+      "uuid": "e3864d24-736a-4545-8c61-85c16920a432",
+      "type": "Send"
+    }
+  ],
+  "source": "smt_move_to_tranfer_area.xml",
+  "sourceDigest": "sha256:e08618b80f91a1571209f4fd13c93d62de5f62a623b091b36de63fbbac699297"
+}

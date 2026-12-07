@@ -1,0 +1,88 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_pick_reel_from_buffer",
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 0,
+      "xml": "<Sequence __editor_hidden=\"true\" __editor_uuid=\"c3de4f60-f60e-49db-8caf-3d30e06ac3c4\">\n  <Wait msec=\"3000\" __editor_hidden=\"true\" __editor_uuid=\"f608d930-6e7e-4788-aeb2-ff722f93f2b1\"/>\n  <SetBlackboard output_key=\"buffer_pick_ok\" value=\"true\" __editor_uuid=\"d07ec869-55df-4538-8308-0f92eb412e81\"/>\n  <JsonBuild fields=\"[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{pick_reel_from_buffer_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;buffer_pick_ok&#34;,&#34;input_port&#34;:&#34;{buffer_pick_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]\" json=\"{pick_reel_from_buffer_resp}\" __editor_uuid=\"1caa4557-b550-4ffb-bf1d-3c96a1213271\"/>\n  <Send target=\"/fx/pick_reel_from_buffer\" request=\"{pick_reel_from_buffer_resp}\" __editor_uuid=\"328848b5-d5f5-4d5a-92fc-0406d58c01ac\"/>\n</Sequence>"
+    },
+    {
+      "parentPath": [],
+      "order": 1,
+      "xml": "<Sequence __editor_comment=\"%E9%80%9A%E8%A8%8A\" __editor_hidden=\"true\" __editor_uuid=\"4d222023-a644-4c5b-b929-108e303704eb\">\n  <Recv target=\"/ex/pick_reel_from_buffer\" timeout=\"3600\" response=\"{pick_reel_from_buffer_recv}\" __editor_uuid=\"4718ac5f-2726-4535-a163-778d35d0d62d\"/>\n  <JsonGetString json=\"{pick_reel_from_buffer_recv}\" path=\"/task_id\" required=\"true\" default=\"\" value=\"{pick_reel_from_buffer_task_id}\" output_type=\"string\" __editor_uuid=\"0d6edce6-95f7-46e5-bd2d-ee818c4a320a\"/>\n</Sequence>"
+    },
+    {
+      "parentPath": [],
+      "order": 2,
+      "xml": "<Sequence __editor_comment=\"%E9%80%9A%E8%A8%8A\" __editor_hidden=\"true\" __editor_uuid=\"0ca942b4-b701-4cf8-8423-7fa4186e2423\">\n  <Recv target=\"/ex/pick_reel_from_buffer\" timeout=\"3600\" response=\"{pick_reel_from_buffer_recv}\" __editor_uuid=\"9c26fece-8aad-4cf4-81de-fd3998bd7230\"/>\n  <JsonGetString json=\"{pick_reel_from_buffer_recv}\" path=\"/task_id\" required=\"true\" default=\"\" value=\"{pick_reel_from_buffer_task_id}\" output_type=\"string\" __editor_uuid=\"9091afac-da16-488f-a73b-52ae7b920739\"/>\n</Sequence>"
+    },
+    {
+      "parentPath": [],
+      "order": 7,
+      "xml": "<Sequence __editor_hidden=\"true\" __editor_uuid=\"721e780c-3c7c-47b7-9cef-903d1dd02765\">\n  <SetBlackboard output_key=\"buffer_pick_ok\" value=\"true\" __editor_uuid=\"37c17c82-aa6b-4440-9fa4-ea9c45b8e989\"/>\n  <JsonBuild fields=\"[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{pick_reel_from_buffer_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;buffer_pick_ok&#34;,&#34;input_port&#34;:&#34;{buffer_pick_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]\" json=\"{pick_reel_from_buffer_resp}\" __editor_uuid=\"7929c70c-c0a0-42ea-84e2-368cb6be8bf2\"/>\n  <Send target=\"/fx/pick_reel_from_buffer\" request=\"{pick_reel_from_buffer_resp}\" __editor_uuid=\"f68090af-1cf9-4dd6-a87f-7c1134c8e094\"/>\n</Sequence>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "d3ccd3c7-30b4-415f-99e0-1f5622e972c7",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "f4d441e1-7268-4b9d-ada8-90e3f3d510dd",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "af7c0d93-7675-468d-aa04-fd5497b20d8b",
+      "type": "PrintStorage"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "2a728e36-ecc6-49e2-844c-6dd61e7743df",
+      "type": "FindSlotByState"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "uuid": "9dd845ee-786a-442b-ae1b-982e5d45c30d",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "8941f672-4073-40b1-9575-37952bc3b6e7",
+      "type": "DataTransform"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "bb766372-b01b-4784-9f14-21ca8a4beb9d",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "09a42842-077c-4684-9da9-4659e6cd855c",
+      "type": "SetSlotState"
+    }
+  ],
+  "source": "smt_pick_reel_from_buffer.xml",
+  "sourceDigest": "sha256:867d778f6ea4e6ed2981ac86cc8c56a22e63ad3a012735dc044160aa67c03421"
+}

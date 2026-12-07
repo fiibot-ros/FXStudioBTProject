@@ -1,0 +1,81 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_robot_recover",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "31ba05df-25bf-4cee-9cd0-a82337428b9d",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "edbeef87-d84e-4a61-a031-cfe8dab46851",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "64798d78-01ed-4de9-bc76-03d2fce53e31",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "b2e92921-d069-4bca-8b90-90383545d9c0",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        2,
+        0
+      ],
+      "uuid": "5b08eee3-300d-443c-88ea-1008f77ede76",
+      "type": "NavMoveRelative"
+    },
+    {
+      "path": [
+        2,
+        1
+      ],
+      "uuid": "a7e88420-6ada-4696-9de2-bf0731152dd3",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2,
+        2
+      ],
+      "uuid": "0aa74e03-bee0-4c50-8990-3006a7337840",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "3700bbbd-045f-494b-93b8-ac2f39299b43",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "687a477d-9c4e-4a80-a0cc-0cf6d378f0e4",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "786fd964-9aa7-4135-be3b-a183b182b18c",
+      "type": "Send"
+    }
+  ],
+  "source": "smt_robot_recover.xml",
+  "sourceDigest": "sha256:477ce68325239529e29718fbbe867780f906d081efa07b97b6e6983c9a3d4c41"
+}

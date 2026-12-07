@@ -1,0 +1,217 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "vla_initial_pose_place",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "8c1abeee-1695-4e96-8335-a8dbb6fa19ac",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "348e7ca1-5188-4424-9cdc-fb8857d28e1b",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "e8ff6b6b-7f97-493b-82f1-0c41d97f2721",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "21be27f7-7af2-4e7c-acf5-4a88f0efe019",
+      "type": "Switch2"
+    },
+    {
+      "path": [
+        2,
+        0
+      ],
+      "uuid": "47935d9c-4fcd-49d5-b093-c264c0a60f65",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        2,
+        0,
+        0
+      ],
+      "uuid": "945d24b3-850c-4dbe-abf4-3384a3ed1714",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        0,
+        1
+      ],
+      "uuid": "143ac77c-c576-4706-bd83-a469dfde1915",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        0,
+        2
+      ],
+      "uuid": "303d7409-f334-4600-9071-3b4a8a067492",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        1
+      ],
+      "uuid": "f5345c0e-25d8-4a6c-839b-eb77e4cbc9b2",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "uuid": "cd383e68-22f9-4a8e-9e67-1867bd40f61e",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        1,
+        1
+      ],
+      "uuid": "8c9cf6c9-188e-4887-bcba-f470e244d047",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        1,
+        2
+      ],
+      "uuid": "ec2992e2-cc75-48d4-afd8-7e73459cdca8",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        2
+      ],
+      "uuid": "a1f5b47c-e18a-4299-b5b5-db0d6297af07",
+      "type": "AlwaysFailure"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "3502a086-d1df-4661-a093-bede05e643fc",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        3,
+        0
+      ],
+      "uuid": "204089f0-aaac-47c5-9415-8cfe8f1582c1",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        3,
+        1
+      ],
+      "uuid": "27e5fa10-a255-4bee-b3f5-8643dd5bf981",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        3,
+        2
+      ],
+      "uuid": "b36217ef-e91c-4ad9-acd0-3d4504d2cd97",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        3,
+        3
+      ],
+      "uuid": "90cd40a7-b09f-4c7c-85ba-193756924fc7",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "04e08d02-72a1-42af-838b-7326f3765a8c",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "3dcff0cb-529f-4a42-a0fa-de95833b15f2",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "d8e9aac8-20ef-42aa-acef-4beaadef53c7",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        6,
+        0
+      ],
+      "uuid": "c908becf-966b-49d3-b743-f56b4d88b7da",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        6,
+        0,
+        0
+      ],
+      "uuid": "ecf57404-2aea-44dd-b063-1c1373cb0442",
+      "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        6,
+        0,
+        1
+      ],
+      "uuid": "8b019775-c6a4-4619-b346-2394b71e0668",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        6,
+        0,
+        2
+      ],
+      "uuid": "ab897250-058d-449c-b0db-e141cd80cb65",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        6,
+        1
+      ],
+      "uuid": "83759e53-6f2b-4e21-ab94-89d8853d2c5f",
+      "type": "MoveBaseToPose"
+    }
+  ],
+  "source": "vla_initial_pose_place.xml",
+  "sourceDigest": "sha256:f93d64f26938b1d2d1bb789227f5245462c64a3af3e0188dabd97d65db9e9c09"
+}

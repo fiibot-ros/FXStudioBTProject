@@ -1,0 +1,177 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_scan_barcode",
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 0,
+      "xml": "<Sequence __editor_comment=\"%E9%80%9A%E8%A8%8A\" __editor_hidden=\"true\" __editor_uuid=\"5075d4e1-cd89-4b61-a6fc-f49e20ddfc7a\">\n  <SetBlackboard output_key=\"scanned\" value=\"true\" __editor_uuid=\"5f9a7fc7-4ee3-4c97-b339-70d33cc71f69\"/>\n  <JsonBuild fields=\"[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{scan_barcode_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;barcode&#34;,&#34;input_port&#34;:&#34;{barcode}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;scanned&#34;,&#34;input_port&#34;:&#34;{scanned}&#34;,&#34;type&#34;:&#34;string&#34;}]\" json=\"{scan_barcode_resp}\" __editor_uuid=\"110e82b5-0f57-4110-b01d-7400e17196ac\"/>\n  <Send target=\"/fx/scan_barcode\" request=\"{scan_barcode_resp}\" __editor_uuid=\"e15227d6-41ea-41c7-9d84-4330d9bba4a3\"/>\n</Sequence>"
+    },
+    {
+      "parentPath": [],
+      "order": 1,
+      "xml": "<Sequence __editor_comment=\"%E9%80%9A%E8%A8%8A\" __editor_hidden=\"true\" __editor_uuid=\"4a13dc23-8a69-4498-99b7-13a5731cf571\">\n  <Recv target=\"/ex/scan_barcode\" timeout=\"3600\" response=\"{scan_barcode_recv}\" __editor_uuid=\"25c35c35-1fd1-4d94-97ad-9d0ad3150719\"/>\n  <JsonGetString json=\"{scan_barcode_recv}\" path=\"/task_id\" required=\"true\" default=\"\" value=\"{scan_barcode_task_id}\" output_type=\"string\" __editor_uuid=\"35b658e2-1501-46e5-a819-277392f9bfae\"/>\n  <SetBlackboard output_key=\"barcode\" value=\"123\" __editor_uuid=\"0656bbff-ba92-4c9a-87b0-cac82379e731\"/>\n</Sequence>"
+    },
+    {
+      "parentPath": [],
+      "order": 2,
+      "xml": "<Sequence __editor_hidden=\"true\" __editor_uuid=\"140ae6a8-fb1b-4037-9a1b-8d740ed81836\">\n  <Recv target=\"/ex/scan_barcode\" timeout=\"3600\" response=\"{scan_barcode_recv}\" __editor_uuid=\"4c319ae3-8bd7-4445-a222-698b927350c6\"/>\n  <JsonGetString json=\"{scan_barcode_recv}\" path=\"/task_id\" required=\"true\" default=\"\" value=\"{scan_barcode_task_id}\" output_type=\"string\" __editor_uuid=\"9ce2466c-410e-489a-be89-31134472be8a\"/>\n</Sequence>"
+    },
+    {
+      "parentPath": [],
+      "order": 3,
+      "xml": "<Wait msec=\"3000\" __editor_hidden=\"true\" __editor_uuid=\"403a3e86-fe3a-4421-ab01-2cc8caa09edd\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 4,
+      "xml": "<NavMoveRelative x=\"-0.30\" y=\"0.0\" theta=\"0.0\" wait_time=\"0\" __editor_hidden=\"true\" __editor_uuid=\"3d84b599-fc83-4a42-b93e-3e1807afb690\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 5,
+      "xml": "<NavMove id=\"10003\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"ffff4b36-a6ef-4759-968c-b9d57fc21597\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 7,
+      "xml": "<Parallel success_threshold=\"2\" failure_threshold=\"1\" __editor_hidden=\"true\" __editor_uuid=\"a67b0ac2-2132-41ae-92ea-c6880eb4af4e\">\n  <NavMoveRelative x=\"-0.30\" y=\"0.0\" theta=\"0.0\" wait_time=\"0\" __editor_uuid=\"e2f86964-763d-4faf-88f8-ab7b9bbba5e4\"/>\n</Parallel>"
+    },
+    {
+      "parentPath": [],
+      "order": 16,
+      "xml": "<Sequence __editor_hidden=\"true\" __editor_uuid=\"8c0c83e0-6885-4ce9-b9ee-ce3e550b630a\">\n  <SetBlackboard output_key=\"scanned\" value=\"true\" __editor_uuid=\"fa9dd3a7-f779-46e7-808c-4b5ac65b7f64\"/>\n  <JsonBuild fields=\"[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{scan_barcode_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;barcode&#34;,&#34;input_port&#34;:&#34;{barcode}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;scanned&#34;,&#34;input_port&#34;:&#34;{scanned}&#34;,&#34;type&#34;:&#34;string&#34;}]\" json=\"{scan_barcode_resp}\" __editor_uuid=\"939dc288-d493-4c6f-aebb-dce5fd2badb2\"/>\n  <Send target=\"/fx/scan_barcode\" request=\"{scan_barcode_resp}\" __editor_uuid=\"f900cadc-5b8c-4d64-9c83-61f4778ea1ec\"/>\n</Sequence>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "fb336fea-2306-4873-8f39-fdb32b7256e6",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "97ad88e3-7901-4a89-9ca1-56437f0854e8",
+      "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "c8054f3c-c30a-4547-9575-3d4baf8c2360",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        1,
+        0
+      ],
+      "uuid": "917e5526-c1e1-43a1-a33a-fde6ed83f782",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        1,
+        1
+      ],
+      "uuid": "baaf0366-8548-46be-aa7f-9fbcbd197076",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "ad443442-a33d-44ea-974d-7ec5aee86efb",
+      "type": "CountSlotsByState"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "eaf4158b-21ba-4d26-8268-51819af5de02",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "df0aa801-0009-4d9a-89ed-bbd8afde86bd",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "3b810a3c-f80d-4cca-ba82-48ba5079f41d",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "2f479492-dbea-471a-b10a-a063dbd00b32",
+      "type": "DataTransform"
+    },
+    {
+      "path": [
+        7
+      ],
+      "uuid": "0cb2c25d-3fac-47fa-a2e0-9dd52bd02aae",
+      "type": "IfThenElse"
+    },
+    {
+      "path": [
+        7,
+        0
+      ],
+      "uuid": "aaf7d000-a6ee-470d-869b-c8b18fda17c2",
+      "type": "StrCompare"
+    },
+    {
+      "path": [
+        7,
+        1
+      ],
+      "uuid": "7f55aff8-853e-4935-85dc-3bf800d7b262",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        7,
+        1,
+        0
+      ],
+      "uuid": "19c423e2-c776-4a53-9788-b727160d9331",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        7,
+        2
+      ],
+      "uuid": "46085b18-9f78-4781-b1c9-8513521f576a",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        7,
+        2,
+        0
+      ],
+      "uuid": "a722a5a4-ac4c-47d1-9085-9a7b2cae63dd",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        8
+      ],
+      "uuid": "1ef54177-8050-443c-85f1-8c2930bc895b",
+      "type": "SetBlackboard"
+    }
+  ],
+  "source": "smt_scan_barcode.xml",
+  "sourceDigest": "sha256:eab3d66e2e79afc91e609d06ac99a1cbeff235f9a38d9071950a22e4642ef179"
+}

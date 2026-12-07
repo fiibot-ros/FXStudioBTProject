@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="comm_test_in">
+    <include path="calulate_slot.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="comm_test_in">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="comm_test_in">
+    <Repeat num_cycles="-1">
+      <RetryUntilSuccessful num_attempts="1000">
+        <Sequence>
+          <Sequence>
+            <Sequence>  <!-- BT_EDITOR_HIDDEN
+                &#60;RemoveStorage storage_name=&#34;buffer&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+              <!-- BT_EDITOR_HIDDEN
+                <RemoveStorage storage_name="buffer" __editor_hidden="true"/>
+              -->
+              <AddStorage storage_name="buffer" rows="4" cols="3" state="empty"/>
+              <PrintStorage storage_name="buffer"/>
+            </Sequence>
+            <SetBlackboard output_key="barcode" value="0"/>
+            <SetBlackboard output_key="counter" value="0"/>
+            <SetBlackboard output_key="move_to_transfer_area_resp" value="false"/>
+            <Recv target="/ex/selected_sub_order_info" timeout="3600.0" response="{selected_sub_order_info_recv}"/>
+            <JsonGetString json="{selected_sub_order_info_recv}" path="/task_id" required="true" default="" value="{task_id}"/>
+            <SetBlackboard output_key="selected_sub_order_info_resp" value="done"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{selected_sub_order_info_resp}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{selected_sub_order_info_resp}"/>
+            <Send target="/fx/selected_sub_order_info" request="{selected_sub_order_info_resp}"/>
+            <Recv target="/ex/move_to_transfer_area" timeout="10.0" response="{move_to_transfer_area_recv}"/>
+            <JsonGetString json="{move_to_transfer_area_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}"/>
+            <JsonGetString json="{move_to_transfer_area_recv}" path="/offset_x" required="true" default="" value="{offset_x}"/>
+            <JsonGetString json="{move_to_transfer_area_recv}" path="/offset_y" required="true" default="" value="{offset_y}"/>
+            <SetBlackboard output_key="move_to_transfer_area_resp" value="done"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_transfer_area_resp}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_transfer_area_resp}"/>
+            <Send target="/fx/move_to_transfer_area" request="{move_to_transfer_area_resp}"/>
+            <Recv target="/ex/get_reel_to_scan" timeout="30.0" response="{get_reel_to_scan_recv}"/>
+            <SetBlackboard output_key="barcode" value="835235"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;barcode&#34;,&#34;input_port&#34;:&#34;{barcode}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_transfer_area_resp}"/>
+            <Wait msec="10000"/>
+            <Send target="/fx/get_reel_to_scan" request="{move_to_transfer_area_resp}"/>
+            <Recv target="/ex/put_reel_to_buffer" timeout="30.0" response="{put_reel_to_buffer_recv}"/>
+            <SetBlackboard output_key="put_reel_to_buffer_resp" value="True"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{put_reel_to_buffer_resp}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{put_reel_to_buffer_resp}"/>
+            <Send target="/fx/put_reel_to_buffer" request="{put_reel_to_buffer_resp}"/>
+            <FindSlotByState storage_name="buffer" state="0" row_direction="forward" col_direction="forward" row="{slot_row}" col="{slot_col}"/>
+            <SubTreePlus ID="calulate_slot" slot_col="{slot_col}" slot_row="{slot_row}" slot_row_2="{slot_row_2}" sum_1="{sum_1}" sum_2="{sum_2}"/>
+            <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="1"/>
+            <SetSlotSerialNumber storage_name="buffer" row="1" col="1" serial_number="{barcode}"/>
+            <PrintStorage storage_name="buffer"/>
+            <Recv target="/ex/move_to_rack" timeout="30.0" response="{move_to_rack_recv}"/>
+            <JsonGetString json="{move_to_rack_recv}" path="/task_id" required="true" default="" value="{task_id}"/>
+            <JsonGetString json="{move_to_rack_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}"/>
+            <JsonGetString json="{move_to_rack_recv}" path="/offset_x" required="true" default="" value="{offset_x}"/>
+            <JsonGetString json="{move_to_rack_recv}" path="/offset_y" required="true" default="" value="{offset_y}"/>
+            <SetBlackboard output_key="move_to_rack_resp" value="Done"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_rack_resp}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_rack_resp}"/>
+            <Send target="/fx/move_to_rack" request="{move_to_rack_resp}"/>
+            <Recv target="/ex/put_reel_to_rack" timeout="30.0" response="{put_reel_to_rack_recv}"/>
+            <FindSlotByState storage_name="buffer" state="1" row_direction="forward" col_direction="backward" row="{slot_row}" col="{slot_col}"/>
+            <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="0"/>
+            <PrintStorage storage_name="buffer"/>
+            <SetBlackboard output_key="put_reel_to_rack_resp" value="done"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{put_reel_to_rack_resp}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{put_reel_to_rack_resp}"/>
+            <Send target="/fx/put_reel_to_rack" request="{put_reel_to_rack_resp}"/>
+            <Recv target="/ex/move_to_standby_area" timeout="30.0" response="{move_to_standby_area_recv}"/>
+            <SetBlackboard output_key="move_to_standby_area_resp" value="Done"/>
+            <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_standby_area_resp}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_standby_area_resp}"/>
+            <Send target="/fx/move_to_standby_area" request="{move_to_standby_area_resp}"/>
+          </Sequence>
+          <AlwaysFailure/>
+        </Sequence>
+      </RetryUntilSuccessful>
+    </Repeat>
+  </BehaviorTree>
+</root>

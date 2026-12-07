@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <root main_tree_to_execute="smt_put_reel_to_buffer">
+    <include path="inbound_put_to_buffer_even.xml"/>
   <TreeNodesModel>
     <SubTree ID="smt_put_reel_to_buffer">
       <input_port name="put_reel_to_buffer_recv"></input_port>
@@ -22,7 +23,7 @@
         <SubTreePlus ID="calulate_slot" slot_col="{slot_col}" slot_row="{slot_row}" slot_id="{slot_id}"/>
       </Sequence>
       <DataTransform input="{slot_id}" output="{slot_id_str}" target_type="string"/>
-      <SubTreePlus ID="inbound_put_to_buffer" slot_id_str="{slot_id_str}"/>
+      <SubTreePlus ID="inbound_put_to_buffer_even" slot_id_str="{slot_id_str}"/>
       <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="1"/>
       <!-- BT_EDITOR_HIDDEN
         <DataTransform input="{barcode}" target_type="int" output="{barcode_int}" __editor_hidden="true"/>

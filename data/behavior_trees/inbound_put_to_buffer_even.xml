@@ -32,7 +32,7 @@
         </Parallel>
         <Wait msec="100"/>
         <MoveJointEx pt_id="231" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="false" planner_id="PTP"/>
-        <MoveJointContinueEx point_ids="237,217,216,203" yaml_file="points_1014.yaml" velocity_scaling="1" acc="1.0" timeout="" pos_check="false"/>
+        <MoveJointContinueEx point_ids="237,217,216,203,122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="1.0" timeout="" pos_check="false"/>
       </Sequence>
       <Sequence>
         <AlwaysSuccess/>
@@ -57,7 +57,7 @@
         </Parallel>
         <Wait msec="100"/>
         <MoveJointEx pt_id="233" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="false" planner_id="PTP"/>
-        <MoveJointContinueEx point_ids="237,217,216,203" yaml_file="points_1014.yaml" velocity_scaling="1.0" acc="1.0" timeout="" pos_check="false"/>
+        <MoveJointContinueEx point_ids="237,217,216,203,122" yaml_file="points_1014.yaml" velocity_scaling="1.0" acc="1.0" timeout="" pos_check="false"/>
       </Sequence>
       <Sequence>
         <AlwaysSuccess/>
@@ -82,7 +82,7 @@
         </Parallel>
         <Wait msec="100"/>
         <MoveJointEx pt_id="235" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="false" planner_id="PTP"/>
-        <MoveJointContinueEx point_ids="237,217,216,203" yaml_file="points_1014.yaml" velocity_scaling="1" acc="1.0" timeout="" pos_check="false"/>
+        <MoveJointContinueEx point_ids="237,217,216,203,122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="1.0" timeout="" pos_check="false"/>
       </Sequence>
       <Sequence>
         <AlwaysSuccess/>

@@ -1,0 +1,80 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "rightarm_chest_buf_pick",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "f2e6bd95-5cdf-4326-8b34-2fa8fb2c344f",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "f89cca8c-92b5-4c9f-a110-e3eabdb959a9",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "6c3683b5-cd8d-4448-8e28-d8db5a887899",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "b4662dd9-59fd-4d85-9fa9-13a35a42b33d",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "95a15583-bdde-4adf-8d52-374e9c315afc",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "4f1e8ea9-0e70-4c0d-84dd-873e97b594d3",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "26d4e836-6677-456f-b2f3-ee21c1379da2",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "3dbb74b6-d64d-4347-8e9f-5eedf544eac6",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "b23e1312-7e19-4f90-8795-d698dfb16629",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "287727e9-a1da-462e-a885-e5999a3e2331",
+      "type": "MoveJointContinueEx"
+    }
+  ],
+  "source": "rightarm_chest_buf_pick.xml",
+  "sourceDigest": "sha256:1c47bcb058b1e611ef31170b9094e1916b781e2014e1d3fc5341e6627210facc"
+}

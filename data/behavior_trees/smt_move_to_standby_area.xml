@@ -9,7 +9,7 @@
   </TreeNodesModel>
   <BehaviorTree ID="smt_move_to_standby_area">
     <Sequence>  <!-- BT_EDITOR_HIDDEN
-        &#60;NavMoveRelative x=&#34;-0.30&#34; y=&#34;0.0&#34; theta=&#34;0.0&#34; wait_time=&#34;0&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+        &#60;NavMove id=&#34;&#34; wait_time=&#34;10006&#34; __editor_hidden=&#34;true&#34;/&#62; -->
       <Sequence>  <!-- 通訊 -->
         <Recv target="/ex/move_to_standby_area" timeout="3600" response="{move_to_standby_area_recv}"/>
         <JsonGetString json="{move_to_standby_area_recv}" path="/task_id" required="true" default="" value="{move_to_standby_area_task_id}" output_type="string"/>

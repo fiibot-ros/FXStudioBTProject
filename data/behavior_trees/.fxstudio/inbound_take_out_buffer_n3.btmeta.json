@@ -1,0 +1,1020 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "inbound_take_out_buffer_n3",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "6e574d8f-2d12-4ece-8afe-1cee744ecec1",
+      "type": "Switch12"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "5ef80c6e-f5ef-42b7-8c16-373f7d6bc188",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "917fee81-21ac-4e08-8485-19dbc481501d",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "c9a20878-61f2-4571-bbcc-dc1dc28622b7",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0
+      ],
+      "uuid": "930ae0c4-7277-4298-b363-0225f2b14c88",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        0,
+        1,
+        1
+      ],
+      "uuid": "59e4cabc-1311-4501-adf9-56250714d384",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "uuid": "6422b3e6-1bcc-4efe-b3a7-7b466293a36d",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        0,
+        1,
+        3
+      ],
+      "uuid": "a8d80796-1201-4ac5-91cd-39d45e85495d",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "uuid": "94256feb-9f56-4d92-a029-eb27e531cfee",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        0,
+        3
+      ],
+      "uuid": "1bef3549-d0ce-48ba-a84f-ad3b0c4524b1",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        0,
+        4
+      ],
+      "uuid": "d351a5fe-f2e4-4e7f-af27-8b9a9826d287",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        0,
+        5
+      ],
+      "uuid": "62766cc8-ce1c-4863-ab63-0eca30c61f7e",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        0,
+        6
+      ],
+      "uuid": "aece2bd4-247e-4237-8743-5530c4bf9460",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        0,
+        7
+      ],
+      "uuid": "ae27a70a-a535-42dd-a3ec-c33f63fd464c",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        0,
+        8
+      ],
+      "uuid": "d8bfffd2-9d65-4dad-ab0e-b736d9f68cec",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        0,
+        9
+      ],
+      "uuid": "fa8c2898-8692-499d-b054-9a3045f3fed4",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        0,
+        10
+      ],
+      "uuid": "481c239e-2be9-46d5-afd5-7cca5a1c852c",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        0,
+        11
+      ],
+      "uuid": "06dee320-96b5-4c94-a4a1-b42b267f9f95",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        0,
+        12
+      ],
+      "uuid": "7ff6bf7c-b11e-4296-9cf0-1b47824b0bf8",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "6c971cbd-89c1-4734-a9cd-2bdf44793526",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "10e9cb09-772b-45dd-98dc-1ea8c13f3d62",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        2,
+        0
+      ],
+      "uuid": "daed6bb5-b1b0-4488-b531-9fe13756c64a",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2,
+        1
+      ],
+      "uuid": "e81969f0-b33d-418c-aa87-2dc050b90299",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "uuid": "968a02b9-a91d-4806-b1b2-beeef7707025",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        2,
+        1,
+        1
+      ],
+      "uuid": "4f7391e2-ecae-4f89-9014-dfb33fdfd344",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        2,
+        1,
+        2
+      ],
+      "uuid": "0e6072bd-e67c-4a30-933c-e2aadde2336f",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        2,
+        1,
+        3
+      ],
+      "uuid": "19d115b6-7fd7-4fe6-991f-ee4f62fb34cc",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        2,
+        2
+      ],
+      "uuid": "bca4816c-3cb6-410d-92bc-5e93ca5fab0b",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2,
+        3
+      ],
+      "uuid": "48c88b57-a393-4420-9a8b-b35cacd90ba6",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        2,
+        4
+      ],
+      "uuid": "5c2ef7a7-8624-437b-9ced-b7f44de1117f",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        2,
+        5
+      ],
+      "uuid": "b81b05e6-b5b3-443f-8e6a-98b4bdff0e4a",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        2,
+        6
+      ],
+      "uuid": "fc3a2a69-72e4-4409-bc20-d23b1ae8b67b",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        2,
+        7
+      ],
+      "uuid": "77a54e7c-9ae8-4153-8334-a9e621e64fd7",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2,
+        8
+      ],
+      "uuid": "79dbcf24-7460-4063-a286-dc5a8f654d61",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2,
+        9
+      ],
+      "uuid": "54c1d062-5cd7-4605-9937-1e0c5c10fc54",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        2,
+        10
+      ],
+      "uuid": "0cb79d45-9c45-4db0-ada3-e55381677a56",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        2,
+        11
+      ],
+      "uuid": "bf4d9ee0-daa5-4d58-96a3-65d0a2a984a2",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2,
+        12
+      ],
+      "uuid": "a00dead8-2eae-4588-9d5c-6944cf06e981",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "40c785f1-daa9-431b-99a1-bd19701862f8",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "f702e7e3-f379-49c1-b1ef-d1f3a1dcd3ce",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        4,
+        0
+      ],
+      "uuid": "0193d94f-a718-45fa-a9c8-b32924c7a6f9",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4,
+        1
+      ],
+      "uuid": "fdb00fad-7362-4503-981a-36be8727c619",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        4,
+        1,
+        0
+      ],
+      "uuid": "e15e72be-b2fc-4cda-835c-d7f66120ef9d",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        4,
+        1,
+        1
+      ],
+      "uuid": "2068d270-699c-4a2a-acbf-acd8c23a271a",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        4,
+        1,
+        2
+      ],
+      "uuid": "39e3252a-ff17-4c5a-ba5e-8e8ca6f39a55",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        4,
+        1,
+        3
+      ],
+      "uuid": "61532be8-ac2f-4f04-89ff-08a5b8b23020",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        4,
+        2
+      ],
+      "uuid": "5198cf3b-d97a-4a7a-837c-5b88fecb15ff",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4,
+        3
+      ],
+      "uuid": "fb4f54b0-7a64-4da1-b1a8-516019279efb",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        4,
+        4
+      ],
+      "uuid": "257a13c4-ce97-45ed-a22f-41e10ecfdac4",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        4,
+        5
+      ],
+      "uuid": "1cdd0b3a-ba6d-4af8-a3df-d94058fbe75e",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        4,
+        6
+      ],
+      "uuid": "d0ac3f99-0ee0-404a-86d3-91ce7c4bdcd0",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        4,
+        7
+      ],
+      "uuid": "66e3963c-988a-40b6-a536-3ba62434ec27",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4,
+        8
+      ],
+      "uuid": "26954d04-e842-4d66-a436-f82a640c8292",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4,
+        9
+      ],
+      "uuid": "c639cc0f-0d42-4ab3-8f7c-b4ab17c517c9",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        4,
+        10
+      ],
+      "uuid": "de33fb1e-34d0-4bc6-9647-451db5484880",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        4,
+        11
+      ],
+      "uuid": "885bf7cd-dd87-4ddf-b109-b696811c1247",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4,
+        12
+      ],
+      "uuid": "252c1935-d17b-48e8-9b30-9895b65f4ec7",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "37f6485c-b88f-4dea-8e1f-0f3994cc7385",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "531d74b7-98b1-41e9-81a8-37f326af2846",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        6,
+        0
+      ],
+      "uuid": "f7655e05-436b-470a-90c7-555f6e566ea3",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        6,
+        0,
+        0
+      ],
+      "uuid": "bad9ccec-2b1f-4c97-88d1-2c64180f7145",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        6,
+        0,
+        1
+      ],
+      "uuid": "f8b5af51-c72a-4e7a-8d23-43b454e0db3f",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        6,
+        0,
+        2
+      ],
+      "uuid": "684435b1-3144-4154-912c-6880d4ea0115",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        6,
+        0,
+        3
+      ],
+      "uuid": "d65f9a6c-024b-4cf1-8339-a841cee9425b",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        6,
+        1
+      ],
+      "uuid": "095079b1-cf41-46e1-856c-1e4ee962428c",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        6,
+        2
+      ],
+      "uuid": "5c5f042c-8363-4b9d-89a4-1808e4195008",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        6,
+        3
+      ],
+      "uuid": "6f940c28-5049-44bb-ac1b-5ca91eb09398",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        6,
+        3,
+        0
+      ],
+      "uuid": "e3045233-1128-4162-ab0a-ea181d8d7218",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        6,
+        3,
+        1
+      ],
+      "uuid": "463208d3-366a-479c-9cb0-a405ecf78482",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        6,
+        4
+      ],
+      "uuid": "93ebfb09-ab5a-4b7f-bccf-e14474056f72",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        6,
+        5
+      ],
+      "uuid": "ab04ef9f-2390-4f1a-9cea-3f649662978b",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        6,
+        6
+      ],
+      "uuid": "be1a12fb-26b9-4837-977d-8db714a24666",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        6,
+        7
+      ],
+      "uuid": "09aac799-9833-493f-affc-b756434a399d",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        6,
+        8
+      ],
+      "uuid": "175438bc-9b83-4100-9274-b1b5f5b1f9fe",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        6,
+        9
+      ],
+      "uuid": "fcbd6491-e4fd-44ce-b963-f10bc6274b39",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        6,
+        10
+      ],
+      "uuid": "e514c019-f756-4723-bb21-ddc2aade8db6",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        6,
+        11
+      ],
+      "uuid": "02d3d369-742a-4459-92c3-235da0d679b9",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        6,
+        12
+      ],
+      "uuid": "de72af32-76f1-4f8d-9853-3ca2f307c584",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        6,
+        13
+      ],
+      "uuid": "ca322840-2b1d-407f-9268-755b84c815fc",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        7
+      ],
+      "uuid": "4c5f18bd-8379-4b75-815d-9e2cf8ab8e62",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        8
+      ],
+      "uuid": "571482e2-e631-41fb-923a-70f4aecd741c",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        8,
+        0
+      ],
+      "uuid": "81f91287-fdf5-401f-bf2b-035f38117eac",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        8,
+        1
+      ],
+      "uuid": "33c9aa3a-4e3e-4a7b-9cd0-d1bc152c0d20",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        8,
+        1,
+        0
+      ],
+      "uuid": "9cbd3d99-44e4-43f8-b55f-4198da1f4bf0",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        8,
+        1,
+        1
+      ],
+      "uuid": "4023af7d-6995-40b3-b8a6-7c3c757b42b9",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        8,
+        1,
+        2
+      ],
+      "uuid": "cf960b23-9765-4e20-af44-4cb643bb8ef7",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        8,
+        1,
+        3
+      ],
+      "uuid": "67a16a3d-2739-498d-97a7-0509d64d3513",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        8,
+        2
+      ],
+      "uuid": "f16629d7-ca5d-44c7-956a-c9fd96e80679",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        8,
+        3
+      ],
+      "uuid": "cc767753-e242-4b1c-8c19-70fe8853144c",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        8,
+        4
+      ],
+      "uuid": "824f58d5-2c14-46e2-94fd-1ff59c994455",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        8,
+        5
+      ],
+      "uuid": "c8604fec-6ed9-441e-8e4b-5db22a93fa3a",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        8,
+        6
+      ],
+      "uuid": "b16deb02-3240-464f-9f38-051e92c99104",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        8,
+        7
+      ],
+      "uuid": "53ce666e-21de-4445-8a98-3a1076065ebd",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        8,
+        8
+      ],
+      "uuid": "705ed6ce-6761-42a7-934a-49494d18784f",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        8,
+        9
+      ],
+      "uuid": "7b7dbe0c-cadc-4ec7-8af6-b38bc168ac76",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        8,
+        10
+      ],
+      "uuid": "1770efad-7508-42ad-b9ed-5e83a008169a",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        8,
+        11
+      ],
+      "uuid": "e14c0bfb-d1ee-40a6-b387-04b6221dd3c4",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        8,
+        12
+      ],
+      "uuid": "b533434d-20db-4219-a6fa-d8edbf243372",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        8,
+        13
+      ],
+      "uuid": "579da8f7-c2f0-4624-b270-e28a74810e7e",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        8,
+        14
+      ],
+      "uuid": "59d91ee8-adfb-4e01-82bf-155ad480fe28",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        8,
+        15
+      ],
+      "uuid": "292d1618-2baf-40da-8ae2-9eb3594f6c26",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        9
+      ],
+      "uuid": "9c94d469-13a0-439e-9165-a9ee36cd62ce",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        10
+      ],
+      "uuid": "dd36cf1a-246e-46e0-8111-8071f6e1181a",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        10,
+        0
+      ],
+      "uuid": "afa42ca3-ff7e-461d-8069-4ad86e9557b7",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        10,
+        1
+      ],
+      "uuid": "03d7734b-7e87-45b6-8da8-e9c136c0fed4",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        10,
+        1,
+        0
+      ],
+      "uuid": "b1808968-dde1-4129-a2c4-85246253abea",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        10,
+        1,
+        1
+      ],
+      "uuid": "ad73d69a-29a4-4f63-b4ed-218c13607fea",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        10,
+        1,
+        2
+      ],
+      "uuid": "925234dd-08dd-4481-89ca-47b30f55bf0a",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        10,
+        1,
+        3
+      ],
+      "uuid": "5b4418cb-7bc4-4eb4-9343-49496f9d9b1f",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        10,
+        2
+      ],
+      "uuid": "564287ff-32cf-45ef-b375-1ca29169e39d",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        10,
+        3
+      ],
+      "uuid": "ab5951e3-6bef-4bd2-b4a0-5d4e217b3bde",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        10,
+        4
+      ],
+      "uuid": "9bb29dd2-8b42-4b6d-970a-86641621ab49",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        10,
+        5
+      ],
+      "uuid": "ddc70dfb-0282-483b-9ec8-79279f372d06",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        10,
+        6
+      ],
+      "uuid": "82fdde0e-f742-4dfd-8445-270079dd5050",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        10,
+        7
+      ],
+      "uuid": "04aa79a6-791e-4df4-a21e-4a897352ab25",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        10,
+        8
+      ],
+      "uuid": "fb339115-a505-4a71-afe0-846e644974de",
+      "type": "MoveJointContinueEx"
+    },
+    {
+      "path": [
+        10,
+        9
+      ],
+      "uuid": "620c306a-120d-4ef8-9eda-374a98cf7a64",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        10,
+        10
+      ],
+      "uuid": "980e4543-fb05-4322-aca7-b30f95ea9939",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        10,
+        11
+      ],
+      "uuid": "8ee4936c-d9de-465f-87d9-46c2a1710102",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        10,
+        12
+      ],
+      "uuid": "89918fdc-52d0-41aa-9c41-538aed6ac5ec",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        10,
+        13
+      ],
+      "uuid": "edefbcdf-20f0-4f0c-8bbe-0a9e233077c4",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        10,
+        14
+      ],
+      "uuid": "fa3e5966-a4a5-4226-b173-d7750397a9bc",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        10,
+        15
+      ],
+      "uuid": "e38c32e8-7f07-487f-8289-0726b9d0fc62",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        11
+      ],
+      "uuid": "435aff37-82c2-4aee-854e-168ff7fba802",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        12
+      ],
+      "uuid": "1cd80685-c1c3-4b6f-b3dd-40f1719cd8eb",
+      "type": "AlwaysFailure"
+    }
+  ],
+  "source": "inbound_take_out_buffer_n3.xml",
+  "sourceDigest": "sha256:6f386ed8a811ad9df7c4f453782006590dec80a8e79f08b82a0d71f0f87153f4"
+}

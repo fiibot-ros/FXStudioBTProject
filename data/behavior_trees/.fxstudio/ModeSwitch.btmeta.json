@@ -1,0 +1,22 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "ModeSwitch",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "39b803ea-17d6-4ca0-9849-78b321b93af7",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "520f0358-5a50-429d-b9ad-16290d5d3251",
+      "type": "DualArmImpedanceConfigCmd"
+    }
+  ],
+  "source": "ModeSwitch.xml",
+  "sourceDigest": "sha256:a4f5486859440a6c630e87d97c1003ea340b831d112c34d7bb1297cf9776715e"
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_scan_barcode">
+    <include path="subtree_scan_odd_261127.xml"/>
+    <include path="subtree_scan_even_261202.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_scan_barcode">
+      <input_port name="scan_barcode_recv"></input_port>
+      <input_port name="scan_barcode_resp"></input_port>
+      <input_port name="scan_barcode_task_id"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_scan_barcode">
+    <Sequence>
+      <Sequence>
+        <Recv target="/ex/scan_barcode" timeout="3600" response="{scan_barcode_recv}"/>
+        <JsonGetString json="{scan_barcode_recv}" path="/task_id" required="true" default="" value="{scan_barcode_task_id}" output_type="string"/>
+      </Sequence>
+      <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <Parallel success_threshold="2" failure_threshold="1">
+        <NavMoveRelative x="-0.30" y="0.0" theta="0.0" wait_time="0"/>
+        <Sequence>
+          <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="" planner_id="PTP"/>
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="" planner_id="PTP"/>
+        </Sequence>
+      </Parallel>
+      <CountSlotsByState storage_name="buffer" state="0" count="{scan_barcode_empty_slot_count}"/>
+      <Arithmetic a="{scan_barcode_empty_slot_count}" b="2" operation="/" result="{scan_barcode_empty_slot_count_half}"/>
+      <Arithmetic a="{scan_barcode_empty_slot_count_half}" b="2" operation="*" result="{scan_barcode_divisible_part}"/>
+      <Arithmetic a="{scan_barcode_empty_slot_count}" b="{scan_barcode_divisible_part}" operation="-" result="{scan_barcode_remainder}"/>
+      <DataTransform input="{scan_barcode_remainder}" output="{scan_barcode_remainder_str}" target_type="string"/>
+      <IfThenElse name="掃碼奇偶分流">
+        <StrCompare str1="{scan_barcode_remainder_str}" str2="0"/>
+        <Sequence name="奇數動作">
+          <SubTreePlus ID="subtree_scan_odd_261127" barcode="{barcode}"/>
+        </Sequence>
+        <Sequence name="偶數動作">
+          <SubTreePlus ID="subtree_scan_even_261202" barcode="{barcode}"/>
+        </Sequence>
+      </IfThenElse>
+      <SetBlackboard output_key="barcode" value="123"/>
+      <Sequence>
+        <SetBlackboard output_key="scanned" value="true"/>
+        <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{scan_barcode_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;barcode&#34;,&#34;input_port&#34;:&#34;{barcode}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;scanned&#34;,&#34;input_port&#34;:&#34;{scanned}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{scan_barcode_resp}"/>
+        <Send target="/fx/scan_barcode" request="{scan_barcode_resp}"/>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>

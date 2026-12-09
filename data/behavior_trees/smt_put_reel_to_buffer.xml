@@ -15,10 +15,6 @@
   <BehaviorTree ID="smt_put_reel_to_buffer">
     <Sequence>
       <Sequence>
-        <Recv target="/ex/put_reel_to_buffer" timeout="3600.0" response="{put_reel_to_buffer_recv}"/>
-        <JsonGetString json="{put_reel_to_buffer_recv}" path="/task_id" required="true" default="" value="{put_reel_to_buffer_task_id}" output_type="string"/>
-      </Sequence>
-      <Sequence>
         <FindSlotByState storage_name="buffer" state="0" row_direction="backward" col_direction="backward" row="{slot_row}" col="{slot_col}" row_group_size="1"/>
         <SubTreePlus ID="calulate_slot" slot_col="{slot_col}" slot_row="{slot_row}" slot_id="{slot_id}"/>
       </Sequence>
@@ -26,11 +22,6 @@
       <SubTreePlus ID="inbound_put_to_buffer_even" slot_id_str="{slot_id_str}"/>
       <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="1"/>
       <PrintStorage storage_name="buffer"/>
-      <Sequence>
-        <SetBlackboard output_key="buffer_put_ok" value="true"/>
-        <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{put_reel_to_buffer_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;buffer_put_ok&#34;,&#34;input_port&#34;:&#34;{buffer_put_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{put_reel_to_buffer_resp}"/>
-        <Send target="/fx/put_reel_to_buffer" request="{put_reel_to_buffer_resp}"/>
-      </Sequence>
     </Sequence>
   </BehaviorTree>
 </root>

@@ -1,0 +1,38 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_pick_reel",
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 0,
+      "xml": "<Sequence __editor_hidden=\"true\" __editor_uuid=\"6f0e7576-1e9f-4518-bf54-89eead574e50\">\n  <Recv target=\"/ex/pick_reel\" timeout=\"3600\" response=\"{pick_reel_recv}\" __editor_uuid=\"d4e008c0-f8f7-488d-a912-f2aeb19ee03f\"/>\n  <JsonGetString json=\"{pick_reel_recv}\" path=\"/task_id\" required=\"true\" default=\"\" value=\"{pick_reel_task_id}\" output_type=\"string\" __editor_uuid=\"d08cabe0-c6af-4a34-91d0-dd9b2e1d23ab\"/>\n  <JsonGetString json=\"{pick_reel_recv}\" path=\"/x\" required=\"true\" default=\"\" value=\"{x}\" output_type=\"string\" __editor_uuid=\"927e252b-f7ff-42bd-8e23-dd40e5af5cdc\"/>\n  <JsonGetString json=\"{pick_reel_recv}\" path=\"/y\" required=\"true\" default=\"\" value=\"{y}\" output_type=\"string\" __editor_uuid=\"a337a876-c7a0-4dab-9532-12d036657f90\"/>\n  <JsonGetString json=\"{pick_reel_recv}\" path=\"/theta\" required=\"true\" default=\"\" value=\"{theta}\" output_type=\"string\" __editor_uuid=\"1d9717d7-fd62-410c-88ee-8715d7281666\"/>\n  <JsonGetString json=\"{pick_reel_recv}\" path=\"/rack_layer\" required=\"true\" default=\"\" value=\"{rack_layer}\" output_type=\"string\" __editor_uuid=\"6501923f-30d6-474a-afaf-48953d0e07ed\"/>\n  <JsonGetString json=\"{pick_reel_recv}\" path=\"/rack_type\" required=\"true\" default=\"\" value=\"{rack_type}\" output_type=\"string\" __editor_uuid=\"3fd82bf4-5b5c-4856-bd26-35e04d2b0876\"/>\n  <DualArmImpedanceConfigCmd mode=\"0\" left_joint_stiffness=\"12,12,12,8,4,4,4\" left_joint_damping=\"1,1,1,1,1,1,1\" right_joint_stiffness=\"12,12,12,8,4,4,4\" right_joint_damping=\"1,1,1,1,1,1,1\" left_cartesian_stiffness=\"2000,2000,2000,100,100,100\" left_cartesian_damping=\"0.1,0.1,0.1,0.1,0.1,0.1\" right_cartesian_stiffness=\"2000,2000,2000,100,100,100\" right_cartesian_damping=\"0.1,0.1,0.1,0.1,0.1,0.1\" left_mass=\"0\" right_mass=\"0\" left_com=\"0,0,0\" right_com=\"0,0,0\" wait_time=\"0.1\" __editor_uuid=\"8abbc405-80a1-4ce3-bf12-4a2aa8c9c821\"/>\n</Sequence>"
+    },
+    {
+      "parentPath": [],
+      "order": 2,
+      "xml": "<MoveBaseToPose target_x=\"{x}\" target_y=\"{y}\" target_theta=\"{theta}\" position_tolerance=\"0.01\" angle_tolerance=\"0.008\" minimum_translation=\"0.0001\" minimum_rotation=\"0.02\" max_retry=\"1\" action_timeout=\"10\" __editor_hidden=\"true\" __editor_uuid=\"b4458b18-25f6-4af4-b1d4-ab51b04d0a71\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 3,
+      "xml": "<IfThenElse __editor_hidden=\"true\" __editor_uuid=\"1a8117f7-cf19-4522-81e1-a47223cb141e\">\n  <vlaExecute policy_host=\"127.0.0.1\" policy_port=\"5555\" instruction=\"pick the reel from the slot corresponding to the blue light\" open_loop_horizon=\"15\" stage_confidence_threshold=\"0.89\" stage_confirmation_frames=\"1\" policy_api_token=\"\" results_dir=\"\" max_timesteps=\"15000000\" mode=\"non-fusion\" buffer_horizon=\"3\" fusion_horizon=\"3\" debug=\"false\" verbose_log=\"false\" initial_stage=\"0\" stage_max=\"5\" stage_reset_delay=\"10.0\" command_route=\"controller\" timeout=\"30.0\" arm_mode=\"right\" offset=\"-0.0055\" __editor_uuid=\"dc6d63b4-8710-4c93-8550-250cf757dabf\"/>\n  <Sequence __editor_uuid=\"c0a5d8ca-7d49-4f26-92d7-afa6bec9dc83\">\n    <SetBlackboard output_key=\"pick_ok\" value=\"true\" __editor_uuid=\"f2ff653d-64d4-4f29-aceb-0daa778d3012\"/>\n    <JsonBuild fields=\"[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{pick_reel_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;pick_ok&#34;,&#34;input_port&#34;:&#34;{pick_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]\" json=\"{pick_reel_resp}\" __editor_uuid=\"f5151d95-aa71-44cb-9095-5cf0e10c87b1\"/>\n    <Send target=\"/fx/pick_reel\" request=\"{pick_reel_resp}\" __editor_uuid=\"cd9ed858-a317-4041-9f8b-e30d754e8637\"/>\n  </Sequence>\n  <Sequence __editor_uuid=\"017f75af-b36e-4e10-8c16-55273bacc65d\">\n    <SetBlackboard output_key=\"pick_ok\" value=\"false\" __editor_uuid=\"44f5b575-d32a-47c3-991b-312cd80f86e7\"/>\n    <JsonBuild fields=\"[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{pick_reel_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;pick_ok&#34;,&#34;input_port&#34;:&#34;{pick_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]\" json=\"{pick_reel_resp}\" __editor_uuid=\"614fb86a-dc6c-41d0-9bb3-8acd8d508d50\"/>\n    <Send target=\"/fx/pick_reel\" request=\"{pick_reel_resp}\" __editor_uuid=\"38001885-598a-4df2-8317-c2964133dc52\"/>\n    <AlwaysFailure __editor_uuid=\"c9fa4d76-a245-4813-9023-ee06815d7b1d\"/>\n  </Sequence>\n</IfThenElse>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "019aa20c-5f8d-4ca3-9951-4cddfeb59547",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "ce81da10-a491-48f4-9643-07f785e383f5",
+      "type": "SubTreePlus"
+    }
+  ],
+  "source": "smt_pick_reel.xml",
+  "sourceDigest": "sha256:6a5f281af6559e9e8d7189946a80030db7f8ec62b356ccfa134b683354959993"
+}

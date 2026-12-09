@@ -1,0 +1,174 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "vla_initial_pose_pick",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "7685aded-9777-472a-8d59-79b8f7561cc2",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "559985f7-a676-4c21-b933-c4b8d9a72ce7",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "ac27b59e-688e-4396-bb43-6e41c9d14e41",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "d01651f8-99de-4950-bf02-208c0afb68d2",
+      "type": "Switch2"
+    },
+    {
+      "path": [
+        2,
+        0
+      ],
+      "uuid": "1d606e58-68a2-4c33-84ad-d67ee9ac4ed5",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        2,
+        0,
+        0
+      ],
+      "uuid": "2d92f432-1280-48f5-b3f0-37748a042088",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        0,
+        1
+      ],
+      "uuid": "4e4dba5a-d333-446f-b6df-38145d4ed974",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        0,
+        2
+      ],
+      "uuid": "be460c3c-aafe-4768-99ea-d7ba6b7654c6",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        1
+      ],
+      "uuid": "ae57d3a8-514e-4d70-8e5a-20e0fddac175",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "uuid": "cc4d68e8-6fa0-4081-a02c-db824f959fa9",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        1,
+        1
+      ],
+      "uuid": "e21776e1-2e25-4c93-9bad-4189ecbb6199",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        1,
+        2
+      ],
+      "uuid": "927e0636-9985-4b9f-80e5-4b9f1642c3d5",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        2
+      ],
+      "uuid": "10a9cb43-56e3-46ad-9074-30df3a785520",
+      "type": "AlwaysFailure"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "5a322aa1-9ba2-4c9f-a288-2719519448a8",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        3,
+        0
+      ],
+      "uuid": "2c152152-1127-45c6-a428-fe78948aa9d4",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        3,
+        1
+      ],
+      "uuid": "ffccf9ff-bf4b-4b36-adf8-d63d1dc7546a",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        3,
+        2
+      ],
+      "uuid": "8d9d8c05-7b57-458f-8def-f3945fca7d5e",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        3,
+        3
+      ],
+      "uuid": "8e81662b-9ffe-43a2-82cc-0d5ccad028c7",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "818f1f92-f3de-43c8-ab7a-fd8d6a4b1dd1",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "43c6cb44-3baf-487f-8d38-71f2f4f4ccca",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "8a7e26b6-69e5-409c-a07a-e6124f94aca4",
+      "type": "DualArmImpedanceConfigCmd"
+    }
+  ],
+  "source": "vla_initial_pose_pick.xml",
+  "sourceDigest": "sha256:4455d06b74a0f63c2e2fcfc56321f89033d1b556bcbc60df9bbad84182c368f5"
+}

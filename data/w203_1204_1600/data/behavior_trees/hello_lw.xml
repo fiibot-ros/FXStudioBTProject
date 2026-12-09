@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="hello_lw">
+  <TreeNodesModel>
+    <SubTree ID="hello_lw">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="hello_lw">
+    <Repeat num_cycles="5000">
+      <Sequence>
+        <MoveJointEx pt_id="167" yaml_file="points_lw.yaml" velocity_scaling="1" acc="1" planner_id="PTP" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="168" yaml_file="points_lw.yaml" velocity_scaling="1" acc="1" planner_id="PTP" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="169" yaml_file="points_lw.yaml" velocity_scaling="1" acc="1" planner_id="PTP" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="170" yaml_file="points_lw.yaml" velocity_scaling="1" acc="" planner_id="PTP" timeout="" pos_check="true"/>
+      </Sequence>
+    </Repeat>
+  </BehaviorTree>
+</root>

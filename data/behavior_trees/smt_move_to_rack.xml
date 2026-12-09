@@ -5,19 +5,15 @@
     </SubTree>
   </TreeNodesModel>
   <BehaviorTree ID="smt_move_to_rack">
-    <Sequence>  <!-- BT_EDITOR_HIDDEN
-        &#38;#60;NavMove id=&#38;#34;10014&#38;#34; wait_time=&#38;#34;10000&#38;#34; __editor_hidden=&#38;#34;true&#38;#34;/&#38;#62; -->
-      <Sequence>  <!-- 通訊 -->
+    <Sequence>
+      <Sequence>
         <Recv target="/ex/move_to_rack" timeout="3600.0" response="{move_to_rack_recv}"/>
         <JsonGetString json="{move_to_rack_recv}" path="/task_id" required="true" default="" value="{move_to_rack_task_id}" output_type="string"/>
         <JsonGetString json="{move_to_rack_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}" output_type="string"/>
         <JsonGetString json="{move_to_rack_recv}" path="/site_id" required="true" default="" value="{site_id}" output_type="string"/>
       </Sequence>
       <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
-      <!-- BT_EDITOR_HIDDEN
-        <NavMove id="10014" wait_time="10000" __editor_hidden="true"/>
-      -->
-      <Sequence>  <!-- 通訊 -->
+      <Sequence>
         <SetBlackboard output_key="move_to_rack_result" value="Done"/>
         <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{move_to_rack_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_rack_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_rack_resp}"/>
         <Send target="/fx/move_to_rack" request="{move_to_rack_resp}"/>

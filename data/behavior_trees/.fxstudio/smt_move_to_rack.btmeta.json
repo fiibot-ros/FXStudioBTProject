@@ -1,0 +1,105 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_move_to_rack",
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 0,
+      "xml": "<NavMove id=\"10013\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"c37124db-b16d-4619-92a7-2e622084f3a7\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 3,
+      "xml": "<NavMove id=\"10014\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"424f3f3d-d8ef-4185-8cae-91c844fb2fd2\"/>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "6d0738ac-a379-4876-81a3-7315055ddcfe",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "cda8844d-6253-4d85-9b5a-d0d744300d92",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "837abf59-71a1-441b-80ac-8180ed24db43",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "52fbb086-d78b-4185-88ee-d5410b90f53c",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        2
+      ],
+      "uuid": "8ae3d2ea-3cf6-437f-9571-9f303c733559",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        0,
+        3
+      ],
+      "uuid": "a6ea3faf-630a-453d-b2ca-8c378e4a3234",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "db07a8eb-cc78-4e14-9720-bb21e18600fb",
+      "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "ae096b9f-625c-439d-849a-b073a3523c62",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        2,
+        0
+      ],
+      "uuid": "58ef348e-5f87-4589-bfe0-41a246de447e",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        2,
+        1
+      ],
+      "uuid": "0d7f9ac1-19ac-4c48-b0eb-6a17267c194b",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        2,
+        2
+      ],
+      "uuid": "1a987bf5-2e49-4cd6-a4ec-5461d86b447d",
+      "type": "Send"
+    }
+  ],
+  "source": "smt_move_to_rack.xml",
+  "sourceDigest": "sha256:f2e9a00412093276decab4ae58e6c0bd9b160ddc5d52f536aa3816c32c9a08bb"
+}

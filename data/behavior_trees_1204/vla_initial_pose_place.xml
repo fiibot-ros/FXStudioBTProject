@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="vla_initial_pose_place">
+  <TreeNodesModel>
+    <SubTree ID="vla_initial_pose_place">
+      <input_port name="rack_layer"></input_port>
+      <input_port name="rack_type"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="vla_initial_pose_place">
+    <Sequence>
+      <Switch2 variable="{rack_type}" case_1="fixed" case_2="moved">
+        <Sequence>
+          <SetBlackboard output_key="waist_pose_file" value="home_pose_007_waist_fix.yaml"/>
+          <SetBlackboard output_key="head_pose_file" value="home_pose_007_head_fix.yaml"/>
+          <SetBlackboard output_key="arm_pose_file" value="home_pose_007_arms_pick_fix.yaml"/>
+        </Sequence>
+        <Sequence>
+          <SetBlackboard output_key="waist_pose_file" value="home_pose_007_waist_move.yaml"/>
+          <SetBlackboard output_key="head_pose_file" value="home_pose_007_head_move.yaml"/>
+          <SetBlackboard output_key="arm_pose_file" value="home_pose_007_arms_pick_move.yaml"/>
+        </Sequence>
+        <AlwaysFailure/>
+      </Switch2>
+      <Parallel success_threshold="4" failure_threshold="1">
+        <MoveJointEx pt_id="{rack_layer}" yaml_file="{waist_pose_file}" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="{rack_layer}" yaml_file="{head_pose_file}" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+        <GripperCmd side="right_hand" positions="0.01525,0.01525" wait_time="0.6" velocity="0.5" effort="1.0"/>
+        <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+      </Parallel>
+      <MoveJointEx pt_id="{rack_layer}" yaml_file="{arm_pose_file}" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+      <Wait msec="100"/>
+      <Parallel success_threshold="2" failure_threshold="1">
+        <Sequence>
+          <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+          <Wait msec="1000"/>
+          <MoveJointEx pt_id="{rack_layer}" yaml_file="{arm_pose_file}" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
+        </Sequence>
+        <MoveBaseToPose target_x="{x}" target_y="{y}" target_theta="{theta}" position_tolerance="0.05" angle_tolerance="0.087" minimum_translation="0.0001" minimum_rotation="0.0005" max_retry="1" action_timeout="10"/>
+      </Parallel>
+    </Sequence>
+  </BehaviorTree>
+</root>

@@ -25,6 +25,8 @@
           <SubTreePlus ID="smt_pick_reel" pick_reel_recv="{pick_reel_recv}" pick_reel_resp="{pick_reel_resp}" pick_reel_task_id="{pick_reel_task_id}" theta="{transfer_theta}" x="{transfer_x}" y="{transfer_y}"/>
           <SubTreePlus ID="smt_scan_barcode" scan_barcode_recv="{scan_barcode_recv}" scan_barcode_resp="{scan_barcode_resp}" scan_barcode_task_id="{scan_barcode_task_id}"/>
           <SubTreePlus ID="smt_put_reel_to_buffer" put_reel_to_buffer_recv="{put_reel_to_buffer_recv}" put_reel_to_buffer_resp="{put_reel_to_buffer_resp}" put_reel_to_buffer_task_id="{put_reel_to_buffer_task_id}"/>
+          <SubTreePlus ID="smt_pick_reel_from_buffer" put_reel_to_rack_recv="{put_reel_to_rack_recv}" put_reel_to_rack_task_id="{put_reel_to_rack_task_id}" slot_col="{slot_col}" slot_id="{slot_id}" slot_id_str="{slot_id_str}" slot_row="{slot_row}"/>
+          <SubTreePlus ID="smt_put_reel_to_rack" put_reel_to_rack_recv="{put_reel_to_rack_recv}" put_reel_to_rack_resp="{put_reel_to_rack_resp}" put_reel_to_rack_task_id="{put_reel_to_rack_task_id}" theta="{rack_theta}" x="{rack_x}" y="{rack_y}"/>
         </ForLoop>
       </Sequence>
     </Sequence>

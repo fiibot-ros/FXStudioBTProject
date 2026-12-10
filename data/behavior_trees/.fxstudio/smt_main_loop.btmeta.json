@@ -2,36 +2,23 @@
   "format": "fxstudio-bt-editor",
   "version": 3,
   "treeId": "smt_main_loop",
-  "hiddenBranches": [
-    {
-      "parentPath": [],
-      "order": 1,
-      "xml": "<SubTreePlus ID=\"smt_move_to_tranfer_area\" move_to_transfer_area_recv=\"{move_to_transfer_area_recv}\" move_to_transfer_area_resp=\"{move_to_transfer_area_resp}\" move_to_transfer_area_task_id=\"{move_to_transfer_area_task_id}\" rack_layer=\"{rack_layer}\" theta=\"{transfer_theta}\" x=\"{transfer_x}\" y=\"{transfer_y}\" __editor_hidden=\"true\" __editor_uuid=\"4b03195d-5a9f-48e6-83f4-fe96acce32e8\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 3,
-      "xml": "<SubTreePlus ID=\"smt_move_to_rack\" move_to_rack_recv=\"{move_to_rack_recv}\" move_to_rack_resp=\"{move_to_rack_resp}\" move_to_rack_task_id=\"{move_to_rack_task_id}\" rack_layer=\"{rack_layer}\" theta=\"{rack_theta}\" x=\"{rack_x}\" y=\"{rack_y}\" __editor_hidden=\"true\" __editor_uuid=\"53c27c31-27bf-4863-8f48-89a18a3e9cfd\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 5,
-      "xml": "<SubTreePlus ID=\"smt_move_to_standby_area\" move_to_standby_area_recv=\"{move_to_standby_area_recv}\" move_to_standby_area_resp=\"{move_to_standby_area_resp}\" move_to_standby_area_task_id=\"{move_to_standby_area_task_id}\" __editor_hidden=\"true\" __editor_uuid=\"409dc32b-bca9-4f0a-b457-f1c1d75c8d66\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 6,
-      "xml": "<SubTreePlus ID=\"smt_robot_recover\" json_output=\"{json_output}\" robot_recover_resp=\"{robot_recover_resp}\" robot_recover_result=\"{robot_recover_result}\" robot_recover_task_id=\"{robot_recover_task_id}\" __editor_hidden=\"true\" __editor_uuid=\"fa4c74e8-5650-4f2e-9924-a662410bf6e4\"/>"
-    }
-  ],
+  "hiddenBranches": [],
   "nodes": [
     {
       "path": [],
+      "uuid": "a39a604b-c82d-4d9f-a252-ec1f701ebae2",
+      "type": "Repeat"
+    },
+    {
+      "path": [
+        0
+      ],
       "uuid": "8413ef7b-927c-49e6-a627-f8b6564ff5e8",
       "type": "Sequence"
     },
     {
       "path": [
+        0,
         0
       ],
       "uuid": "a9313a8f-4a23-4e93-a6c7-68d5ba061b4c",
@@ -39,6 +26,7 @@
     },
     {
       "path": [
+        0,
         0,
         0
       ],
@@ -48,6 +36,7 @@
     {
       "path": [
         0,
+        0,
         1
       ],
       "uuid": "89bb88d7-1120-4730-85b1-f06ef6c7b6ea",
@@ -55,59 +44,131 @@
     },
     {
       "path": [
+        0,
         1
       ],
-      "uuid": "47fba6da-c028-4c75-8938-6ee69c54da66",
-      "type": "ForLoop"
+      "uuid": "5b7d54f1-5eea-4573-af3d-12529549b8bd",
+      "type": "Repeat"
     },
     {
       "path": [
+        0,
         1,
         0
+      ],
+      "uuid": "80074c37-67f2-4553-80e6-46120e8de31d",
+      "type": "RetryUntilSuccessful"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "uuid": "8e01c6f1-183b-45c8-8fac-e5413af227fe",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "uuid": "4b03195d-5a9f-48e6-83f4-fe96acce32e8",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        1
       ],
       "uuid": "fa7c07c9-2646-467d-9134-ceb55ccdbb34",
       "type": "SubTreePlus"
     },
     {
       "path": [
+        0,
         1,
-        1
+        0,
+        0,
+        2
       ],
       "uuid": "be2a46e9-730b-4386-a5b5-fc0482cc99a9",
       "type": "SubTreePlus"
     },
     {
       "path": [
+        0,
         1,
-        2
+        0,
+        0,
+        3
       ],
       "uuid": "3f6e7b56-71e4-43f7-91c3-fc83001c28e6",
       "type": "SubTreePlus"
     },
     {
       "path": [
-        2
+        0,
+        1,
+        0,
+        0,
+        4
       ],
-      "uuid": "9b0dd8c8-7978-4229-8ba6-02ab209c9881",
-      "type": "ForLoop"
+      "uuid": "53c27c31-27bf-4863-8f48-89a18a3e9cfd",
+      "type": "SubTreePlus"
     },
     {
       "path": [
-        2,
-        0
+        0,
+        1,
+        0,
+        0,
+        5
       ],
       "uuid": "7dc4c71d-e458-4acc-b6c4-255b96a2c60d",
       "type": "SubTreePlus"
     },
     {
       "path": [
-        2,
-        1
+        0,
+        1,
+        0,
+        0,
+        6
       ],
       "uuid": "9d4295b2-7db7-4f99-aea8-507af9ef78b0",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        7
+      ],
+      "uuid": "409dc32b-bca9-4f0a-b457-f1c1d75c8d66",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        8
+      ],
+      "uuid": "fa4c74e8-5650-4f2e-9924-a662410bf6e4",
       "type": "SubTreePlus"
     }
   ],
   "source": "smt_main_loop.xml",
-  "sourceDigest": "sha256:b259b365aec35e8327087b6d8314a4fe519887bf80537e132111e54d3c9e8299"
+  "sourceDigest": "sha256:6ed455ad70b37c49d85cf1a6205e6616996cc5f76c0edca14bef99cf01d85bba"
 }

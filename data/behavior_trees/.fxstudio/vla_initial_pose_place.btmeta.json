@@ -5,7 +5,7 @@
   "hiddenBranches": [
     {
       "parentPath": [
-        3
+        1
       ],
       "order": 2,
       "xml": "<GripperCmd side=\"right_hand\" positions=\"0.01525,0.01525\" wait_time=\"0.6\" velocity=\"0.5\" effort=\"1.0\" __editor_hidden=\"true\" __editor_uuid=\"2234a0ba-b6ca-4ed8-93fb-044f10e892e2\"/>"
@@ -21,26 +21,12 @@
       "path": [
         0
       ],
-      "uuid": "4d821177-8108-4a41-9ae2-d1d62c617105",
-      "type": "SetBlackboard"
-    },
-    {
-      "path": [
-        1
-      ],
-      "uuid": "75926b5b-c751-4264-8916-8f7c93a19627",
-      "type": "SetBlackboard"
-    },
-    {
-      "path": [
-        2
-      ],
       "uuid": "0c7e6e27-72ef-479b-8a4c-79fd82b2f416",
       "type": "Switch2"
     },
     {
       "path": [
-        2,
+        0,
         0
       ],
       "uuid": "032aa939-3d27-48ca-b0d4-232f7b44893d",
@@ -48,7 +34,7 @@
     },
     {
       "path": [
-        2,
+        0,
         0,
         0
       ],
@@ -57,7 +43,7 @@
     },
     {
       "path": [
-        2,
+        0,
         0,
         1
       ],
@@ -66,7 +52,7 @@
     },
     {
       "path": [
-        2,
+        0,
         0,
         2
       ],
@@ -75,7 +61,7 @@
     },
     {
       "path": [
-        2,
+        0,
         1
       ],
       "uuid": "9294b647-7b9a-44a1-9edd-b253346e2744",
@@ -83,7 +69,7 @@
     },
     {
       "path": [
-        2,
+        0,
         1,
         0
       ],
@@ -92,7 +78,7 @@
     },
     {
       "path": [
-        2,
+        0,
         1,
         1
       ],
@@ -101,7 +87,7 @@
     },
     {
       "path": [
-        2,
+        0,
         1,
         2
       ],
@@ -110,7 +96,7 @@
     },
     {
       "path": [
-        2,
+        0,
         2
       ],
       "uuid": "e7d6fee1-5501-4798-8f5c-0b240230daa4",
@@ -118,14 +104,14 @@
     },
     {
       "path": [
-        3
+        1
       ],
       "uuid": "637c9ff6-3e8e-47f9-a9e8-c5c228fff420",
       "type": "Parallel"
     },
     {
       "path": [
-        3,
+        1,
         0
       ],
       "uuid": "789e55f9-4b69-4b0c-9907-6377861f95fc",
@@ -133,7 +119,7 @@
     },
     {
       "path": [
-        3,
+        1,
         1
       ],
       "uuid": "3e94f06b-fda9-45e7-997b-8e2ab8304e5c",
@@ -141,7 +127,7 @@
     },
     {
       "path": [
-        3,
+        1,
         2
       ],
       "uuid": "4f7dc0e4-543d-48f6-bb50-6ee28116e6bb",
@@ -149,26 +135,26 @@
     },
     {
       "path": [
-        4
+        2
       ],
       "uuid": "fbb67097-fd99-4c8d-9db5-c3033f51ec8b",
       "type": "MoveJointEx"
     },
     {
       "path": [
-        5
+        3
       ],
       "uuid": "9e8ae96b-7a0a-4a94-9c1e-b8a85408912a",
       "type": "Wait"
     },
     {
       "path": [
-        6
+        4
       ],
       "uuid": "63a20799-0e9a-4e0d-b1a9-cb0f219814b7",
       "type": "DualArmImpedanceConfigCmd"
     }
   ],
   "source": "vla_initial_pose_place.xml",
-  "sourceDigest": "sha256:2684cf7f442985e01e4abdd98112c43d01750154694254a9745c700b5e30ce4a"
+  "sourceDigest": "sha256:59615ec7ec7dbecc7885220e2a00f3f019d4f67d81abce018d5a1e9bbeb7cae7"
 }

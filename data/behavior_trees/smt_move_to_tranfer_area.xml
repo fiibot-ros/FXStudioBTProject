@@ -5,14 +5,18 @@
     </SubTree>
   </TreeNodesModel>
   <BehaviorTree ID="smt_move_to_tranfer_area">
-    <Sequence>
-      <Sequence>
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#38;#60;NavMove id=&#38;#34;10013&#38;#34; wait_time=&#38;#34;10000&#38;#34; __editor_hidden=&#38;#34;true&#38;#34;/&#38;#62; -->
+      <Sequence>  <!-- 通訊 -->
         <Recv target="/ex/move_to_transfer_area" timeout="3600" response="{move_to_transfer_area_recv}"/>
         <JsonGetString json="{move_to_transfer_area_recv}" path="/task_id" required="true" default="" value="{move_to_transfer_area_task_id}" output_type="string"/>
         <JsonGetString json="{move_to_transfer_area_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}" output_type="string"/>
         <JsonGetString json="{move_to_transfer_area_recv}" path="/site_id" required="true" default="" value="{theta}" output_type="string"/>
       </Sequence>
-      <Sequence>
+      <!-- BT_EDITOR_HIDDEN
+        <NavMove id="10013" wait_time="10000" __editor_hidden="true"/>
+      -->
+      <Sequence>  <!-- 通訊 -->
         <SetBlackboard output_key="move_to_transfer_area_result" value="done"/>
         <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{move_to_transfer_area_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_transfer_area_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_transfer_area_resp}"/>
         <Send target="/fx/move_to_transfer_area" request="{move_to_transfer_area_resp}"/>

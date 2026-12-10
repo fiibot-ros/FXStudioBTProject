@@ -10,11 +10,6 @@
     },
     {
       "parentPath": [],
-      "order": 1,
-      "xml": "<Sequence __editor_comment=\"%E9%80%9A%E8%A8%8A\" __editor_hidden=\"true\" __editor_uuid=\"node-1796779625489-dfnyd384wgq\">\n  <Recv target=\"/ex/put_reel_to_buffer\" timeout=\"3600.0\" response=\"{put_reel_to_buffer_recv}\" __editor_uuid=\"node-1796779625489-n6iqavgw6\"/>\n  <JsonGetString json=\"{put_reel_to_buffer_recv}\" path=\"/task_id\" required=\"true\" default=\"\" value=\"{put_reel_to_buffer_task_id}\" output_type=\"string\" __editor_uuid=\"node-1796779625489-egazux0fty\"/>\n</Sequence>"
-    },
-    {
-      "parentPath": [],
       "order": 6,
       "xml": "<DataTransform input=\"{barcode}\" target_type=\"int\" output=\"{barcode_int}\" __editor_hidden=\"true\" __editor_uuid=\"node-1796779625489-ksxou5k8m8\"/>"
     },
@@ -22,11 +17,6 @@
       "parentPath": [],
       "order": 7,
       "xml": "<SetSlotSerialNumber storage_name=\"buffer\" row=\"{slot_row}\" col=\"{slot_col}\" serial_number=\"{barcode_int}\" __editor_hidden=\"true\" __editor_uuid=\"node-1796779625489-yirlmvg1rzf\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 9,
-      "xml": "<Sequence __editor_comment=\"%E9%80%9A%E8%A8%8A\" __editor_hidden=\"true\" __editor_uuid=\"node-1796779625489-6kkc541pe1u\">\n  <SetBlackboard output_key=\"buffer_put_ok\" value=\"true\" __editor_uuid=\"node-1796779625489-w1z8102gnzj\"/>\n  <JsonBuild fields=\"[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{put_reel_to_buffer_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;buffer_put_ok&#34;,&#34;input_port&#34;:&#34;{buffer_put_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]\" json=\"{put_reel_to_buffer_resp}\" __editor_uuid=\"node-1796779625489-fmdfgvwnrhs\"/>\n  <Send target=\"/fx/put_reel_to_buffer\" request=\"{put_reel_to_buffer_resp}\" __editor_uuid=\"node-1796779625489-f1blznfiyxu\"/>\n</Sequence>"
     }
   ],
   "nodes": [
@@ -39,12 +29,36 @@
       "path": [
         0
       ],
+      "uuid": "node-1796779625489-dfnyd384wgq",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "node-1796779625489-n6iqavgw6",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "node-1796779625489-egazux0fty",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        1
+      ],
       "uuid": "node-1796779625489-9d2d2237vu",
       "type": "Sequence"
     },
     {
       "path": [
-        0,
+        1,
         0
       ],
       "uuid": "node-1796779625489-esdnlltdzj7",
@@ -52,7 +66,7 @@
     },
     {
       "path": [
-        0,
+        1,
         1
       ],
       "uuid": "node-1796779625489-703uf252qv",
@@ -60,33 +74,65 @@
     },
     {
       "path": [
-        1
+        2
       ],
       "uuid": "node-1796779625489-2bhh43xe8im",
       "type": "DataTransform"
     },
     {
       "path": [
-        2
+        3
       ],
       "uuid": "node-1796779625489-yrgru647rc",
       "type": "SubTreePlus"
     },
     {
       "path": [
-        3
+        4
       ],
       "uuid": "node-1796779625489-davr58ogk8",
       "type": "SetSlotState"
     },
     {
       "path": [
-        4
+        5
       ],
       "uuid": "node-1796779625489-waj2tw2b7jt",
       "type": "PrintStorage"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "node-1796779625489-6kkc541pe1u",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        6,
+        0
+      ],
+      "uuid": "node-1796779625489-w1z8102gnzj",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        6,
+        1
+      ],
+      "uuid": "node-1796779625489-fmdfgvwnrhs",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        6,
+        2
+      ],
+      "uuid": "node-1796779625489-f1blznfiyxu",
+      "type": "Send"
     }
   ],
   "source": "smt_put_reel_to_buffer.xml",
-  "sourceDigest": "sha256:f626ddc092aa2da0ab591fe5388e560c0642d2135029cefbf68597d7354e64b1"
+  "sourceDigest": "sha256:4e4e5a5155b5ed9f61817cc36289cf845f2ef54db50fd0a35ed17b5b90f8173e"
 }

@@ -160,23 +160,7 @@
       "path": [
         1
       ],
-      "uuid": "21e9fa6f-f993-4630-943f-a3974f185cf7",
-      "type": "Sequence"
-    },
-    {
-      "path": [
-        1,
-        0
-      ],
-      "uuid": "019aec8c-59c2-472d-836b-8c7085432504",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        1,
-        1
-      ],
-      "uuid": "10313e94-5aab-4208-9428-4d0f1835259f",
+      "uuid": "6c971cbd-89c1-4734-a9cd-2bdf44793526",
       "type": "SubTreePlus"
     },
     {
@@ -330,23 +314,7 @@
       "path": [
         3
       ],
-      "uuid": "0cfea352-ad3b-4e82-9973-7c5a5ea46458",
-      "type": "Sequence"
-    },
-    {
-      "path": [
-        3,
-        0
-      ],
-      "uuid": "9d2a42f2-1493-4584-8b06-a4c15ed5f348",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        3,
-        1
-      ],
-      "uuid": "206b3c3f-db4d-41fd-b199-3985409eebc5",
+      "uuid": "40c785f1-daa9-431b-99a1-bd19701862f8",
       "type": "SubTreePlus"
     },
     {
@@ -500,23 +468,7 @@
       "path": [
         5
       ],
-      "uuid": "108cfe6a-45f0-4b61-ad0b-7d1321ca1404",
-      "type": "Sequence"
-    },
-    {
-      "path": [
-        5,
-        0
-      ],
-      "uuid": "c48be4f7-5d08-43ba-902d-d1e3045937ec",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        5,
-        1
-      ],
-      "uuid": "05f44756-2d8a-4e51-8074-70cfbf89a31f",
+      "uuid": "37f6485c-b88f-4dea-8e1f-0f3994cc7385",
       "type": "SubTreePlus"
     },
     {
@@ -696,23 +648,7 @@
       "path": [
         7
       ],
-      "uuid": "4b912cba-796a-4650-8889-9e835a3111f4",
-      "type": "Sequence"
-    },
-    {
-      "path": [
-        7,
-        0
-      ],
-      "uuid": "98920027-8c5c-4292-8092-aa2a0ea58408",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        7,
-        1
-      ],
-      "uuid": "68842177-c9de-4c7f-a4cc-cbf4c0c6b6f1",
+      "uuid": "4c5f18bd-8379-4b75-815d-9e2cf8ab8e62",
       "type": "SubTreePlus"
     },
     {
@@ -890,23 +826,7 @@
       "path": [
         9
       ],
-      "uuid": "9adb8d41-234d-45ed-acba-a1d13e43d930",
-      "type": "Sequence"
-    },
-    {
-      "path": [
-        9,
-        0
-      ],
-      "uuid": "7c5a9d8d-a6f3-47d9-b56b-54097b53d65e",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        9,
-        1
-      ],
-      "uuid": "803be145-3948-4d30-9374-c7a0ce524354",
+      "uuid": "9c94d469-13a0-439e-9165-a9ee36cd62ce",
       "type": "SubTreePlus"
     },
     {
@@ -1084,23 +1004,7 @@
       "path": [
         11
       ],
-      "uuid": "bf6070bd-7f24-44ba-9f7a-21f1e9e4d24e",
-      "type": "Sequence"
-    },
-    {
-      "path": [
-        11,
-        0
-      ],
-      "uuid": "d0bd1229-7966-445e-91b1-bfef601817c4",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        11,
-        1
-      ],
-      "uuid": "3870c472-a2a9-42f6-82e5-f39e5c184222",
+      "uuid": "435aff37-82c2-4aee-854e-168ff7fba802",
       "type": "SubTreePlus"
     },
     {
@@ -1112,5 +1016,5 @@
     }
   ],
   "source": "inbound_take_out_buffer_n3.xml",
-  "sourceDigest": "sha256:a0fd8cf0a7a6bafe5926087ff5890663c0c693969f3cf8f6195787fac9278205"
+  "sourceDigest": "sha256:6f386ed8a811ad9df7c4f453782006590dec80a8e79f08b82a0d71f0f87153f4"
 }

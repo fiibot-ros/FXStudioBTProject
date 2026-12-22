@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="robot_recover_test">
+  <TreeNodesModel>
+    <SubTree ID="robot_recover_test">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="robot_recover_test">
+    <Sequence>
+      <GetLastMotion point_id="{last_motion_point_id}" yaml_file="{last_motion_yaml_file}" group="{last_motion_group}" planner_id="{last_motion_planner_id}" velocity_scaling="{last_motion_velocity_scaling}" acceleration_scaling="{last_motion_acceleration_scaling}" position_check="{last_motion_position_check}"/>
+      <MotionRecover safe_paths="42,41,3,5;44,43,3,5;46,45,3,5;143,41,3,5;144,43,3,5;145,45,3,5;242,241,203,20;244,243,203,20;246,245,203,20;263,241,203,20;264,243,203,20;265,245,203,20;232,231,237,217,216,20;234,233,237,217,216,20;236,235,237,217,216,20;253,231,237,217,216,20;254,233,237,217,216,20;255,235,237,217,216,20;22,24,4;23,24,4;6,10,5;8,10,5;9,10,5;121,122,20;123,122,20;2,4;62,61,25,4;64,63,25,4;66,65,25,4;52,51,59,29,25,4;54,53,59,29,25,4;56,55,59,29,25,4" velocity_scaling="0.5" acc="0.1" timeout="30" point_id="{last_motion_point_id}" yaml_file="points_1014.yaml"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

@@ -6,29 +6,28 @@
     {
       "parentPath": [],
       "order": 1,
-      "xml": "<NavMove id=\"10013\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"edb9db16-1ec7-4197-a748-79bb5a5ffced\"/>"
+      "xml": "<NavMove id=\"11162\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"node-1797655028897-jq8pazbfikt\"/>"
     }
   ],
   "nodes": [
     {
       "path": [],
-      "uuid": "56eeb8de-8d16-473d-83f8-217f69a52364",
+      "uuid": "node-1797505351395-vt4f8riz1qp",
       "type": "Sequence"
     },
     {
       "path": [
         0
       ],
-      "uuid": "80865466-c117-4f16-9ae9-0e6fc47fe831",
-      "type": "Sequence",
-      "comment": "通訊"
+      "uuid": "node-1797505351395-cvy8jeagcyo",
+      "type": "Sequence"
     },
     {
       "path": [
         0,
         0
       ],
-      "uuid": "0b12f199-6f9a-4c68-82b8-823912249cbb",
+      "uuid": "node-1797505351395-c3smfb2au7b",
       "type": "Recv"
     },
     {
@@ -36,7 +35,7 @@
         0,
         1
       ],
-      "uuid": "8c37dc4b-06d9-4cce-8d8a-0f3dc483ee50",
+      "uuid": "node-1797505351395-to6b5h753ha",
       "type": "JsonGetString"
     },
     {
@@ -44,7 +43,7 @@
         0,
         2
       ],
-      "uuid": "e31ef745-c8e9-4c6c-919a-a19093462b63",
+      "uuid": "node-1797505351395-jry9ktaq5g",
       "type": "JsonGetString"
     },
     {
@@ -52,23 +51,22 @@
         0,
         3
       ],
-      "uuid": "4a021217-46a1-49e0-8d78-1eead49a0a03",
+      "uuid": "node-1797505351395-256plk34gum",
       "type": "JsonGetString"
     },
     {
       "path": [
         1
       ],
-      "uuid": "66d5de5d-8811-4e43-b0c1-e2a0922b1496",
-      "type": "Sequence",
-      "comment": "通訊"
+      "uuid": "node-1797505351395-136jc0qi5vwg",
+      "type": "Sequence"
     },
     {
       "path": [
         1,
         0
       ],
-      "uuid": "c65e1550-06d5-4f8d-b4dc-a428db900476",
+      "uuid": "node-1797505351395-3z1wbusrof1",
       "type": "SetBlackboard"
     },
     {
@@ -76,7 +74,7 @@
         1,
         1
       ],
-      "uuid": "d7085a11-a9a4-4b4d-a9a1-23ee774836ab",
+      "uuid": "node-1797505351395-mc9vrszwo2h",
       "type": "JsonBuild"
     },
     {
@@ -84,7 +82,7 @@
         1,
         2
       ],
-      "uuid": "3afdaf19-5beb-415e-b79a-d83b48d3be6a",
+      "uuid": "node-1797505351395-4vw0er8kugu",
       "type": "Send"
     }
   ],

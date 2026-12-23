@@ -6,14 +6,14 @@
   "nodes": [
     {
       "path": [],
-      "uuid": "b09785a8-5e8a-4ba1-a10b-d9b99b3500e3",
+      "uuid": "node-1797505351613-5mbafpagem7",
       "type": "Switch12"
     },
     {
       "path": [
         0
       ],
-      "uuid": "c67e634a-5ec4-449f-bb4a-c6db9c690325",
+      "uuid": "node-1797505351613-xfbx08em0pe",
       "type": "Sequence"
     },
     {
@@ -21,7 +21,7 @@
         0,
         0
       ],
-      "uuid": "ff6edc98-cd26-4723-8eb7-c034a0b28bd3",
+      "uuid": "node-1797505351613-8tutkqkyhpp",
       "type": "MoveJointEx"
     },
     {
@@ -29,7 +29,7 @@
         0,
         1
       ],
-      "uuid": "1fc6e3bf-b7fe-4380-82fb-21a3a2b4136a",
+      "uuid": "node-1797505351613-i780uhvm3v",
       "type": "MoveJointEx"
     },
     {
@@ -37,7 +37,7 @@
         0,
         2
       ],
-      "uuid": "b12d4300-bd6b-4942-bc7e-48a11a9ea099",
+      "uuid": "node-1797505351613-h1prapaid3n",
       "type": "GripperCmd"
     },
     {
@@ -45,7 +45,7 @@
         0,
         3
       ],
-      "uuid": "9cfb5b4c-5da8-44e8-a19f-074e8ed393fe",
+      "uuid": "node-1797505351613-en5mxetdlh5",
       "type": "Wait"
     },
     {
@@ -53,7 +53,7 @@
         0,
         4
       ],
-      "uuid": "2eb92c98-b042-417c-a210-9fbf7671091e",
+      "uuid": "node-1797505351613-m8nqyj7z9sf",
       "type": "MoveJointEx"
     },
     {
@@ -61,7 +61,7 @@
         0,
         5
       ],
-      "uuid": "6c162c80-9e64-4f77-b785-7361da20ed00",
+      "uuid": "node-1797505351613-45hlxh3b5z",
       "type": "Parallel"
     },
     {
@@ -70,7 +70,7 @@
         5,
         0
       ],
-      "uuid": "127afcad-7429-43bd-bbd4-b83b818223c7",
+      "uuid": "node-1797505351613-fkadkydjd2i",
       "type": "MoveJoints"
     },
     {
@@ -79,7 +79,7 @@
         5,
         1
       ],
-      "uuid": "f3c114bd-8511-41c2-835f-e273024936af",
+      "uuid": "node-1797505351613-c7lrolxslvl",
       "type": "MoveJoints"
     },
     {
@@ -88,7 +88,7 @@
         5,
         2
       ],
-      "uuid": "8918afbe-6b5b-4197-9740-e9ce92d3c0d0",
+      "uuid": "node-1797505351613-qqg2qjsymzd",
       "type": "MoveJointEx"
     },
     {
@@ -96,7 +96,7 @@
         0,
         6
       ],
-      "uuid": "a27c6d6c-4c30-417f-af00-ef4e931e38a3",
+      "uuid": "node-1797505351613-vsd6zjq9ke9",
       "type": "MoveJointEx"
     },
     {
@@ -104,7 +104,7 @@
         0,
         7
       ],
-      "uuid": "dcc93481-c451-45fc-a853-60abb4ec5042",
+      "uuid": "node-1797505351613-nt6ao4h7c1",
       "type": "MoveJointEx"
     },
     {
@@ -112,7 +112,7 @@
         0,
         8
       ],
-      "uuid": "2df5709e-85f9-4d7f-adfb-fc21d122f3d3",
+      "uuid": "node-1797505351613-x3bls3bmct",
       "type": "Parallel"
     },
     {
@@ -121,7 +121,7 @@
         8,
         0
       ],
-      "uuid": "83fe5568-db20-42db-a14a-0eb9fa747f9c",
+      "uuid": "node-1797505351613-g4mp0nlujn",
       "type": "GripperCmd"
     },
     {
@@ -130,7 +130,7 @@
         8,
         1
       ],
-      "uuid": "c340d3a4-d77d-4c61-82f8-8158b2579cb5",
+      "uuid": "node-1797505351613-kq3er6wipec",
       "type": "GripperCmd"
     },
     {
@@ -138,7 +138,7 @@
         0,
         9
       ],
-      "uuid": "4a3f0dd1-e437-414a-9aee-242045d6a8b5",
+      "uuid": "node-1797505351613-nqim93zy2an",
       "type": "Wait"
     },
     {
@@ -146,7 +146,7 @@
         0,
         10
       ],
-      "uuid": "fb43c1dd-3392-4458-97e5-d1c33d46b1eb",
+      "uuid": "node-1797505351613-1ipsagkwnqt",
       "type": "MoveJointEx"
     },
     {
@@ -154,14 +154,14 @@
         0,
         11
       ],
-      "uuid": "0f05ad63-f6ef-4b96-9d5e-bcb88dabafd2",
+      "uuid": "node-1797505351613-jfumg7m3aek",
       "type": "MoveJointEx"
     },
     {
       "path": [
         1
       ],
-      "uuid": "c3656e32-fcdc-4ede-a4f9-fb004741a7f0",
+      "uuid": "node-1797505351613-y2lwuogog5",
       "type": "Sequence"
     },
     {
@@ -169,14 +169,14 @@
         1,
         0
       ],
-      "uuid": "ad8cc03b-1782-4d3e-ba8c-ad668b317670",
+      "uuid": "node-1797505351613-96aa887w42n",
       "type": "AlwaysSuccess"
     },
     {
       "path": [
         2
       ],
-      "uuid": "03e2348a-3832-4180-8b65-076cf8cc84cd",
+      "uuid": "node-1797505351613-wx6h4nn4std",
       "type": "Sequence"
     },
     {
@@ -184,7 +184,7 @@
         2,
         0
       ],
-      "uuid": "d46e0f6a-9173-4efd-8017-8560a4e73ad6",
+      "uuid": "node-1797505351613-w6ntymh69oc",
       "type": "MoveJointEx"
     },
     {
@@ -192,7 +192,7 @@
         2,
         1
       ],
-      "uuid": "d6df241b-e4a4-450c-aa9d-4a25024cfdac",
+      "uuid": "node-1797505351613-msuattpt2v",
       "type": "MoveJointEx"
     },
     {
@@ -200,7 +200,7 @@
         2,
         2
       ],
-      "uuid": "2c2023d4-6155-48c4-9e82-2c92e41d16c7",
+      "uuid": "node-1797505351613-6c6c048vfcf",
       "type": "GripperCmd"
     },
     {
@@ -208,7 +208,7 @@
         2,
         3
       ],
-      "uuid": "090e2430-c768-49ee-85dd-e29fcb926287",
+      "uuid": "node-1797505351613-myllervwdni",
       "type": "Wait"
     },
     {
@@ -216,7 +216,7 @@
         2,
         4
       ],
-      "uuid": "d0f34c1f-fcc2-4dd8-87d6-2ea3f8decbbf",
+      "uuid": "node-1797505351613-2l9n1uu9dfa",
       "type": "MoveJointEx"
     },
     {
@@ -224,7 +224,7 @@
         2,
         5
       ],
-      "uuid": "1ca15ad0-2f6c-4459-ad67-6c4af4b1ca45",
+      "uuid": "node-1797505351613-kgce98u1lf",
       "type": "Parallel"
     },
     {
@@ -233,7 +233,7 @@
         5,
         0
       ],
-      "uuid": "086cfa9a-abc0-494b-b5a5-424c6e6a0a10",
+      "uuid": "node-1797505351613-10qenzdpuc3b",
       "type": "MoveJoints"
     },
     {
@@ -242,7 +242,7 @@
         5,
         1
       ],
-      "uuid": "d40598af-63dc-452c-b0d5-8759d94fc6cc",
+      "uuid": "node-1797505351613-2dlr21x5tdi",
       "type": "MoveJoints"
     },
     {
@@ -251,7 +251,7 @@
         5,
         2
       ],
-      "uuid": "32c80d73-8401-4fb3-8a95-d3486a4c096c",
+      "uuid": "node-1797505351613-azd4e3lg1kc",
       "type": "MoveJointEx"
     },
     {
@@ -259,7 +259,7 @@
         2,
         6
       ],
-      "uuid": "adedbcf3-8ce7-4d69-89f8-058989efd310",
+      "uuid": "node-1797505351613-vvgrhp1kecr",
       "type": "MoveJointEx"
     },
     {
@@ -267,7 +267,7 @@
         2,
         7
       ],
-      "uuid": "0f91ba7d-ba34-4be5-afbf-0248b6f9f1bf",
+      "uuid": "node-1797505351613-ym6624ra0x",
       "type": "MoveJointEx"
     },
     {
@@ -275,7 +275,7 @@
         2,
         8
       ],
-      "uuid": "d97d7267-938b-406c-b3df-1d0fa2dbdee3",
+      "uuid": "node-1797505351613-1srft2ltdkh",
       "type": "Parallel"
     },
     {
@@ -284,7 +284,7 @@
         8,
         0
       ],
-      "uuid": "1f2754a8-078b-4085-89f9-85326ccf7ad2",
+      "uuid": "node-1797505351613-tfux5xlvbp",
       "type": "GripperCmd"
     },
     {
@@ -293,7 +293,7 @@
         8,
         1
       ],
-      "uuid": "1444f508-9229-425f-9e45-58c6945e3b6c",
+      "uuid": "node-1797505351613-o131syygfbi",
       "type": "GripperCmd"
     },
     {
@@ -301,7 +301,7 @@
         2,
         9
       ],
-      "uuid": "b237268c-f948-4eb4-a640-bf69b614122e",
+      "uuid": "node-1797505351613-266hor7bpdb",
       "type": "Wait"
     },
     {
@@ -309,7 +309,7 @@
         2,
         10
       ],
-      "uuid": "ca3d361b-79e6-4515-b7ec-1befc3dab2e6",
+      "uuid": "node-1797505351613-35lvilahbhv",
       "type": "MoveJointEx"
     },
     {
@@ -317,14 +317,14 @@
         2,
         11
       ],
-      "uuid": "7e0474bd-16b7-449b-8700-f8e58e724e56",
+      "uuid": "node-1797505351613-2nl0req41he",
       "type": "MoveJointEx"
     },
     {
       "path": [
         3
       ],
-      "uuid": "ff601b25-7766-4de1-87d6-e840e231fd90",
+      "uuid": "node-1797505351613-uh4sxt6x0u",
       "type": "Sequence"
     },
     {
@@ -332,14 +332,14 @@
         3,
         0
       ],
-      "uuid": "2ad1787c-4c97-4718-b2fc-50a18aef75f7",
+      "uuid": "node-1797505351613-zmz5qcqqbej",
       "type": "AlwaysSuccess"
     },
     {
       "path": [
         4
       ],
-      "uuid": "530efaa0-7e1d-4600-91db-789511f05854",
+      "uuid": "node-1797505351613-03cpb2cjgo28",
       "type": "Sequence"
     },
     {
@@ -347,7 +347,7 @@
         4,
         0
       ],
-      "uuid": "cf6831bc-7ed3-4b9b-b0a6-34f0eac270dc",
+      "uuid": "node-1797505351613-uuhj5sj0sfb",
       "type": "MoveJointEx"
     },
     {
@@ -355,7 +355,7 @@
         4,
         1
       ],
-      "uuid": "a809abcb-30d7-4c5e-9ed8-e0150bc375af",
+      "uuid": "node-1797505351613-tmyufjesf6b",
       "type": "MoveJointEx"
     },
     {
@@ -363,7 +363,7 @@
         4,
         2
       ],
-      "uuid": "994c36f3-3d9c-4dc6-9334-98034ef140f4",
+      "uuid": "node-1797505351613-b0k0pihrxbm",
       "type": "GripperCmd"
     },
     {
@@ -371,7 +371,7 @@
         4,
         3
       ],
-      "uuid": "f7266478-e14b-4d49-a4e8-69278558162a",
+      "uuid": "node-1797505351613-jvx6jfi35j",
       "type": "Wait"
     },
     {
@@ -379,7 +379,7 @@
         4,
         4
       ],
-      "uuid": "9e39b71d-e97e-4f82-a116-03f435d5b58f",
+      "uuid": "node-1797505351613-00z64lg90391b",
       "type": "MoveJointEx"
     },
     {
@@ -387,7 +387,7 @@
         4,
         5
       ],
-      "uuid": "a4b24245-9f8d-4d3f-a42e-628cf8357be4",
+      "uuid": "node-1797505351613-62y36kft9rj",
       "type": "Parallel"
     },
     {
@@ -396,7 +396,7 @@
         5,
         0
       ],
-      "uuid": "26a5feaa-23ed-4be2-a83f-323f3e828647",
+      "uuid": "node-1797505351613-nzbiq8rfbac",
       "type": "MoveJoints"
     },
     {
@@ -405,7 +405,7 @@
         5,
         1
       ],
-      "uuid": "0662c2c2-6c2d-4c38-a04a-943bb682f418",
+      "uuid": "node-1797505351613-9ubrlv6wyj4",
       "type": "MoveJoints"
     },
     {
@@ -414,7 +414,7 @@
         5,
         2
       ],
-      "uuid": "f7282b4f-d263-4c64-9f30-17b9acfdf85a",
+      "uuid": "node-1797505351613-nptysav1ree",
       "type": "MoveJointEx"
     },
     {
@@ -422,7 +422,7 @@
         4,
         6
       ],
-      "uuid": "3751ff1c-dec2-46f4-ac5d-e94ee8f31783",
+      "uuid": "node-1797505351613-qw72z8la1d",
       "type": "MoveJointEx"
     },
     {
@@ -430,7 +430,7 @@
         4,
         7
       ],
-      "uuid": "ac5c1fc6-3872-40db-b3b6-a256ec686c82",
+      "uuid": "node-1797505351613-1df25shexzh",
       "type": "MoveJointEx"
     },
     {
@@ -438,7 +438,7 @@
         4,
         8
       ],
-      "uuid": "b01ad911-ca79-44b8-952a-426027a9119a",
+      "uuid": "node-1797505351613-hlgnkxni8t",
       "type": "Parallel"
     },
     {
@@ -447,7 +447,7 @@
         8,
         0
       ],
-      "uuid": "657a9473-1786-48d1-8a5e-ff21a12f98b7",
+      "uuid": "node-1797505351613-tyf3cfl792r",
       "type": "GripperCmd"
     },
     {
@@ -456,7 +456,7 @@
         8,
         1
       ],
-      "uuid": "cb47bd63-3639-4e33-85cd-f9e4be00ed92",
+      "uuid": "node-1797505351613-fgn2yb5gtik",
       "type": "GripperCmd"
     },
     {
@@ -464,7 +464,7 @@
         4,
         9
       ],
-      "uuid": "ba9e1ac0-b5e3-4512-ba76-6379d84a1fbd",
+      "uuid": "node-1797505351613-jile21px6bb",
       "type": "Wait"
     },
     {
@@ -472,7 +472,7 @@
         4,
         10
       ],
-      "uuid": "0d83de96-4ecf-4340-8ce3-f9c011b6a0e3",
+      "uuid": "node-1797505351613-mznbx4tpak",
       "type": "MoveJointEx"
     },
     {
@@ -480,14 +480,14 @@
         4,
         11
       ],
-      "uuid": "034d993c-14f0-488d-888a-790fc86c619f",
+      "uuid": "node-1797505351613-qvjs98wzmq9",
       "type": "MoveJointEx"
     },
     {
       "path": [
         5
       ],
-      "uuid": "dda064f6-c7ec-434c-a8ef-602e8b432075",
+      "uuid": "node-1797505351613-znpry1wepzd",
       "type": "Sequence"
     },
     {
@@ -495,14 +495,14 @@
         5,
         0
       ],
-      "uuid": "c9437946-e865-4891-9071-3475fd6d5839",
+      "uuid": "node-1797505351613-f7n7i41fr0d",
       "type": "AlwaysSuccess"
     },
     {
       "path": [
         6
       ],
-      "uuid": "c5f1e94f-f475-4018-87d0-8ac2aad86e18",
+      "uuid": "node-1797505351613-yct3duc2eah",
       "type": "Sequence"
     },
     {
@@ -510,7 +510,7 @@
         6,
         0
       ],
-      "uuid": "b96e20b2-ef63-4135-bd7c-35b154b266d3",
+      "uuid": "node-1797505351613-glwd5gtxjhe",
       "type": "MoveJointEx"
     },
     {
@@ -518,7 +518,7 @@
         6,
         1
       ],
-      "uuid": "cacd3228-45be-4819-867c-40faf6f92752",
+      "uuid": "node-1797505351613-z47tqpid1l",
       "type": "MoveJointEx"
     },
     {
@@ -526,7 +526,7 @@
         6,
         2
       ],
-      "uuid": "36a0eb3d-6ec6-4a04-b8aa-2f9b27f472eb",
+      "uuid": "node-1797505351613-llrnrdui4js",
       "type": "GripperCmd"
     },
     {
@@ -534,7 +534,7 @@
         6,
         3
       ],
-      "uuid": "bf60b6c0-3634-484e-aadf-41b285c2efc9",
+      "uuid": "node-1797505351613-mdyaw1gyybl",
       "type": "Wait"
     },
     {
@@ -542,7 +542,7 @@
         6,
         4
       ],
-      "uuid": "473582e9-d2aa-4c51-bda4-f18d716a6f15",
+      "uuid": "node-1797505351613-e9kypdk2btp",
       "type": "MoveJointEx"
     },
     {
@@ -550,7 +550,7 @@
         6,
         5
       ],
-      "uuid": "bb1e7693-04e4-45e1-9889-beb523f847c3",
+      "uuid": "node-1797505351613-ffjdw0sy3um",
       "type": "Parallel"
     },
     {
@@ -559,7 +559,7 @@
         5,
         0
       ],
-      "uuid": "559f496d-fca5-4b6b-8ff4-ab43951afb97",
+      "uuid": "node-1797505351613-ysg5pbpc07",
       "type": "MoveJoints"
     },
     {
@@ -568,7 +568,7 @@
         5,
         1
       ],
-      "uuid": "deceec3f-4533-4c13-a287-b94854784ead",
+      "uuid": "node-1797505351613-dpfcke2ideh",
       "type": "MoveJoints"
     },
     {
@@ -577,7 +577,7 @@
         5,
         2
       ],
-      "uuid": "d38bb1be-0573-478a-9c00-11232abdd064",
+      "uuid": "node-1797505351613-bryfn0gqcrh",
       "type": "MoveJointEx"
     },
     {
@@ -585,7 +585,7 @@
         6,
         6
       ],
-      "uuid": "399cf10b-8d15-4001-861f-12e5f7ed2217",
+      "uuid": "node-1797505351613-rn98qvxdipp",
       "type": "MoveJointContinueEx"
     },
     {
@@ -593,7 +593,7 @@
         6,
         7
       ],
-      "uuid": "108082b1-c1c8-4c5d-938f-761084ab120e",
+      "uuid": "node-1797505351613-ctujl1vs5jl",
       "type": "MoveJointEx"
     },
     {
@@ -601,7 +601,7 @@
         6,
         8
       ],
-      "uuid": "e73c7edf-ae37-40fc-8e04-5a361c68425e",
+      "uuid": "node-1797505351613-bd5z9eopkgv",
       "type": "MoveJointEx"
     },
     {
@@ -609,7 +609,7 @@
         6,
         9
       ],
-      "uuid": "f8a170e8-8942-4345-afe6-b12579e557c3",
+      "uuid": "node-1797505351613-e9qxy9a6z1l",
       "type": "Parallel"
     },
     {
@@ -618,7 +618,7 @@
         9,
         0
       ],
-      "uuid": "b41762d3-cca5-45ec-ad02-ef5feac13fa7",
+      "uuid": "node-1797505351613-84uf9i2z4ah",
       "type": "GripperCmd"
     },
     {
@@ -627,7 +627,7 @@
         9,
         1
       ],
-      "uuid": "bc125735-8041-41e6-b9d1-5b80f73ed1c1",
+      "uuid": "node-1797505351613-s3kkuep6jb",
       "type": "GripperCmd"
     },
     {
@@ -635,7 +635,7 @@
         6,
         10
       ],
-      "uuid": "e16a0199-c411-48cd-a889-bc58bc6051c0",
+      "uuid": "node-1797505351613-ciyhkxmlazr",
       "type": "Wait"
     },
     {
@@ -643,7 +643,7 @@
         6,
         11
       ],
-      "uuid": "677b11f1-d87b-4d25-86b5-4763960db33c",
+      "uuid": "node-1797505351613-qakicujyac",
       "type": "MoveJointEx"
     },
     {
@@ -651,14 +651,14 @@
         6,
         12
       ],
-      "uuid": "5476a767-c809-49c4-b699-b55f13742f99",
+      "uuid": "node-1797505351613-9rub0cplu1p",
       "type": "MoveJointContinueEx"
     },
     {
       "path": [
         7
       ],
-      "uuid": "b2aeec86-8e34-406b-b340-dfd24c38aebb",
+      "uuid": "node-1797505351613-7my5o9m2hmx",
       "type": "Sequence"
     },
     {
@@ -666,14 +666,14 @@
         7,
         0
       ],
-      "uuid": "5dd2bbca-fe7c-465b-9e66-b4999f2fecb7",
+      "uuid": "node-1797505351613-vi4d1xefi1",
       "type": "AlwaysSuccess"
     },
     {
       "path": [
         8
       ],
-      "uuid": "fd7e2515-31af-4450-94cf-16023d9e0348",
+      "uuid": "node-1797505351613-jmcj3v52kao",
       "type": "Sequence"
     },
     {
@@ -681,7 +681,7 @@
         8,
         0
       ],
-      "uuid": "ede00930-5ce3-46ee-9cb7-e6d374193d4f",
+      "uuid": "node-1797505351613-adfgdxl27qs",
       "type": "MoveJointEx"
     },
     {
@@ -689,7 +689,7 @@
         8,
         1
       ],
-      "uuid": "0e19b9f4-7beb-4c6e-aaf1-baa1ec0338ab",
+      "uuid": "node-1797505351613-5bfjzuwcf45",
       "type": "MoveJointEx"
     },
     {
@@ -697,7 +697,7 @@
         8,
         2
       ],
-      "uuid": "f7c8141d-9f51-4f45-a5b7-38de45803932",
+      "uuid": "node-1797505351613-4b16u82u63",
       "type": "GripperCmd"
     },
     {
@@ -705,7 +705,7 @@
         8,
         3
       ],
-      "uuid": "717b2652-9eb3-42e9-a2f7-156fe4144214",
+      "uuid": "node-1797505351613-cxb2vo6rog",
       "type": "Wait"
     },
     {
@@ -713,7 +713,7 @@
         8,
         4
       ],
-      "uuid": "4115772e-46c8-42cd-9273-8290436c7be3",
+      "uuid": "node-1797505351613-endns3bwg2v",
       "type": "MoveJointEx"
     },
     {
@@ -721,7 +721,7 @@
         8,
         5
       ],
-      "uuid": "85d467f7-9d3a-4df2-a562-cee9e966b073",
+      "uuid": "node-1797505351613-o0v9ecazx4p",
       "type": "Parallel"
     },
     {
@@ -730,7 +730,7 @@
         5,
         0
       ],
-      "uuid": "e62e3abb-62c9-425d-ab30-480114220669",
+      "uuid": "node-1797505351613-3z5luv41gq",
       "type": "MoveJointEx"
     },
     {
@@ -739,7 +739,7 @@
         5,
         1
       ],
-      "uuid": "a1de9101-53b9-43d9-993e-d34873d0c221",
+      "uuid": "node-1797505351613-xlpa3zf8owa",
       "type": "MoveJoints"
     },
     {
@@ -748,7 +748,7 @@
         5,
         2
       ],
-      "uuid": "37b95989-261a-439b-883d-b0b9e57920c0",
+      "uuid": "node-1797505351613-u1dpugo0d6b",
       "type": "MoveJoints"
     },
     {
@@ -756,7 +756,7 @@
         8,
         6
       ],
-      "uuid": "4fb0ba8f-2d95-4e66-a22c-35848db4ee23",
+      "uuid": "node-1797505351613-6di8lzcl2ru",
       "type": "MoveJointContinueEx"
     },
     {
@@ -764,7 +764,7 @@
         8,
         7
       ],
-      "uuid": "11225906-0f22-4e36-927d-3de641bb2252",
+      "uuid": "node-1797505351613-56wh75wqthk",
       "type": "MoveJointEx"
     },
     {
@@ -772,7 +772,7 @@
         8,
         8
       ],
-      "uuid": "102e6c54-cbd1-42ac-ad27-5be932cb60f8",
+      "uuid": "node-1797505351613-ksqj4u2rlwd",
       "type": "MoveJointEx"
     },
     {
@@ -780,7 +780,7 @@
         8,
         9
       ],
-      "uuid": "bbf414ce-b832-4b52-8624-a3dae31c33f9",
+      "uuid": "node-1797505351613-ftb0ni5lrfe",
       "type": "Parallel"
     },
     {
@@ -789,7 +789,7 @@
         9,
         0
       ],
-      "uuid": "7c861bba-d43a-405f-a109-8221158a47b4",
+      "uuid": "node-1797505351613-bb1dcjdnfdd",
       "type": "GripperCmd"
     },
     {
@@ -798,7 +798,7 @@
         9,
         1
       ],
-      "uuid": "a903d6ce-f966-4502-bd79-045a0d049dfa",
+      "uuid": "node-1797505351613-7rbxxzbvx6m",
       "type": "GripperCmd"
     },
     {
@@ -806,7 +806,7 @@
         8,
         10
       ],
-      "uuid": "adb641ff-d71c-4e5f-960b-ee18a8f3711d",
+      "uuid": "node-1797505351613-mkat7nzi4lr",
       "type": "Wait"
     },
     {
@@ -814,7 +814,7 @@
         8,
         11
       ],
-      "uuid": "065ffe9e-5586-4f43-8e60-22e6e13aedb9",
+      "uuid": "node-1797505351613-h7w5ylnhtgn",
       "type": "MoveJointEx"
     },
     {
@@ -822,14 +822,14 @@
         8,
         12
       ],
-      "uuid": "dddc9d2b-4bc5-481e-a578-a904c22afb3c",
+      "uuid": "node-1797505351613-lm5t6auaczp",
       "type": "MoveJointContinueEx"
     },
     {
       "path": [
         9
       ],
-      "uuid": "179443bd-4202-4367-9484-d7ff87c3c7ca",
+      "uuid": "node-1797505351613-ulytmm0h08",
       "type": "Sequence"
     },
     {
@@ -837,14 +837,14 @@
         9,
         0
       ],
-      "uuid": "cbd9df5a-b951-44ce-ace8-efc2798213b2",
+      "uuid": "node-1797505351613-sr62rkr6jd",
       "type": "AlwaysSuccess"
     },
     {
       "path": [
         10
       ],
-      "uuid": "b7d16e79-e545-4298-9a73-06828c994c7d",
+      "uuid": "node-1797505351613-7wti2xzwucg",
       "type": "Sequence"
     },
     {
@@ -852,7 +852,7 @@
         10,
         0
       ],
-      "uuid": "4ad64a99-845f-468d-94a2-90614a0d90c8",
+      "uuid": "node-1797505351613-u7flxnoqvd",
       "type": "MoveJointEx"
     },
     {
@@ -860,7 +860,7 @@
         10,
         1
       ],
-      "uuid": "371df18b-8ff1-4da9-a9d4-175636901f92",
+      "uuid": "node-1797505351613-bjyr8vwliuh",
       "type": "MoveJointEx"
     },
     {
@@ -868,7 +868,7 @@
         10,
         2
       ],
-      "uuid": "88082ef0-e174-40ae-a96a-305277704061",
+      "uuid": "node-1797505351613-gxganofo89",
       "type": "GripperCmd"
     },
     {
@@ -876,7 +876,7 @@
         10,
         3
       ],
-      "uuid": "41d991b4-df94-4297-a774-74b131d0babe",
+      "uuid": "node-1797505351613-4fr4wobcife",
       "type": "Wait"
     },
     {
@@ -884,7 +884,7 @@
         10,
         4
       ],
-      "uuid": "265e5f4b-942c-4f4f-b94d-fe54c5c14772",
+      "uuid": "node-1797505351613-n0asfa7zeya",
       "type": "MoveJointEx"
     },
     {
@@ -892,7 +892,7 @@
         10,
         5
       ],
-      "uuid": "e7626160-43e1-4bde-bbda-7f7090792eb6",
+      "uuid": "node-1797505351613-ug8nnl9b12h",
       "type": "Parallel"
     },
     {
@@ -901,7 +901,7 @@
         5,
         0
       ],
-      "uuid": "fcd5ca7d-480a-499c-8899-84f78d8af9a8",
+      "uuid": "node-1797505351613-kzyffp7xapi",
       "type": "MoveJointEx"
     },
     {
@@ -910,7 +910,7 @@
         5,
         1
       ],
-      "uuid": "eacfefe5-c9d3-4a21-a5ed-a18b0a3a08dc",
+      "uuid": "node-1797505351613-hgv251sergl",
       "type": "MoveJoints"
     },
     {
@@ -919,7 +919,7 @@
         5,
         2
       ],
-      "uuid": "b4d3fb7b-cf2b-467f-98b6-4bbedff1aa66",
+      "uuid": "node-1797505351613-tse1qosvh1",
       "type": "MoveJoints"
     },
     {
@@ -927,7 +927,7 @@
         10,
         6
       ],
-      "uuid": "bd163985-0520-43f9-8c54-aa40052886e5",
+      "uuid": "node-1797505351613-6duq93uv196",
       "type": "MoveJointContinueEx"
     },
     {
@@ -935,7 +935,7 @@
         10,
         7
       ],
-      "uuid": "b0792b5b-5a22-4fac-acac-5342569be07b",
+      "uuid": "node-1797505351613-c9qgb1pco0d",
       "type": "MoveJointEx"
     },
     {
@@ -943,7 +943,7 @@
         10,
         8
       ],
-      "uuid": "7d33e5b4-394c-47d2-9dfd-04ed8e50f891",
+      "uuid": "node-1797505351613-i523zhls77g",
       "type": "MoveJointEx"
     },
     {
@@ -951,7 +951,7 @@
         10,
         9
       ],
-      "uuid": "87e67407-719a-419b-9d64-427e269af445",
+      "uuid": "node-1797505351613-7mhxp0uf7es",
       "type": "Parallel"
     },
     {
@@ -960,7 +960,7 @@
         9,
         0
       ],
-      "uuid": "810dd2cd-934a-4aa1-96bb-1a5bc6ccc37c",
+      "uuid": "node-1797505351613-miouablz5oi",
       "type": "GripperCmd"
     },
     {
@@ -969,7 +969,7 @@
         9,
         1
       ],
-      "uuid": "79bfff75-9eec-45c6-9291-5633750314c2",
+      "uuid": "node-1797505351613-ncuzd4gfs7",
       "type": "GripperCmd"
     },
     {
@@ -977,7 +977,7 @@
         10,
         10
       ],
-      "uuid": "5fc7244a-2ae5-45a4-8836-003d47fedcfd",
+      "uuid": "node-1797505351613-5wn1g66hm9s",
       "type": "Wait"
     },
     {
@@ -985,7 +985,7 @@
         10,
         11
       ],
-      "uuid": "77289a7e-ac72-4e9c-b268-f462325c6c6e",
+      "uuid": "node-1797505351613-r9k4krrwml",
       "type": "MoveJointEx"
     },
     {
@@ -993,14 +993,14 @@
         10,
         12
       ],
-      "uuid": "398d2109-20e9-4af6-85b8-a9fcbb8d4a94",
+      "uuid": "node-1797505351613-yeqtkldxljd",
       "type": "MoveJointContinueEx"
     },
     {
       "path": [
         11
       ],
-      "uuid": "f39f3b1f-ba1f-48db-9dfe-020040de845a",
+      "uuid": "node-1797505351613-8mzj1v04iss",
       "type": "Sequence"
     },
     {
@@ -1008,14 +1008,14 @@
         11,
         0
       ],
-      "uuid": "5a03b432-abd3-407f-9aad-ef21f6e5c4f2",
+      "uuid": "node-1797505351613-z44w3qty34",
       "type": "AlwaysSuccess"
     },
     {
       "path": [
         12
       ],
-      "uuid": "05d34893-1b5d-4e9a-9090-f5d5450caac0",
+      "uuid": "node-1797505351613-fg3d8wwezyp",
       "type": "AlwaysFailure"
     }
   ],

@@ -10,18 +10,18 @@
     <Sequence>
       <Switch2 variable="{rack_type}" case_1="fixed" case_2="moved">
         <Sequence>
-          <SetBlackboard output_key="waist_pose_file" value="home_pose_007_waist_fix.yaml"/>
-          <SetBlackboard output_key="head_pose_file" value="home_pose_007_head_fix.yaml"/>
-          <SetBlackboard output_key="arm_pose_file" value="home_pose_007_arms_pick_fix.yaml"/>
+          <SetBlackboard output_key="waist_pose_file" value="home_pose_006_waist_fix.yaml"/>
+          <SetBlackboard output_key="head_pose_file" value="home_pose_006_head_fix.yaml"/>
+          <SetBlackboard output_key="arm_pose_file" value="home_pose_006_arms_pick_fix.yaml"/>
         </Sequence>
         <Sequence>
-          <SetBlackboard output_key="waist_pose_file" value="home_pose_007_waist_move.yaml"/>
-          <SetBlackboard output_key="head_pose_file" value="home_pose_007_head_move.yaml"/>
-          <SetBlackboard output_key="arm_pose_file" value="home_pose_007_arms_pick_move.yaml"/>
+          <SetBlackboard output_key="waist_pose_file" value="home_pose_006_waist_move.yaml"/>
+          <SetBlackboard output_key="head_pose_file" value="home_pose_006_head_move.yaml"/>
+          <SetBlackboard output_key="arm_pose_file" value="home_pose_006_arms_pick_move.yaml"/>
         </Sequence>
         <AlwaysFailure/>
       </Switch2>
-      <Parallel success_threshold="3" failure_threshold="1">
+      <Parallel success_threshold="4" failure_threshold="1">
         <MoveJointEx pt_id="{rack_layer}" yaml_file="{waist_pose_file}" velocity_scaling="1" acc="0.4" planner_id="PTP" timeout="" pos_check="true"/>
         <MoveJointEx pt_id="{rack_layer}" yaml_file="{head_pose_file}" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
         <GripperCmd side="right_hand" positions="0.01525,0.01525" wait_time="0.6" velocity="0.5" effort="1.0"/>

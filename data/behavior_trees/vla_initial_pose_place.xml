@@ -13,14 +13,14 @@
     <Sequence>
       <Switch2 variable="{rack_type}" case_1="fixed" case_2="moved">
         <Sequence>
-          <SetBlackboard output_key="waist_pose_file" value="home_pose_007_waist_fix.yaml"/>
-          <SetBlackboard output_key="head_pose_file" value="home_pose_007_head_fix.yaml"/>
-          <SetBlackboard output_key="arm_pose_file" value="home_pose_007_arms_place_fix.yaml"/>
+          <SetBlackboard output_key="waist_pose_file" value="home_pose_006_waist_fix.yaml"/>
+          <SetBlackboard output_key="head_pose_file" value="home_pose_006_head_fix.yaml"/>
+          <SetBlackboard output_key="arm_pose_file" value="home_pose_006_arms_place_fix.yaml"/>
         </Sequence>
         <Sequence>
-          <SetBlackboard output_key="waist_pose_file" value="home_pose_007_waist_move.yaml"/>
-          <SetBlackboard output_key="head_pose_file" value="home_pose_007_head_move.yaml"/>
-          <SetBlackboard output_key="arm_pose_file" value="home_pose_007_arms_place_move.yaml"/>
+          <SetBlackboard output_key="waist_pose_file" value="home_pose_006_waist_move.yaml"/>
+          <SetBlackboard output_key="head_pose_file" value="home_pose_006_head_move.yaml"/>
+          <SetBlackboard output_key="arm_pose_file" value="home_pose_006_arms_place_move.yaml"/>
         </Sequence>
         <AlwaysFailure/>
       </Switch2>

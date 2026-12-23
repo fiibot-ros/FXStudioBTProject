@@ -2,48 +2,26 @@
   "format": "fxstudio-bt-editor",
   "version": 3,
   "treeId": "smt_move_to_standby_area",
-  "hiddenBranches": [
-    {
-      "parentPath": [],
-      "order": 0,
-      "xml": "<NavMoveRelative x=\"-0.30\" y=\"0.0\" theta=\"0.0\" wait_time=\"0\" __editor_hidden=\"true\" __editor_uuid=\"b43f10bb-149b-4a89-a637-5747bc888f73\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 1,
-      "xml": "<NavMove id=\"\" wait_time=\"10006\" __editor_hidden=\"true\" __editor_uuid=\"af917615-30db-4309-920d-dfaa75b875b6\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 3,
-      "xml": "<NavMoveRelative x=\"-0.30\" y=\"0.0\" theta=\"0.0\" wait_time=\"0\" __editor_hidden=\"true\" __editor_uuid=\"b237cd8b-41ce-46f6-9955-6e05d89696fa\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 4,
-      "xml": "<NavMove id=\"\" wait_time=\"10006\" __editor_hidden=\"true\" __editor_uuid=\"09b0d2b1-38de-4f1b-9184-8168c279e91e\"/>"
-    }
-  ],
+  "hiddenBranches": [],
   "nodes": [
     {
       "path": [],
-      "uuid": "bfb05421-b2d7-4b59-ac25-2426c5fe84a0",
+      "uuid": "node-1797505351752-tpdnkwkhxkn",
       "type": "Sequence"
     },
     {
       "path": [
         0
       ],
-      "uuid": "b2e2f61a-f1ff-43cd-952a-f85d6e75ccec",
-      "type": "Sequence",
-      "comment": "通訊"
+      "uuid": "node-1797505351752-d8i758lyuw",
+      "type": "Sequence"
     },
     {
       "path": [
         0,
         0
       ],
-      "uuid": "7f824cf6-fbba-4e62-89e3-43ef9cf7a294",
+      "uuid": "node-1797505351752-zsdwhac1pf",
       "type": "Recv"
     },
     {
@@ -51,30 +29,29 @@
         0,
         1
       ],
-      "uuid": "4f2a67e6-16b9-4ebb-b147-888f659333b4",
+      "uuid": "node-1797505351752-qts9lvllueo",
       "type": "JsonGetString"
     },
     {
       "path": [
         1
       ],
-      "uuid": "569f7bb2-27b7-4662-9982-070c6391914e",
+      "uuid": "node-1797505351752-sr8um37hts",
       "type": "MoveJointEx"
     },
     {
       "path": [
         2
       ],
-      "uuid": "89af5d7b-b65e-4f81-9022-4df301315a15",
-      "type": "Sequence",
-      "comment": "通訊"
+      "uuid": "node-1797505351752-nlv5xtmmii",
+      "type": "Sequence"
     },
     {
       "path": [
         2,
         0
       ],
-      "uuid": "210e0266-c173-43fd-8779-cf33d1d17f5b",
+      "uuid": "node-1797505351752-udh1wlptwxc",
       "type": "SetBlackboard"
     },
     {
@@ -82,7 +59,7 @@
         2,
         1
       ],
-      "uuid": "6615782a-e717-4d4e-95d6-39954cebf6ea",
+      "uuid": "node-1797505351752-aihd616e7tm",
       "type": "JsonBuild"
     },
     {
@@ -90,7 +67,7 @@
         2,
         2
       ],
-      "uuid": "775789b9-975f-4f2f-b050-1cfa597164a6",
+      "uuid": "node-1797505351752-abaj7wbxlc",
       "type": "Send"
     }
   ],

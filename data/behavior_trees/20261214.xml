@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="20261214">
+  <TreeNodesModel>
+    <SubTree ID="20261214">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="20261214">
+    <Repeat num_cycles="10">
+      <SequenceStar>
+        <NavMove id="10001" wait_time=""/>
+        <Wait msec="8000"/>
+        <NavMove id="10002" wait_time=""/>
+        <Wait msec="8000"/>
+      </SequenceStar>
+    </Repeat>
+  </BehaviorTree>
+</root>

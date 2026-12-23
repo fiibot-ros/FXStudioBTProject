@@ -1,0 +1,22 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "position_mode",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "node-1797651099900-btf6bc969na",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "node-1797651099900-n6z7c9em7co",
+      "type": "DualArmImpedanceConfigCmd"
+    }
+  ],
+  "source": "position_mode.xml",
+  "sourceDigest": "sha256:4a34cff149bc75098ef03152a01ae900ec8ec08dc0700b24a6f902599539f555"
+}

@@ -1,0 +1,183 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "VLA_261204",
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 0,
+      "xml": "<NavMove id=\"10003\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"node-1797517729516-xs2pqb6966g\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 4,
+      "xml": "<MoveJoints joints=\"jack_joint,waist_pitch_joint,waist_yaw_joint\" positions=\"0.44779,-0.0872,-0.0\" arm_group=\"waist\" velocity_scaling=\"0.9\" acc=\"0.2\" timeout=\"\" pos_check=\"true\" __editor_hidden=\"true\" __editor_uuid=\"node-1797517729516-flfiolnqdiu\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 5,
+      "xml": "<MoveJoints joints=\"head_yaw_joint,head_pitch_joint\" positions=\"-0.17,0.330\" arm_group=\"head\" velocity_scaling=\"0.9\" acc=\"0.05\" timeout=\"\" pos_check=\"true\" __editor_hidden=\"true\" __editor_uuid=\"node-1797517729516-31hy6uihrnr\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 11,
+      "xml": "<MoveJointEx pt_id=\"127\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.2\" planner_id=\"PTP\" timeout=\"\" pos_check=\"true\" __editor_hidden=\"true\" __editor_uuid=\"node-1797517729516-278boq7jbgei\"/>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "node-1797517729516-erakz9nyf1w",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "node-1797517729516-o5n4yox1t7f",
+      "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "node-1797517729516-ubyiojp7yuq",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "node-1797517729516-2k0wci8hhd4",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "node-1797517729516-s9jtqww84h",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "node-1797517729516-3tic02kdrgr",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "node-1797517729516-d395qg3kc1",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "node-1797517729516-9ewyt16jazj",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        7
+      ],
+      "uuid": "node-1797517729516-cfbswg0yz2",
+      "type": "GripperCmd"
+    },
+    {
+      "path": [
+        8
+      ],
+      "uuid": "node-1797517729516-kiwldlne1ws",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        9
+      ],
+      "uuid": "node-1797517729516-44p6nxf23y6",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        10
+      ],
+      "uuid": "node-1797517729516-1e6gngacnrl",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        11
+      ],
+      "uuid": "node-1797517729516-ge3f6lq97b",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        12
+      ],
+      "uuid": "node-1797517729516-xgzi3vrr9d",
+      "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        13
+      ],
+      "uuid": "node-1797517729516-lmeutogmyaj",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        14
+      ],
+      "uuid": "node-1797517729516-wb225w063n",
+      "type": "NavMove"
+    },
+    {
+      "path": [
+        15
+      ],
+      "uuid": "node-1797517729516-ejkqmw6pzul",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        16
+      ],
+      "uuid": "node-1797517729516-1s3m9k4n8cb",
+      "type": "vlaExecute"
+    },
+    {
+      "path": [
+        17
+      ],
+      "uuid": "node-1797517729516-za4h1kcwf1c",
+      "type": "Wait"
+    },
+    {
+      "path": [
+        18
+      ],
+      "uuid": "node-1797517729516-2zlf5693c7e",
+      "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        19
+      ],
+      "uuid": "node-1797517729516-fl74t86e7x",
+      "type": "NavMove"
+    },
+    {
+      "path": [
+        20
+      ],
+      "uuid": "node-1797517729516-0a4598uacl3i",
+      "type": "MoveJointEx"
+    }
+  ],
+  "source": "VLA_261204.xml",
+  "sourceDigest": "sha256:9f6a642145df5649a8f4e4180b2a297cb75fbb286568c555a192fe9606a5a7e1"
+}

@@ -6,23 +6,22 @@
   "nodes": [
     {
       "path": [],
-      "uuid": "e0d05361-ea9f-4cb7-889a-83ad3f433f56",
+      "uuid": "node-1797505351780-w18zfk1e6v",
       "type": "Sequence"
     },
     {
       "path": [
         0
       ],
-      "uuid": "f84be21c-d0cb-4356-b9b9-e3b3f80692f3",
-      "type": "Sequence",
-      "comment": "通訊"
+      "uuid": "node-1797505351780-wnnvw3nh3",
+      "type": "Sequence"
     },
     {
       "path": [
         0,
         0
       ],
-      "uuid": "1fa69ef0-5f08-4609-b00f-4e443e08dc30",
+      "uuid": "node-1797505351780-qdape45cpjs",
       "type": "Recv"
     },
     {
@@ -30,14 +29,14 @@
         0,
         1
       ],
-      "uuid": "597f0666-d670-4f44-9fe2-191cfffeafa7",
+      "uuid": "node-1797505351780-wlkpnpjidzk",
       "type": "JsonGetString"
     },
     {
       "path": [
         1
       ],
-      "uuid": "2392eb6b-52db-4705-842b-ee3ea6ca7389",
+      "uuid": "node-1797505351780-1epgj6a4mq8",
       "type": "Sequence"
     },
     {
@@ -45,7 +44,7 @@
         1,
         0
       ],
-      "uuid": "953b681e-5a4f-47dd-b9f0-727b447e74ad",
+      "uuid": "node-1797505351780-1uz9jywg3dq",
       "type": "PrintStorage"
     },
     {
@@ -53,7 +52,7 @@
         1,
         1
       ],
-      "uuid": "04d4e6b5-cdc9-4797-b750-6db671a68f37",
+      "uuid": "node-1797505351780-tpe3c9y9ryn",
       "type": "FindSlotByState"
     },
     {
@@ -61,35 +60,35 @@
         1,
         2
       ],
-      "uuid": "8aa51e66-632b-4dca-be70-594f2d586f4f",
+      "uuid": "node-1797505351780-0sjp8vv1masl",
       "type": "SubTreePlus"
     },
     {
       "path": [
         2
       ],
-      "uuid": "a3560a04-4e17-47bd-9ab0-1a93dc7a15c6",
+      "uuid": "node-1797505351780-lp38cw680s",
       "type": "DataTransform"
     },
     {
       "path": [
         3
       ],
-      "uuid": "b425b0ea-f7b7-4252-8cbb-615d28f2b7c5",
+      "uuid": "node-1797505351780-0cpjhrw9kwcr",
       "type": "SubTreePlus"
     },
     {
       "path": [
         4
       ],
-      "uuid": "2b57f393-206f-4d37-bb08-f7fcdb447ab5",
+      "uuid": "node-1797505351780-c5grqobxuu5",
       "type": "SetSlotState"
     },
     {
       "path": [
         5
       ],
-      "uuid": "aee4652b-b625-47dd-8ca1-c1bdb23cd90d",
+      "uuid": "node-1797505351780-x3hgphoemoq",
       "type": "Sequence"
     },
     {
@@ -97,7 +96,7 @@
         5,
         0
       ],
-      "uuid": "3f44ab38-9d5d-4a08-9e51-f141286f0c9e",
+      "uuid": "node-1797505351780-z80ftzc1tkl",
       "type": "SetBlackboard"
     },
     {
@@ -105,7 +104,7 @@
         5,
         1
       ],
-      "uuid": "93c4dc75-9fc9-48ee-aebd-c359e0c40c06",
+      "uuid": "node-1797505351780-gvv5g7jk9z",
       "type": "JsonBuild"
     },
     {
@@ -113,7 +112,7 @@
         5,
         2
       ],
-      "uuid": "a1c465d1-7575-40fe-b9c0-081587ba0b61",
+      "uuid": "node-1797505351780-pqxiow95glk",
       "type": "Send"
     }
   ],

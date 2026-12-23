@@ -2,43 +2,26 @@
   "format": "fxstudio-bt-editor",
   "version": 3,
   "treeId": "smt_put_reel_to_buffer",
-  "hiddenBranches": [
-    {
-      "parentPath": [],
-      "order": 0,
-      "xml": "<SetSlotSerialNumber storage_name=\"buffer\" row=\"{slot_row}\" col=\"{slot_col}\" serial_number=\"{barcode_int}\" __editor_hidden=\"true\" __editor_uuid=\"node-1796779625489-t7r50flt4a\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 6,
-      "xml": "<DataTransform input=\"{barcode}\" target_type=\"int\" output=\"{barcode_int}\" __editor_hidden=\"true\" __editor_uuid=\"node-1796779625489-ksxou5k8m8\"/>"
-    },
-    {
-      "parentPath": [],
-      "order": 7,
-      "xml": "<SetSlotSerialNumber storage_name=\"buffer\" row=\"{slot_row}\" col=\"{slot_col}\" serial_number=\"{barcode_int}\" __editor_hidden=\"true\" __editor_uuid=\"node-1796779625489-yirlmvg1rzf\"/>"
-    }
-  ],
+  "hiddenBranches": [],
   "nodes": [
     {
       "path": [],
-      "uuid": "node-1796779625489-sb91wdcyvv",
+      "uuid": "node-1797505351590-xudw77rcf4h",
       "type": "Sequence"
     },
     {
       "path": [
         0
       ],
-      "uuid": "node-1796779625489-dfnyd384wgq",
-      "type": "Sequence",
-      "comment": "通訊"
+      "uuid": "node-1797505351590-23axhl9xrte",
+      "type": "Sequence"
     },
     {
       "path": [
         0,
         0
       ],
-      "uuid": "node-1796779625489-n6iqavgw6",
+      "uuid": "node-1797505351590-d0n1la7sbu",
       "type": "Recv"
     },
     {
@@ -46,14 +29,14 @@
         0,
         1
       ],
-      "uuid": "node-1796779625489-egazux0fty",
+      "uuid": "node-1797505351590-96hjbvwlix",
       "type": "JsonGetString"
     },
     {
       "path": [
         1
       ],
-      "uuid": "node-1796779625489-9d2d2237vu",
+      "uuid": "node-1797505351590-jxpvjrw08gc",
       "type": "Sequence"
     },
     {
@@ -61,7 +44,7 @@
         1,
         0
       ],
-      "uuid": "node-1796779625489-esdnlltdzj7",
+      "uuid": "node-1797505351590-1lg3ui9nowl",
       "type": "FindSlotByState"
     },
     {
@@ -69,51 +52,50 @@
         1,
         1
       ],
-      "uuid": "node-1796779625489-703uf252qv",
+      "uuid": "node-1797505351590-9cpdx59007r",
       "type": "SubTreePlus"
     },
     {
       "path": [
         2
       ],
-      "uuid": "node-1796779625489-2bhh43xe8im",
+      "uuid": "node-1797505351590-u9t534aqb0m",
       "type": "DataTransform"
     },
     {
       "path": [
         3
       ],
-      "uuid": "node-1796779625489-yrgru647rc",
+      "uuid": "node-1797505351590-bs5nehtqvj",
       "type": "SubTreePlus"
     },
     {
       "path": [
         4
       ],
-      "uuid": "node-1796779625489-davr58ogk8",
+      "uuid": "node-1797505351590-pe2a75gs6x",
       "type": "SetSlotState"
     },
     {
       "path": [
         5
       ],
-      "uuid": "node-1796779625489-waj2tw2b7jt",
+      "uuid": "node-1797505351590-dofrfehgqct",
       "type": "PrintStorage"
     },
     {
       "path": [
         6
       ],
-      "uuid": "node-1796779625489-6kkc541pe1u",
-      "type": "Sequence",
-      "comment": "通訊"
+      "uuid": "node-1797505351590-8b1bydkzcnp",
+      "type": "Sequence"
     },
     {
       "path": [
         6,
         0
       ],
-      "uuid": "node-1796779625489-w1z8102gnzj",
+      "uuid": "node-1797505351590-rhct5mxjf5f",
       "type": "SetBlackboard"
     },
     {
@@ -121,7 +103,7 @@
         6,
         1
       ],
-      "uuid": "node-1796779625489-fmdfgvwnrhs",
+      "uuid": "node-1797505351590-r17q73lsyhj",
       "type": "JsonBuild"
     },
     {
@@ -129,7 +111,7 @@
         6,
         2
       ],
-      "uuid": "node-1796779625489-f1blznfiyxu",
+      "uuid": "node-1797505351590-1otovc3lkr3",
       "type": "Send"
     }
   ],

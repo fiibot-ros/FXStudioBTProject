@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="robot_recover_test1">
+  <TreeNodesModel>
+    <SubTree ID="robot_recover_test1">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="robot_recover_test1">
+    <Sequence>
+      <MotionRecoverEE yaml_file="points_1014.yaml" safe_paths="42,41,3,5;44,43,3,5;46,45,3,5;143,41,3,5;144,43,3,5;145,45,3,5;242,241,203,20;244,243,203,20;246,245,203,20;263,241,203,20;264,243,203,20;265,245,203,20;232,231,237,217,216,20;234,233,237,217,216,20;236,235,237,217,216,20;253,231,237,217,216,20;254,233,237,217,216,20;255,235,237,217,216,20;22,24,4;23,24,4;6,10,5;8,10,5;9,10,5;121,122,20;123,122,20;2,4;62,61,25,4;64,63,25,4;66,65,25,4;52,51,59,29,25,4;54,53,59,29,25,4;56,55,59,29,25,4" position_tolerance="0.03" angle_tolerance="0.15" joint_tolerance="0.15" velocity_scaling="0.1" acc="0.1" timeout="30"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

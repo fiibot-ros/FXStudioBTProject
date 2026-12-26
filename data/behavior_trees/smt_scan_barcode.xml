@@ -7,7 +7,7 @@
       <input_port name="scan_barcode_recv"></input_port>
       <input_port name="scan_barcode_resp"></input_port>
       <input_port name="scan_barcode_task_id"></input_port>
-      <input_port name="site_id"></input_port>
+      <input_port name="site_id_int"></input_port>
     </SubTree>
   </TreeNodesModel>
   <BehaviorTree ID="smt_scan_barcode">
@@ -17,11 +17,9 @@
         <JsonGetString json="{scan_barcode_recv}" path="/task_id" required="true" default="" value="{scan_barcode_task_id}" output_type="string"/>
       </Sequence>
       <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
-      <DataTransform input="{site_id}" target_type="int" output="{site_id_back}"/>
-      <Arithmetic a="{site_id_back}" operation="+" b="100" result="{site_id_back}"/>
-      <DataTransform input="{site_id_back}" target_type="string" output="{site_id_back}"/>
+      <DataTransform input="{site_id_int}" target_type="string" output="{site_id_str}"/>
       <Parallel success_threshold="2" failure_threshold="1">
-        <NavMove id="{site_id_back}" wait_time="10000"/>
+        <NavMove id="{site_id_str}" wait_time="10000"/>
         <Sequence>
           <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="" planner_id="PTP"/>
           <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="" planner_id="PTP"/>

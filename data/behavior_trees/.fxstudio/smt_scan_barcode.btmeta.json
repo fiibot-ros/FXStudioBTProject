@@ -50,26 +50,12 @@
       "path": [
         3
       ],
-      "uuid": "node-1797505379497-715a389421e",
-      "type": "Arithmetic"
-    },
-    {
-      "path": [
-        4
-      ],
-      "uuid": "node-1797505379497-o8j91szcbe",
-      "type": "DataTransform"
-    },
-    {
-      "path": [
-        5
-      ],
       "uuid": "node-1797505321206-2czfkj9i5uc",
       "type": "Parallel"
     },
     {
       "path": [
-        5,
+        3,
         0
       ],
       "uuid": "node-1797505321206-0i70s06pkd4",
@@ -77,7 +63,7 @@
     },
     {
       "path": [
-        5,
+        3,
         1
       ],
       "uuid": "node-1797505321206-6t2vrki6ijg",
@@ -85,7 +71,7 @@
     },
     {
       "path": [
-        5,
+        3,
         1,
         0
       ],
@@ -94,7 +80,7 @@
     },
     {
       "path": [
-        5,
+        3,
         1,
         1
       ],
@@ -103,49 +89,49 @@
     },
     {
       "path": [
-        6
+        4
       ],
       "uuid": "node-1797505321206-y2m2gw7b43f",
       "type": "CountSlotsByState"
     },
     {
       "path": [
-        7
+        5
       ],
       "uuid": "node-1797505321206-f9j3i0x2k9",
       "type": "Arithmetic"
     },
     {
       "path": [
-        8
+        6
       ],
       "uuid": "node-1797505321206-vwqvlenxlo",
       "type": "Arithmetic"
     },
     {
       "path": [
-        9
+        7
       ],
       "uuid": "node-1797505321206-dgsxbvenwu8",
       "type": "Arithmetic"
     },
     {
       "path": [
-        10
+        8
       ],
       "uuid": "node-1797505321206-ji2gmpycjw",
       "type": "DataTransform"
     },
     {
       "path": [
-        11
+        9
       ],
       "uuid": "node-1797505321206-opkrieymjeq",
       "type": "IfThenElse"
     },
     {
       "path": [
-        11,
+        9,
         0
       ],
       "uuid": "node-1797505321206-5jaj6ivwtph",
@@ -153,7 +139,7 @@
     },
     {
       "path": [
-        11,
+        9,
         1
       ],
       "uuid": "node-1797505321206-fxhgxd4kt9k",
@@ -161,7 +147,7 @@
     },
     {
       "path": [
-        11,
+        9,
         1,
         0
       ],
@@ -170,7 +156,7 @@
     },
     {
       "path": [
-        11,
+        9,
         2
       ],
       "uuid": "node-1797505321206-jq4xzdfa2w",
@@ -178,7 +164,7 @@
     },
     {
       "path": [
-        11,
+        9,
         2,
         0
       ],
@@ -187,21 +173,21 @@
     },
     {
       "path": [
-        12
+        10
       ],
       "uuid": "node-1797505321206-ajyx4b2blwg",
       "type": "SetBlackboard"
     },
     {
       "path": [
-        13
+        11
       ],
       "uuid": "node-1797505321206-crfb2oebndl",
       "type": "Sequence"
     },
     {
       "path": [
-        13,
+        11,
         0
       ],
       "uuid": "node-1797505321206-l3v6ncds28r",
@@ -209,7 +195,7 @@
     },
     {
       "path": [
-        13,
+        11,
         1
       ],
       "uuid": "node-1797505321206-tkoxj1m0htc",
@@ -217,7 +203,7 @@
     },
     {
       "path": [
-        13,
+        11,
         2
       ],
       "uuid": "node-1797505321206-5joml8mqtx5",
@@ -225,5 +211,5 @@
     }
   ],
   "source": "smt_scan_barcode.xml",
-  "sourceDigest": "sha256:ccf9ac922bf0a5de633b7feec4f8d9acbd9ab4245f523c0bdb00c8fa6e8df7a8"
+  "sourceDigest": "sha256:26387c8aa6181eacc25e9755bc7882bfc67ab0d0a1a474446281e158c732719f"
 }

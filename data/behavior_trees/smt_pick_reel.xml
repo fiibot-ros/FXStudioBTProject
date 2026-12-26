@@ -10,14 +10,16 @@
       <Sequence>
         <Recv target="/ex/pick_reel" timeout="3600" response="{pick_reel_recv}"/>
         <JsonGetString json="{pick_reel_recv}" path="/task_id" required="true" default="" value="{pick_reel_task_id}" output_type="string"/>
-        <JsonGetString json="{pick_reel_recv}" path="/site_id" required="true" default="" value="{site_id}" output_type="string"/>
+        <JsonGetString json="{pick_reel_recv}" path="/site_id" required="true" default="" value="{site_id_int}" output_type="int"/>
         <JsonGetString json="{pick_reel_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}" output_type="string"/>
         <JsonGetString json="{pick_reel_recv}" path="/rack_type" required="true" default="" value="{rack_type}" output_type="string"/>
         <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
       </Sequence>
       <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
       <SubTreePlus ID="vla_initial_pose_pick" rack_layer="{rack_layer}" rack_type="{rack_type}"/>
-      <NavMove id="{site_id}" wait_time="10000"/>
+      <Arithmetic a="{site_id_int}" operation="-" b="100" result="{site_id_front_int}"/>
+      <DataTransform input="{site_id_front_int}" target_type="string" output="{site_id_front_str}"/>
+      <NavMove id="{site_id_front_str}" wait_time="10000"/>
       <IfThenElse>
         <vlaExecute policy_host="127.0.0.1" policy_port="5555" instruction="pick the reel from the slot corresponding to the blue light" open_loop_horizon="15" stage_confidence_threshold="0.89" stage_confirmation_frames="1" policy_api_token="" results_dir="" max_timesteps="15000000" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_reset_delay="10.0" command_route="controller" timeout="40.0" arm_mode="right" offset="-0.0055"/>
         <Sequence>

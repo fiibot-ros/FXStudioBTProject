@@ -18,19 +18,19 @@
         <JsonGetString json="{put_reel_to_rack_recv}" path="/task_id" required="true" default="" value="{put_reel_to_rack_task_id}" output_type="string"/>
         <JsonGetString json="{put_reel_to_rack_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}" output_type="string"/>
         <JsonGetString json="{put_reel_to_rack_recv}" path="/rack_type" required="true" default="" value="{rack_type}" output_type="string"/>
-        <JsonGetString json="{put_reel_to_rack_recv}" path="/site_id" required="true" default="" value="{site_id}" output_type="string"/>
+        <JsonGetString json="{put_reel_to_rack_recv}" path="/site_id" required="true" default="" value="{site_id_int}" output_type="string"/>
       </Sequence>
       <SubTreePlus ID="vla_initial_pose_place" rack_layer="{rack_layer}" rack_type="{rack_type}" rack_x="{x}" rack_y="{y}" rack_theta="{theta}"/>
-      <NavMove id="{site_id}" wait_time="10000"/>
+      <Arithmetic a="{site_id_int}" operation="-" b="100" result="{site_id_front_int}"/>
+      <DataTransform input="{site_id_front_int}" target_type="string" output="{site_id_front_str}"/>
+      <NavMove id="{site_id_front_str}" wait_time="10000"/>
       <Sequence>
         <IfThenElse>
           <vlaExecute policy_host="127.0.0.1" policy_port="5556" policy_api_token="" instruction="put the white plate into the slot above the blue light" results_dir="" max_timesteps="15000000" open_loop_horizon="10" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_confidence_threshold="0.89" stage_confirmation_frames="1" stage_reset_delay="10.0" arm_mode="right" command_route="controller" timeout="30.0" offset="-0.008"/>
           <Sequence>
-            <DataTransform input="{site_id}" target_type="int" output="{site_id_back}"/>
-            <Arithmetic a="{site_id_back}" operation="+" b="100" result="{site_id_back}"/>
-            <DataTransform input="{site_id_back}" target_type="string" output="{site_id_back}"/>
+            <DataTransform input="{site_id_int}" target_type="string" output="{site_id_str}"/>
             <Parallel success_threshold="3" failure_threshold="1">
-              <NavMove id="{site_id_back}" wait_time="10000"/>
+              <NavMove id="{site_id_str}" wait_time="10000"/>
               <GripperCmd side="right_hand" positions="0.0, 0.0" wait_time="0.1" velocity="0.5" effort="1.0"/>
               <Sequence>
                 <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>

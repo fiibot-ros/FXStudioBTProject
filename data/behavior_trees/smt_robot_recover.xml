@@ -12,12 +12,17 @@
     <Sequence>
       <Recv target="/ex/robot_recover" timeout="3600.0" response="{robot_recover_resp}"/>
       <JsonGetString json="{robot_recover_resp}" path="/task_id" required="true" default="" value="{robot_recover_task_id}" output_type="string"/>
-      <Sequence>
-        <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
-        <NavMoveRelative x="-0.30" y="0.0" theta="0.0" wait_time="0"/>
-        <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1.0" acc="0.3" planner_id="PTP" timeout="20.0" pos_check="true"/>
-        <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1.0" acc="0.3" planner_id="PTP" timeout="20.0" pos_check="true"/>
-      </Sequence>
+      <JsonGetString json="{robot_recover_resp}" path="/recover_type" required="true" default="" value="{recover_type}" output_type="string"/>
+      <JsonGetString json="{robot_recover_resp}" path="/site_id" required="true" default="" value="{site_id}" output_type="string"/>
+      <Switch2 variable="{recover_type}" case_1="navi" case_2="arm">
+        <NavMove id="{site_id}" wait_time="10000"/>
+        <Sequence>
+          <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+          <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1.0" acc="0.3" planner_id="PTP" timeout="20.0" pos_check="true"/>
+          <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1.0" acc="0.3" planner_id="PTP" timeout="20.0" pos_check="true"/>
+        </Sequence>
+        <AlwaysFailure/>
+      </Switch2>
       <SetBlackboard output_key="robot_recover_result" value="Done"/>
       <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{robot_recover_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{robot_recover_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{robot_recover_resp}"/>
       <Send target="/fx/robot_recover" request="{robot_recover_resp}"/>

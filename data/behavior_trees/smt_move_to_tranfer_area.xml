@@ -10,8 +10,9 @@
         <Recv target="/ex/move_to_transfer_area" timeout="3600" response="{move_to_transfer_area_recv}"/>
         <JsonGetString json="{move_to_transfer_area_recv}" path="/task_id" required="true" default="" value="{move_to_transfer_area_task_id}" output_type="string"/>
         <JsonGetString json="{move_to_transfer_area_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}" output_type="string"/>
-        <JsonGetString json="{move_to_transfer_area_recv}" path="/site_id" required="true" default="" value="{theta}" output_type="string"/>
+        <JsonGetString json="{move_to_transfer_area_recv}" path="/site_id" required="true" default="" value="{site_id}" output_type="string"/>
       </Sequence>
+      <NavMove id="{site_id}" wait_time="10000"/>
       <Sequence>
         <SetBlackboard output_key="move_to_transfer_area_result" value="done"/>
         <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{move_to_transfer_area_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_transfer_area_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_transfer_area_resp}"/>

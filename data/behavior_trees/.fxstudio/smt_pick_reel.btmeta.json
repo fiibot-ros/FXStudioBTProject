@@ -82,19 +82,33 @@
       "path": [
         3
       ],
+      "uuid": "9abe1fad-66eb-4ccb-b4da-83a4b3e6903e",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "dcee9a13-c0d3-4553-88db-a9c6b9477726",
+      "type": "DataTransform"
+    },
+    {
+      "path": [
+        5
+      ],
       "uuid": "node-1797505351417-5onyz3zp06m",
       "type": "NavMove"
     },
     {
       "path": [
-        4
+        6
       ],
       "uuid": "node-1797505351417-ohqjpphfsnp",
       "type": "IfThenElse"
     },
     {
       "path": [
-        4,
+        6,
         0
       ],
       "uuid": "node-1797505351417-i8mtbgw3yoj",
@@ -102,7 +116,7 @@
     },
     {
       "path": [
-        4,
+        6,
         1
       ],
       "uuid": "node-1797505351417-k6ysy37ak8",
@@ -110,7 +124,7 @@
     },
     {
       "path": [
-        4,
+        6,
         1,
         0
       ],
@@ -119,7 +133,7 @@
     },
     {
       "path": [
-        4,
+        6,
         1,
         1
       ],
@@ -128,7 +142,7 @@
     },
     {
       "path": [
-        4,
+        6,
         1,
         2
       ],
@@ -137,7 +151,7 @@
     },
     {
       "path": [
-        4,
+        6,
         2
       ],
       "uuid": "node-1797505351417-fv6ena9a5g",
@@ -145,7 +159,7 @@
     },
     {
       "path": [
-        4,
+        6,
         2,
         0
       ],
@@ -154,7 +168,7 @@
     },
     {
       "path": [
-        4,
+        6,
         2,
         1
       ],
@@ -163,7 +177,7 @@
     },
     {
       "path": [
-        4,
+        6,
         2,
         2
       ],
@@ -172,7 +186,7 @@
     },
     {
       "path": [
-        4,
+        6,
         2,
         3
       ],
@@ -181,5 +195,5 @@
     }
   ],
   "source": "smt_pick_reel.xml",
-  "sourceDigest": "sha256:05f41f9cbc4cb56a63220b6ab5583503568466ac70b270a25396889e67e1a545"
+  "sourceDigest": "sha256:d8553cbda32822fa4663ce1d9b9067e5d9cd6f1a14032d28a2227d6b7764f08c"
 }

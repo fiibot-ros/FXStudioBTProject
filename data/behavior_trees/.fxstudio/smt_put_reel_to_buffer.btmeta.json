@@ -80,19 +80,33 @@
       "path": [
         5
       ],
+      "uuid": "36575631-1126-4e33-800f-2d97be777765",
+      "type": "DataTransform"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "d2ccf1fe-f6ca-41bf-b002-5066553699f7",
+      "type": "SetSlotSerialNumber"
+    },
+    {
+      "path": [
+        7
+      ],
       "uuid": "node-1797505351590-dofrfehgqct",
       "type": "PrintStorage"
     },
     {
       "path": [
-        6
+        8
       ],
       "uuid": "node-1797505351590-8b1bydkzcnp",
       "type": "Sequence"
     },
     {
       "path": [
-        6,
+        8,
         0
       ],
       "uuid": "node-1797505351590-rhct5mxjf5f",
@@ -100,7 +114,7 @@
     },
     {
       "path": [
-        6,
+        8,
         1
       ],
       "uuid": "node-1797505351590-r17q73lsyhj",
@@ -108,7 +122,7 @@
     },
     {
       "path": [
-        6,
+        8,
         2
       ],
       "uuid": "node-1797505351590-1otovc3lkr3",
@@ -116,5 +130,5 @@
     }
   ],
   "source": "smt_put_reel_to_buffer.xml",
-  "sourceDigest": "sha256:4e4e5a5155b5ed9f61817cc36289cf845f2ef54db50fd0a35ed17b5b90f8173e"
+  "sourceDigest": "sha256:2692a60e903313ad8d074b54180999fd1a2977c4d05034c51f57253262378fbb"
 }

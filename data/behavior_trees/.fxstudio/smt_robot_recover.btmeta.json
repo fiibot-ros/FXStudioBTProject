@@ -27,12 +27,43 @@
       "path": [
         2
       ],
+      "uuid": "f5c337bf-48fd-4804-9a2d-590e06845038",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "05b8d31f-4035-489f-8504-73ced6b49262",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "d65c1606-0caa-4934-bfa8-a9431f51f292",
+      "type": "Switch2"
+    },
+    {
+      "path": [
+        4,
+        0
+      ],
+      "uuid": "36084779-2c4f-47f9-bfc9-28c04d21ef8c",
+      "type": "NavMove"
+    },
+    {
+      "path": [
+        4,
+        1
+      ],
       "uuid": "node-1797505351868-axtvjx4p02q",
       "type": "Sequence"
     },
     {
       "path": [
-        2,
+        4,
+        1,
         0
       ],
       "uuid": "node-1797505351868-hqlq42mqtfh",
@@ -40,50 +71,52 @@
     },
     {
       "path": [
-        2,
+        4,
+        1,
         1
-      ],
-      "uuid": "node-1797505351868-rqjujl6cgnh",
-      "type": "NavMoveRelative"
-    },
-    {
-      "path": [
-        2,
-        2
       ],
       "uuid": "node-1797505351868-heq9drnw26p",
       "type": "MoveJointEx"
     },
     {
       "path": [
-        2,
-        3
+        4,
+        1,
+        2
       ],
       "uuid": "node-1797505351868-1t8ljt45sgc",
       "type": "MoveJointEx"
     },
     {
       "path": [
-        3
+        4,
+        2
+      ],
+      "uuid": "2d3bb560-da8b-4311-8c2a-13ae6dd1e1ba",
+      "type": "AlwaysFailure"
+    },
+    {
+      "path": [
+        5
       ],
       "uuid": "node-1797505351868-xrixibcgdh8",
       "type": "SetBlackboard"
     },
     {
       "path": [
-        4
+        6
       ],
       "uuid": "node-1797505351868-tddu9xoysl",
       "type": "JsonBuild"
     },
     {
       "path": [
-        5
+        7
       ],
       "uuid": "node-1797505351868-1ua2mjcqwx1j",
       "type": "Send"
     }
   ],
   "source": "smt_robot_recover.xml",
-  "sourceDigest": "sha256:4d6ca97dffcfde9be571935a8ee55f9eeb963a32fab7c2cade359d98ea69039a"
+  "sourceDigest": "sha256:209a420d1065a6a9de73a887705142a46a1618d5f0b94b1ad26c387223c482ec"
 }

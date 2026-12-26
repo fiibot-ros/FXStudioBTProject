@@ -2,13 +2,7 @@
   "format": "fxstudio-bt-editor",
   "version": 3,
   "treeId": "smt_move_to_rack",
-  "hiddenBranches": [
-    {
-      "parentPath": [],
-      "order": 1,
-      "xml": "<NavMove id=\"10103\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"node-1797654891915-9fwusxx7ip\"/>"
-    }
-  ],
+  "hiddenBranches": [],
   "nodes": [
     {
       "path": [],
@@ -58,19 +52,26 @@
       "path": [
         1
       ],
+      "uuid": "node-1797654891915-9fwusxx7ip",
+      "type": "NavMove"
+    },
+    {
+      "path": [
+        2
+      ],
       "uuid": "node-1797505351644-xlzo7bv8cpr",
       "type": "DualArmImpedanceConfigCmd"
     },
     {
       "path": [
-        2
+        3
       ],
       "uuid": "node-1797505351644-60f3vu8dtp8",
       "type": "Sequence"
     },
     {
       "path": [
-        2,
+        3,
         0
       ],
       "uuid": "node-1797505351644-d5jgxpbeh0e",
@@ -78,7 +79,7 @@
     },
     {
       "path": [
-        2,
+        3,
         1
       ],
       "uuid": "node-1797505351644-vuozi6qh5h9",
@@ -86,7 +87,7 @@
     },
     {
       "path": [
-        2,
+        3,
         2
       ],
       "uuid": "node-1797505351644-rmcope7u6",
@@ -94,5 +95,5 @@
     }
   ],
   "source": "smt_move_to_rack.xml",
-  "sourceDigest": "sha256:f2e9a00412093276decab4ae58e6c0bd9b160ddc5d52f536aa3816c32c9a08bb"
+  "sourceDigest": "sha256:4ac498aaaee3316a3fd80aaa701575f4946866c871e54f4397ef8a06126143ab"
 }

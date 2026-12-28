@@ -1,0 +1,62 @@
+robot_model: w2_v1_smt
+points:
+- group: waist
+  comment: 'w2_l5_move'
+  joint_names:
+  - jack_joint
+  - waist_pitch_joint
+  - waist_yaw_joint
+  joint_positions:
+  - 0.419300000000001
+  - -0.08722916169969855
+  - 0.0
+  ee_pose: null
+  point_id: 1
+- group: waist
+  comment: 'w2_l4_move'
+  joint_names:
+  - jack_joint
+  - waist_pitch_joint
+  - waist_yaw_joint
+  joint_positions:
+  - 0.69346
+  - -0.08722916169969855
+  - 0.0
+  ee_pose: null
+  point_id: 2
+- group: waist
+  comment: 'w2_l3_move'
+  joint_names:
+  - jack_joint
+  - waist_pitch_joint
+  - waist_yaw_joint
+  joint_positions:
+  - 0.44396
+  - -0.08722916169969855
+  - 0.0
+  ee_pose: null
+  point_id: 3
+- group: waist
+  comment: 'w2_l2_move'
+  joint_names:
+  - jack_joint
+  - waist_pitch_joint
+  - waist_yaw_joint
+  joint_positions:
+  - 0.19446
+  - -0.08722916169969855
+  - 0.0
+  ee_pose: null
+  point_id: 4
+- group: waist
+  comment: 'w2_l1_move'
+  joint_names:
+  - jack_joint
+  - waist_pitch_joint
+  - waist_yaw_joint
+  joint_positions:
+  - 0.448
+  - -0.61243
+  - 0.0
+  ee_pose: null
+  point_id: 5

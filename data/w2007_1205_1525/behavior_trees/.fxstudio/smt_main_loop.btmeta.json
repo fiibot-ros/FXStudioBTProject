@@ -1,0 +1,223 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_main_loop",
+  "hiddenBranches": [
+    {
+      "parentPath": [
+        0,
+        0
+      ],
+      "order": 0,
+      "xml": "<SetSlotState storage_name=\"buffer\" row=\"3\" col=\"1\" state=\"1\" __editor_hidden=\"true\" __editor_uuid=\"a50a6332-2d74-4aa3-969d-07348ae02239\"/>"
+    },
+    {
+      "parentPath": [
+        0,
+        0
+      ],
+      "order": 1,
+      "xml": "<ClearStorage storage_name=\"buffer\" __editor_hidden=\"true\" __editor_uuid=\"02f4977e-32ff-4495-a743-4987d539d83c\"/>"
+    },
+    {
+      "parentPath": [
+        0,
+        0
+      ],
+      "order": 2,
+      "xml": "<RemoveStorage storage_name=\"buffer\" __editor_hidden=\"true\" __editor_uuid=\"848bfc5a-eb5c-4a33-bfb3-c70d282bd8f8\"/>"
+    },
+    {
+      "parentPath": [
+        0,
+        0
+      ],
+      "order": 4,
+      "xml": "<SetSlotState storage_name=\"buffer\" row=\"4\" col=\"3\" state=\"1\" __editor_hidden=\"true\" __editor_uuid=\"6e411d08-827b-4915-acf0-c4f8f52c1ff5\"/>"
+    },
+    {
+      "parentPath": [
+        0,
+        0
+      ],
+      "order": 5,
+      "xml": "<SetSlotState storage_name=\"buffer\" row=\"3\" col=\"2\" state=\"1\" __editor_hidden=\"true\" __editor_uuid=\"56ff048d-c7f2-40c0-a839-46935ac06985\"/>"
+    },
+    {
+      "parentPath": [
+        0,
+        0
+      ],
+      "order": 6,
+      "xml": "<SetSlotState storage_name=\"buffer\" row=\"3\" col=\"1\" state=\"1\" __editor_hidden=\"true\" __editor_uuid=\"84e0292e-88b0-4a80-bf3c-a693df1d0237\"/>"
+    }
+  ],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "399ad2b9-2f2f-4841-933f-c9ebbc798b98",
+      "type": "Repeat"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "3d50331d-bb91-400f-9c1d-f2b061746fad",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "d40a6c0a-dffc-43f4-9639-61c09fd0493a",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "d0ebc6ae-ec23-4f4b-95a7-a86d78a1d0d8",
+      "type": "AddStorage"
+    },
+    {
+      "path": [
+        0,
+        0,
+        1
+      ],
+      "uuid": "f8ef9f17-30c8-4ed0-bfd1-28e0ea39db3b",
+      "type": "PrintStorage"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "91e20475-0905-4d47-a6ef-9942d9944cea",
+      "type": "Repeat"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0
+      ],
+      "uuid": "e4087a30-f664-407d-bf4c-0d5fa4d02cff",
+      "type": "RetryUntilSuccessful"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "uuid": "8e69f742-e4dd-4e30-b694-cfa73999768d",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "uuid": "58ff6da7-0ebd-4584-a165-ffb250250ed0",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "uuid": "3d51b962-4514-4c53-87b5-db1e652328fe",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      "uuid": "cf4580aa-0434-47f7-9efd-8591fe0f38a8",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        3
+      ],
+      "uuid": "0cfbf514-1c50-41a0-bcad-a114a0bcff3a",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        4
+      ],
+      "uuid": "180ec4b2-2e22-4bda-a4b9-ca19fa1444c7",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        5
+      ],
+      "uuid": "1a0da024-4284-4637-95b2-8d668fed538b",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        6
+      ],
+      "uuid": "37ab5ed7-f2f5-41ff-9966-a569ada707c4",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        7
+      ],
+      "uuid": "d4ead3b6-2077-4653-bb61-473b4e2bfa7a",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        0,
+        1,
+        0,
+        0,
+        8
+      ],
+      "uuid": "b6ddc562-f966-4684-a10b-584bc7d59302",
+      "type": "SubTreePlus"
+    }
+  ],
+  "source": "smt_main_loop.xml",
+  "sourceDigest": "sha256:6ed455ad70b37c49d85cf1a6205e6616996cc5f76c0edca14bef99cf01d85bba"
+}

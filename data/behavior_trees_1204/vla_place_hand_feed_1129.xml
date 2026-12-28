@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="vla_place_hand_feed_1129">
+  <TreeNodesModel>
+    <SubTree ID="vla_place_hand_feed_1129">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="vla_place_hand_feed_1129">
+    <Sequence>
+      <MoveJointEx pt_id="123" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.0, 0.0" velocity="0.5" effort="1.0" wait_time="0.1"/>
+      <Wait msec="1500"/>
+      <GripperCmd side="right_hand" positions="0.029, 0.029" velocity="0.5" effort="1.0" wait_time="0.1"/>
+      <Wait msec="1500"/>
+      <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0.6" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <vlaExecute policy_host="127.0.0.1" policy_port="5556" policy_api_token="" instruction="put the white plate into the slot above the blue light" results_dir="" max_timesteps="15000000" open_loop_horizon="10" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_confidence_threshold="0.89" stage_confirmation_frames="1" stage_reset_delay="10.0" arm_mode="right" command_route="controller" timeout="30.0" offset="-0.01"/>
+      <GripperCmd side="left_hand" positions="0.00, 0.00" velocity="0.5" effort="1.0" wait_time="0.1"/>
+      <MoveJointEx pt_id="123" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

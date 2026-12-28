@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="test_1005">
+  <TreeNodesModel>
+    <SubTree ID="test_1005">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="test_1005">
+    <Sequence>
+      <MoveJoints joints="jack_joint" positions="0.005" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="91" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+      <Wait msec="1000"/>
+      <MoveJoints joints="jack_joint" positions="0.11256" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+      <Wait msec="1000"/>
+      <MoveJoints joints="jack_joint" positions="0.22012" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+      <Wait msec="1000"/>
+      <MoveJoints joints="jack_joint" positions="0.32762" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+      <Wait msec="1000"/>
+      <MoveJoints joints="jack_joint" positions="0.43524" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+      <Wait msec="1000"/>
+      <MoveJoints joints="jack_joint" positions="0.5428" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="92" yaml_file="points_1002.yaml" velocity_scaling="1" acc="0.3" planner_id="PTP" timeout="" pos_check=""/>
+    </Sequence>
+  </BehaviorTree>
+</root>

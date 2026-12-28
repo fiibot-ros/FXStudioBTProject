@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="reverse_test">
+  <TreeNodesModel>
+    <SubTree ID="reverse_test">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="reverse_test">
+    <Sequence>
+      <MoveJointEx pt_id="1" yaml_file="reverse_test.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="2" yaml_file="reverse_test.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="3" yaml_file="reverse_test.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+      <MoveJointEx pt_id="4" yaml_file="reverse_test.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+      <ReverseMotion nodes="4" timeout="30" pos_check="true"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

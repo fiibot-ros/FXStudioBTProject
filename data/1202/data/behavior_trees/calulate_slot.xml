@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="calulate_slot">
+  <TreeNodesModel>
+    <SubTree ID="calulate_slot">
+      <input_port name="slot_col" type="int"/>
+      <input_port name="slot_row" type="int"/>
+      <output_port name="slot_id" type="int"/>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="calulate_slot">
+    <Sequence>
+      <Arithmetic a="{slot_row}" operation="-" b="1" result="{slot_row_2}"/>
+      <Arithmetic a="{slot_row_2}" operation="*" b="3" result="{sum_1}"/>
+      <Arithmetic a="{sum_1}" operation="+" b="{slot_col}" result="{slot_id}"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

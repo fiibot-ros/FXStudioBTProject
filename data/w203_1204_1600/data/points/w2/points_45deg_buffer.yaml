@@ -1,0 +1,313 @@
+robot_model: w2
+points:
+- group: waist
+  comment: "\u659C\u908A\u53D6\u653E\u8170\u90E8"
+  joint_names:
+  - jack_joint
+  - waist_pitch_joint
+  - waist_yaw_joint
+  joint_positions:
+  - 0.6365969848632813
+  - -0.14809212979074474
+  - -3.643953385284983e-05
+  ee_pose:
+    position:
+      x: 0.1805
+      y: 0.0
+      z: 0.9880969848632812
+    orientation:
+      x: -1.3478695684496533e-06
+      y: 0.07397841989197575
+      z: -1.789810398424831e-05
+      w: 0.9972598423019587
+  point_id: 1
+- group: right_arm
+  comment: "\u624B\u90E8\u6700\u5F8C\u9762"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -2.568340571047512
+  - -0.39735109149087455
+  - 0.5978016341028497
+  - -1.6303013324013547
+  - 0.6965471199491347
+  - 0.6569467800670107
+  - 0.26770541356959093
+  ee_pose:
+    position:
+      x: -0.010154545579540236
+      y: -0.38812141314729165
+      z: 1.096135663889289
+    orientation:
+      x: 0.6441980762032536
+      y: 0.6385858574154543
+      z: 0.40496585253079853
+      w: -0.11497651764164643
+  point_id: 2
+- group: right_arm
+  comment: "\u624B\u90E8\u6700\u5F8C\u97623"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -2.4797350710517034
+  - -0.1970433775371118
+  - 0.7119957179585208
+  - -1.8811888171080677
+  - 0.8311633883079694
+  - 0.8486451766515766
+  - 0.33596179954464467
+  ee_pose:
+    position:
+      x: 0.10398630381867642
+      y: -0.3869037885585604
+      z: 1.0956540552141758
+    orientation:
+      x: 0.6458679180572403
+      y: 0.6368799969555757
+      z: 0.4050982146381319
+      w: -0.11460339610705178
+  point_id: 3
+- group: right_arm
+  comment: "\u624B\u90E8\u6700\u5F8C\u97624"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -2.390955134004495
+  - -0.11872766620309712
+  - 0.7806121300234397
+  - -1.9610219976312095
+  - 0.8698571215760033
+  - 0.9638352161759102
+  - 0.43156405622485
+  ee_pose:
+    position:
+      x: 0.16896949480274695
+      y: -0.3868739323120994
+      z: 1.0956737045932714
+    orientation:
+      x: 0.6461639045199515
+      y: 0.6366900673604995
+      z: 0.4048873670226862
+      w: -0.11473528945119867
+  point_id: 4
+- group: right_arm
+  comment: "\u624B\u90E8\u6700\u5F8C\u97625"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -2.264042724888987
+  - -0.08500430699077592
+  - 0.7734777212001991
+  - -1.9888717384146042
+  - 0.8620455374665829
+  - 1.0471974846175705
+  - 0.5324558834621708
+  ee_pose:
+    position:
+      x: 0.21274077446479467
+      y: -0.3868602679541271
+      z: 1.0958897902839573
+    orientation:
+      x: 0.6463696571156926
+      y: 0.6366816179907027
+      z: 0.40435838093451515
+      w: -0.11548629113838724
+  point_id: 5
+- group: right_arm
+  comment: "\u624B\u90E8\u5411\u59161"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -2.267713093503334
+  - -0.03077384172603119
+  - 0.7588743439417769
+  - -1.929947168767729
+  - 0.8082230518360815
+  - 0.9581928433533865
+  - 0.6290089552305617
+  ee_pose:
+    position:
+      x: 0.21269741556693678
+      y: -0.4167885268450932
+      z: 1.0958632611231873
+    orientation:
+      x: 0.6463296063075337
+      y: 0.636707775693147
+      z: 0.40437009315812944
+      w: -0.11552521863870031
+  point_id: 6
+- group: right_arm
+  comment: "\u624B\u90E8\u5411\u59162"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -2.2805703026140187
+  - 0.027164992132864815
+  - 0.7455810422025918
+  - -1.8127253370687468
+  - 0.7324804867473013
+  - 0.8190065905639757
+  - 0.7634012517417208
+  ee_pose:
+    position:
+      x: 0.21256714822318784
+      y: -0.46619263219077034
+      z: 1.095877127820525
+    orientation:
+      x: 0.645965441303602
+      y: 0.637305802899642
+      z: 0.4039446762238016
+      w: -0.11575258434408117
+  point_id: 7
+- group: right_arm
+  comment: "\u624B\u90E8\u5411\u59163"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -2.293048810217694
+  - 0.047808568546398096
+  - 0.7422769913961851
+  - -1.6404718114463126
+  - 0.6449882546661734
+  - 0.6624000018731114
+  - 0.9077792704972139
+  ee_pose:
+    position:
+      x: 0.21253932237133474
+      y: -0.5249814980447411
+      z: 1.0959868429194093
+    orientation:
+      x: 0.6455851161911281
+      y: 0.6374113271320928
+      z: 0.4041119957145473
+      w: -0.11670540996799374
+  point_id: 8
+- group: right_arm
+  comment: "\u6B63\u5E38\u6E96\u50991"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -1.7915698511594298
+  - 0.04767354627913108
+  - 0.7393330665481842
+  - -1.6404702135496587
+  - 0.6446826569310867
+  - 0.662510589637377
+  - 0.9079682883555822
+  ee_pose:
+    position:
+      x: 0.36978996800143504
+      y: -0.5249879625482213
+      z: 1.1197644677649654
+    orientation:
+      x: 0.5259891995552397
+      y: 0.6465099989736677
+      z: 0.5508317991242675
+      w: 0.04409662404117903
+  point_id: 9
+- group: right_arm
+  comment: "\u6B63\u5E38\u6E96\u50992"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -1.1920767102902163
+  - -0.05228827181602038
+  - 0.639322179709948
+  - -1.3404755030804838
+  - 0.44462756045147483
+  - 0.5625228723006245
+  - 0.6078934833166232
+  ee_pose:
+    position:
+      x: 0.4931254640542348
+      y: -0.5927983220088413
+      z: 1.1919563845706616
+    orientation:
+      x: 0.23996124482237272
+      y: 0.7148165842499289
+      z: 0.561247666112992
+      w: 0.3412578338255128
+  point_id: 10
+- group: right_arm
+  comment: "\u6B63\u5E38\u6E96\u50993"
+  joint_names:
+  - right_1_joint
+  - right_2_joint
+  - right_3_joint
+  - right_4_joint
+  - right_5_joint
+  - right_6_joint
+  - right_7_joint
+  joint_positions:
+  - -0.8954379822687049
+  - -0.35184712268329016
+  - 0.9393298065104098
+  - -1.1404695752124974
+  - 1.144824109910886
+  - 0.36250446086502836
+  - 0.2076887814282151
+  ee_pose:
+    position:
+      x: 0.6086375859443077
+      y: -0.5780618457658818
+      z: 1.2659677282406054
+    orientation:
+      x: 0.1801582905289317
+      y: 0.22281228936594352
+      z: 0.6705101447125856
+      w: 0.6843345818375012
+  point_id: 11

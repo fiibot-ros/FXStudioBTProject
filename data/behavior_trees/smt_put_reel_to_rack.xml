@@ -26,7 +26,7 @@
       <NavMove id="{site_id_front_str}" wait_time="10000"/>
       <Sequence>
         <IfThenElse>
-          <vlaExecute policy_host="127.0.0.1" policy_port="5556" policy_api_token="" instruction="put the white plate into the slot above the blue light" results_dir="" max_timesteps="15000000" open_loop_horizon="10" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_confidence_threshold="0.89" stage_confirmation_frames="1" stage_reset_delay="10.0" arm_mode="right" command_route="controller" timeout="30.0" offset="-0.008"/>
+          <vlaExecute policy_host="127.0.0.1" policy_port="5556" policy_api_token="" instruction="put the white plate into the slot above the blue light" results_dir="" max_timesteps="15000000" open_loop_horizon="15" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_confidence_threshold="0.89" stage_confirmation_frames="1" stage_reset_delay="10.0" arm_mode="right" command_route="controller" timeout="60.0" offset="0.003" dynamic_offset="1" dynamic_nudge="1" debug_mode="1"/>
           <Sequence>
             <DataTransform input="{site_id_int}" target_type="string" output="{site_id_str}"/>
             <Parallel success_threshold="3" failure_threshold="1">

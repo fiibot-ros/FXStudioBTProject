@@ -145,8 +145,15 @@
       ],
       "uuid": "node-1797505351725-x6f1cel20w",
       "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "node-1797927044151-x1jfxsmrskm",
+      "type": "Wait"
     }
   ],
   "source": "vla_initial_pose_place.xml",
-  "sourceDigest": "sha256:111cd4dd67fb66a972a0e1817c934c585dcb390a50056baaeb4a8d6409ff8b4b"
+  "sourceDigest": "sha256:4aa06cce109d4fa1f47637f3fff201177cc4424874d8956a441f059bbef7d565"
 }

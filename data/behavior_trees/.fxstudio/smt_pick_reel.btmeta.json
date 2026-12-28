@@ -82,28 +82,28 @@
       "path": [
         3
       ],
-      "uuid": "9abe1fad-66eb-4ccb-b4da-83a4b3e6903e",
+      "uuid": "node-1798431039649-tui48ijget",
       "type": "Arithmetic"
     },
     {
       "path": [
         4
       ],
-      "uuid": "dcee9a13-c0d3-4553-88db-a9c6b9477726",
+      "uuid": "node-1798431039649-32su06e08yn",
       "type": "DataTransform"
     },
     {
       "path": [
         5
       ],
-      "uuid": "node-1797505351417-5onyz3zp06m",
+      "uuid": "node-1798431039649-8ystrhcteyb",
       "type": "NavMove"
     },
     {
       "path": [
         6
       ],
-      "uuid": "node-1797505351417-ohqjpphfsnp",
+      "uuid": "node-1798431039649-fxhivfyqbv",
       "type": "IfThenElse"
     },
     {
@@ -111,7 +111,7 @@
         6,
         0
       ],
-      "uuid": "node-1797505351417-i8mtbgw3yoj",
+      "uuid": "node-1798431039649-vackjtf8ns",
       "type": "vlaExecute"
     },
     {
@@ -119,7 +119,7 @@
         6,
         1
       ],
-      "uuid": "node-1797505351417-k6ysy37ak8",
+      "uuid": "node-1798431039649-dhusj6fs1j",
       "type": "Sequence"
     },
     {
@@ -128,7 +128,7 @@
         1,
         0
       ],
-      "uuid": "node-1797505351417-k8bhrm7xf9",
+      "uuid": "node-1798431039649-u3xcdf5c59k",
       "type": "SetBlackboard"
     },
     {
@@ -137,7 +137,7 @@
         1,
         1
       ],
-      "uuid": "node-1797505351417-j4h94brq3kj",
+      "uuid": "node-1798431039649-th6oq1fuezb",
       "type": "JsonBuild"
     },
     {
@@ -146,7 +146,7 @@
         1,
         2
       ],
-      "uuid": "node-1797505351417-7y4pwt99f2",
+      "uuid": "node-1798431039649-iq1n96pwrz",
       "type": "Send"
     },
     {
@@ -154,7 +154,7 @@
         6,
         2
       ],
-      "uuid": "node-1797505351417-fv6ena9a5g",
+      "uuid": "node-1798431039649-umh4fgaadud",
       "type": "Sequence"
     },
     {
@@ -163,7 +163,7 @@
         2,
         0
       ],
-      "uuid": "node-1797505351417-1r347lkqn6e",
+      "uuid": "node-1798431039649-dp720ogyyxm",
       "type": "SetBlackboard"
     },
     {
@@ -172,7 +172,7 @@
         2,
         1
       ],
-      "uuid": "node-1797505351417-175a8webgqmi",
+      "uuid": "node-1798431039649-ks1r05xwivi",
       "type": "JsonBuild"
     },
     {
@@ -181,7 +181,7 @@
         2,
         2
       ],
-      "uuid": "node-1797505351417-74ajq5r0jfr",
+      "uuid": "node-1798431039649-p3qie0rm648",
       "type": "Send"
     },
     {
@@ -190,10 +190,10 @@
         2,
         3
       ],
-      "uuid": "node-1797505351417-zswpiayfosr",
+      "uuid": "node-1798431039649-x7au5ei3xo",
       "type": "AlwaysFailure"
     }
   ],
   "source": "smt_pick_reel.xml",
-  "sourceDigest": "sha256:d8553cbda32822fa4663ce1d9b9067e5d9cd6f1a14032d28a2227d6b7764f08c"
+  "sourceDigest": "sha256:c42b1fda96308c52795d7984182ab3107b4097156e8e36780fb2d9930c5bce44"
 }

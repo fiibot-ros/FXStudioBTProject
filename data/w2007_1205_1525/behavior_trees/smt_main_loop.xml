@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_main_loop">
+    <include path="smt_move_to_tranfer_area.xml"/>
+    <include path="smt_pick_reel.xml"/>
+    <include path="subtree_scan_261127.xml"/>
+    <include path="smt_scan_barcode.xml"/>
+    <include path="calulate_slot.xml"/>
+    <include path="inbound_put_to_buffer.xml"/>
+    <include path="smt_put_reel_to_buffer.xml"/>
+    <include path="smt_move_to_rack.xml"/>
+    <include path="inbound_take_out_buffer.xml"/>
+    <include path="smt_put_reel_to_rack.xml"/>
+    <include path="smt_move_to_standby_area.xml"/>
+    <include path="smt_pick_reel_from_buffer.xml"/>
+    <include path="smt_robot_recover.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_main_loop">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_main_loop">
+    <Repeat num_cycles="-1">
+      <Sequence>
+        <Sequence>
+          <AddStorage storage_name="buffer" rows="4" cols="3" state="empty"/>
+          <PrintStorage storage_name="buffer"/>
+        </Sequence>
+        <Repeat num_cycles="5000">
+          <RetryUntilSuccessful num_attempts="1000">
+            <Parallel success_threshold="1" failure_threshold="1">
+              <SubTreePlus ID="smt_move_to_tranfer_area" move_to_transfer_area_recv="{move_to_transfer_area_recv}" move_to_transfer_area_resp="{move_to_transfer_area_resp}" move_to_transfer_area_task_id="{move_to_transfer_area_task_id}" rack_layer="{rack_layer}" theta="{transfer_theta}" x="{transfer_x}" y="{transfer_y}"/>
+              <SubTreePlus ID="smt_pick_reel" pick_reel_recv="{pick_reel_recv}" pick_reel_resp="{pick_reel_resp}" pick_reel_task_id="{pick_reel_task_id}" theta="{transfer_theta}" x="{transfer_x}" y="{transfer_y}"/>
+              <SubTreePlus ID="smt_scan_barcode" scan_barcode_recv="{scan_barcode_recv}" scan_barcode_resp="{scan_barcode_resp}" scan_barcode_task_id="{scan_barcode_task_id}" barcode="{barcode}"/>
+              <SubTreePlus ID="smt_put_reel_to_buffer" put_reel_to_buffer_recv="{put_reel_to_buffer_recv}" put_reel_to_buffer_resp="{put_reel_to_buffer_resp}" put_reel_to_buffer_task_id="{put_reel_to_buffer_task_id}" barcode="{barcode}"/>
+              <SubTreePlus ID="smt_move_to_rack" move_to_rack_recv="{move_to_rack_recv}" move_to_rack_resp="{move_to_rack_resp}" move_to_rack_task_id="{move_to_rack_task_id}" rack_layer="{rack_layer}" theta="{rack_theta}" x="{rack_x}" y="{rack_y}"/>
+              <SubTreePlus ID="smt_pick_reel_from_buffer" put_reel_to_rack_recv="{put_reel_to_rack_recv}" put_reel_to_rack_task_id="{put_reel_to_rack_task_id}" slot_col="{slot_col}" slot_id="{slot_id}" slot_id_str="{slot_id_str}" slot_row="{slot_row}"/>
+              <SubTreePlus ID="smt_put_reel_to_rack" put_reel_to_rack_recv="{put_reel_to_rack_recv}" put_reel_to_rack_resp="{put_reel_to_rack_resp}" put_reel_to_rack_task_id="{put_reel_to_rack_task_id}" theta="{rack_theta}" x="{rack_x}" y="{rack_y}"/>
+              <SubTreePlus ID="smt_move_to_standby_area" move_to_standby_area_recv="{move_to_standby_area_recv}" move_to_standby_area_resp="{move_to_standby_area_resp}" move_to_standby_area_task_id="{move_to_standby_area_task_id}"/>
+              <SubTreePlus ID="smt_robot_recover" json_output="{json_output}" robot_recover_resp="{robot_recover_resp}" robot_recover_result="{robot_recover_result}" robot_recover_task_id="{robot_recover_task_id}"/>
+            </Parallel>
+          </RetryUntilSuccessful>
+        </Repeat>
+      </Sequence>
+    </Repeat>
+  </BehaviorTree>
+</root>

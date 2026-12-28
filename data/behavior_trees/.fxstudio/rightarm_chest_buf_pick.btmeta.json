@@ -57,10 +57,17 @@
       "path": [
         4
       ],
-      "uuid": "node-1797505351842-x0h2ya35bx",
-      "type": "MoveJointContinueEx"
+      "uuid": "node-1797845132698-ow6c0ukdg0b",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "node-1797845152053-wpqksdqignp",
+      "type": "MoveJointEx"
     }
   ],
   "source": "rightarm_chest_buf_pick.xml",
-  "sourceDigest": "sha256:5df0bf485b2821170c939ad68907e395583bc8545fb309ed8a9c1ecf70d52e08"
+  "sourceDigest": "sha256:4fa56a33a6a6cff4290b03273e43f43641eccfc9622f5005b6a6804c399dcbf1"
 }

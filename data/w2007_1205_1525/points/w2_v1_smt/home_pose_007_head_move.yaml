@@ -1,0 +1,53 @@
+robot_model: w2_v1_smt
+points:
+- group: head
+  comment: 'w2_l5_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.232500
+  - 0.39000
+  ee_pose: null
+  point_id: 1
+- group: head
+  comment: 'w2_l4_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 2
+- group: head
+  comment: 'w2_l3_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 3
+- group: head
+  comment: 'w2_l2_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 4
+- group: head
+  comment: 'w2_l1_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.28236
+  - -0.318
+  ee_pose: null
+  point_id: 5
+

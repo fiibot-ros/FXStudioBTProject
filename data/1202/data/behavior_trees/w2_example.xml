@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="w2_example">
+  <TreeNodesModel>
+    <SubTree ID="w2_example">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="w2_example">
+    <Sequence>
+      <MoveJointEx pt_id="1" yaml_file="w2_points.yaml" velocity_scaling="0.5" acc="0.5" planner_id="PTP" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="2" yaml_file="w2_points.yaml" velocity_scaling="0.5" acc="0.5" planner_id="PTP" timeout="" pos_check="true"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

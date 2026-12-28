@@ -2,7 +2,23 @@
   "format": "fxstudio-bt-editor",
   "version": 3,
   "treeId": "subtree_scan_even_261202",
-  "hiddenBranches": [],
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 1,
+      "xml": "<MoveJointEx pt_id=\"24\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.8\" timeout=\"\" pos_check=\"true\" planner_id=\"PTP\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351370-badamlhct8q\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 7,
+      "xml": "<MoveJointEx pt_id=\"24\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.8\" timeout=\"\" pos_check=\"true\" planner_id=\"LIN\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351370-ao1v5xmwqf4\"/>"
+    },
+    {
+      "parentPath": [],
+      "order": 8,
+      "xml": "<MoveJointEx pt_id=\"4\" yaml_file=\"points_1014.yaml\" velocity_scaling=\"1\" acc=\"0.6\" timeout=\"\" pos_check=\"true\" planner_id=\"PTP\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351370-mpamqpzix4b\"/>"
+    }
+  ],
   "nodes": [
     {
       "path": [],
@@ -20,7 +36,23 @@
       "path": [
         1
       ],
-      "uuid": "node-1797505351370-badamlhct8q",
+      "uuid": "node-1797913820666-00pli88l8e4ap",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        1,
+        0
+      ],
+      "uuid": "node-1797913820666-eeqnoj3btfj",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        1,
+        1
+      ],
+      "uuid": "node-1797913820666-bqzhx2e2sir",
       "type": "MoveJointEx"
     },
     {
@@ -48,61 +80,88 @@
       "path": [
         5
       ],
-      "uuid": "node-1797505351370-ao1v5xmwqf4",
+      "uuid": "node-1797913949717-rxpa4etozap",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        5,
+        0
+      ],
+      "uuid": "node-1797913949717-bhorpz3v4we",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        5,
+        1
+      ],
+      "uuid": "node-1797913981943-qnu6xk471p",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        5,
+        1,
+        0
+      ],
+      "uuid": "node-1797913949717-e0h3aq6r09d",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        5,
+        1,
+        1
+      ],
+      "uuid": "node-1797914014430-tnl307n9amd",
       "type": "MoveJointEx"
     },
     {
       "path": [
         6
       ],
-      "uuid": "node-1797505351370-mpamqpzix4b",
+      "uuid": "node-1797505351370-730pfsh6o1i",
       "type": "MoveJointEx"
     },
     {
       "path": [
         7
       ],
-      "uuid": "node-1797505351370-730pfsh6o1i",
+      "uuid": "node-1797505351370-7he62ve0iup",
       "type": "MoveJointEx"
     },
     {
       "path": [
         8
       ],
-      "uuid": "node-1797505351370-7he62ve0iup",
+      "uuid": "node-1797505351370-o37g5lc3gp",
       "type": "MoveJointEx"
     },
     {
       "path": [
         9
       ],
-      "uuid": "node-1797505351370-o37g5lc3gp",
-      "type": "MoveJointEx"
-    },
-    {
-      "path": [
-        10
-      ],
       "uuid": "node-1797505351370-yg04tofxlp",
       "type": "GripperCmd"
     },
     {
       "path": [
-        11
+        10
       ],
       "uuid": "node-1797505351370-yjguynv58n",
       "type": "Wait"
     },
     {
       "path": [
-        12
+        11
       ],
       "uuid": "node-1797505351370-e0rxhrz9z0o",
       "type": "Parallel"
     },
     {
       "path": [
-        12,
+        11,
         0
       ],
       "uuid": "node-1797505351370-6e0zpxflqo",
@@ -110,7 +169,7 @@
     },
     {
       "path": [
-        12,
+        11,
         1
       ],
       "uuid": "node-1797505351370-14ffh8tfswi",
@@ -118,19 +177,19 @@
     },
     {
       "path": [
-        13
+        12
       ],
       "uuid": "node-1797505351370-beawjizi2z",
       "type": "MoveJointEx"
     },
     {
       "path": [
-        14
+        13
       ],
       "uuid": "node-1797505351370-8tj13h6tff3",
       "type": "MoveJointEx"
     }
   ],
   "source": "subtree_scan_even_261202.xml",
-  "sourceDigest": "sha256:2743286f8b4f14142540810cd4dc93a8d7f7aaf922a593cecdc15330d011c341"
+  "sourceDigest": "sha256:ab4cd332c74d18100d61c1430914ea677cfd4efbe8cbc135a943bd6fbfe4c512"
 }

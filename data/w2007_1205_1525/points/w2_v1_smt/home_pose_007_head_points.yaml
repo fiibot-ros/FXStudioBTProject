@@ -1,0 +1,222 @@
+robot_model: w2_v1_smt
+points:
+- group: head
+  comment: 'w2_l1_pick_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.28236
+  - -0.318
+  ee_pose: null
+  point_id: 1
+- group: head
+  comment: 'w2_l1_place_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.28236
+  - -0.318
+  ee_pose: null
+  point_id: 2
+- group: head
+  comment: 'w2_l1_pick_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.28236
+  - -0.318
+  ee_pose: null
+  point_id: 3
+- group: head
+  comment: 'w2_l1_place_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.28236
+  - -0.318
+  ee_pose: null
+  point_id: 4
+- group: head
+  comment: 'w2_l2_pick_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 5
+- group: head
+  comment: 'w2_l2_place_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 6
+- group: head
+  comment: 'w2_l2_pick_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 7
+- group: head
+  comment: 'w2_l2_place_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 8
+- group: head
+  comment: 'w2_l3_pick_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 9
+- group: head
+  comment: 'w2_l3_place_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 10
+- group: head
+  comment: 'w2_l3_pick_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 11
+- group: head
+  comment: 'w2_l3_place_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 12
+- group: head
+  comment: 'w2_l4_pick_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 13
+- group: head
+  comment: 'w2_l4_place_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 14
+- group: head
+  comment: 'w2_l4_pick_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 15
+- group: head
+  comment: 'w2_l4_place_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 16
+- group: head
+  comment: 'w2_l5_pick_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.232500
+  - 0.39000
+  ee_pose: null
+  point_id: 17
+- group: head
+  comment: 'w2_l5_place_move'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.232500
+  - 0.39000
+  ee_pose: null
+  point_id: 18
+- group: head
+  comment: 'w2_l5_pick_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 19
+- group: head
+  comment: 'w2_l5_place_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.15
+  - -0.330
+  ee_pose: null
+  point_id: 20
+- group: head
+  comment: 'w2_l6_pick_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.232500
+  - 0.39000
+  ee_pose: null
+  point_id: 21
+- group: head
+  comment: 'w2_l6_place_fix'
+  joint_names:
+  - head_yaw_joint
+  - head_pitch_joint
+  joint_positions:
+  - -0.232500
+  - 0.39000
+  ee_pose: null
+  point_id: 22

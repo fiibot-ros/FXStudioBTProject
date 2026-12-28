@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_move_to_standby_area">
+    <include path="smt_workflow.xml"/>
+    <include path="smt_move_to_tranfer_area.xml"/>
+    <include path="smt_pick_reel.xml"/>
+    <include path="smt_scan_barcode.xml"/>
+    <include path="smt_put_reel_to_buffer.xml"/>
+    <include path="smt_move_to_rack.xml"/>
+    <include path="smt_put_reel_to_rack.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_move_to_standby_area">
+      <input_port name="move_to_standby_area_recv"></input_port>
+      <input_port name="move_to_standby_area_resp"></input_port>
+      <input_port name="move_to_standby_area_task_id"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_move_to_standby_area">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;NavMoveRelative x=&#34;-0.30&#34; y=&#34;0.0&#34; theta=&#34;0.0&#34; wait_time=&#34;0&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <Recv target="/ex/move_to_standby_area" timeout="3600" response="{move_to_standby_area_recv}"/>
+      <JsonGetString json="{move_to_standby_area_recv}" path="/task_id" required="true" default="" value="{move_to_standby_area_task_id}"/>
+      <NavMoveRelative x="-0.30" y="0.0" theta="0.0" wait_time="0"/>
+      <!-- BT_EDITOR_HIDDEN
+        <NavMove id="" wait_time="10006" __editor_hidden="true"/>
+      -->
+      <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <SetBlackboard output_key="move_to_standby_area_result" value="Done"/>
+      <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{move_to_standby_area_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_standby_area_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_standby_area_resp}"/>
+      <Send target="/fx/move_to_standby_area" request="{move_to_standby_area_resp}"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

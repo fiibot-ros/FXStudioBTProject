@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="subtree_scan_odd_261127">
+  <TreeNodesModel>
+    <SubTree ID="subtree_scan_odd_261127">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="subtree_scan_odd_261127">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;IfThenElse __editor_comment=&#34;BT_EDITOR_HIDDEN%0A%20%20%20%20%20%20%20%20%20%20%3CSequence%20__editor_comment%3D%22BT_EDITOR_HIDDEN%250A%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%253CSenLon%2520SN%253D%2522%257Bbarcode%257D%2522%2520usb_number%253D%25220%2522%2520timeout%253D%25222.0%2522%2520__editor_hidden%253D%2522true%2522%252F%253E%22%20__editor_hidden%3D%22true%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%224%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%228%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.1%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CGripperCmd%20side%3D%22right_hand%22%20positions%3D%220.029%2C%200.029%22%20wait_time%3D%220.5%22%20velocity%3D%220.5%22%20effort%3D%221.0%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CWait%20msec%3D%221000%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CParallel%20success_threshold%3D%222%22%20failure_threshold%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJoints%20joints%3D%22waist_pitch_joint%22%20positions%3D%220.0%22%20arm_group%3D%22waist%22%20velocity_scaling%3D%221.0%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2210%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FParallel%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2212%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2211%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.1%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CGripperCmd%20side%3D%22right_hand%22%20positions%3D%220.00%2C%200.00%22%20wait_time%3D%220.5%22%20velocity%3D%220.5%22%20effort%3D%221.0%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CWait%20msec%3D%221000%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CParallel%20success_threshold%3D%222%22%20failure_threshold%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2212%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJoints%20joints%3D%22waist_pitch_joint%22%20positions%3D%22-0.35%22%20arm_group%3D%22waist%22%20velocity_scaling%3D%221.0%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FParallel%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CSenLon%20SN%3D%22%7Bbarcode%7D%22%20usb_number%3D%220%22%20timeout%3D%222.0%22%20__editor_hidden%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%224%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2210%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%222%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2FSequence%3E&#34; __editor_hidden=&#34;true&#34;&#62;
+          &#60;SenLon SN=&#34;{barcode}&#34; usb_number=&#34;0&#34; timeout=&#34;2.0&#34; __editor_hidden=&#34;true&#34;/&#62;
+          &#60;AlwaysSuccess/&#62;
+          &#60;Sequence __editor_comment=&#34;BT_EDITOR_HIDDEN%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CSenLon%20SN%3D%22%7Bbarcode%7D%22%20usb_number%3D%220%22%20timeout%3D%222.0%22%20__editor_hidden%3D%22true%22%2F%3E&#34;&#62;
+            &#60;MoveJointEx pt_id=&#34;4&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; timeout=&#34;&#34; pos_check=&#34;true&#34; planner_id=&#34;PTP&#34;/&#62;
+            &#60;MoveJointEx pt_id=&#34;8&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;true&#34; planner_id=&#34;PTP&#34;/&#62;
+            &#60;GripperCmd side=&#34;right_hand&#34; positions=&#34;0.029, 0.029&#34; wait_time=&#34;0.5&#34; velocity=&#34;0.5&#34; effort=&#34;1.0&#34;/&#62;
+            &#60;Wait msec=&#34;1000&#34;/&#62;
+            &#60;Parallel success_threshold=&#34;2&#34; failure_threshold=&#34;1&#34;&#62;
+              &#60;MoveJoints joints=&#34;waist_pitch_joint&#34; positions=&#34;0.0&#34; arm_group=&#34;waist&#34; velocity_scaling=&#34;1.0&#34; acc=&#34;0.5&#34; timeout=&#34;&#34; pos_check=&#34;true&#34;/&#62;
+              &#60;MoveJointEx pt_id=&#34;10&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.3&#34; timeout=&#34;&#34; pos_check=&#34;true&#34; planner_id=&#34;PTP&#34;/&#62;
+            &#60;/Parallel&#62;
+            &#60;MoveJointEx pt_id=&#34;12&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; timeout=&#34;&#34; pos_check=&#34;true&#34; planner_id=&#34;PTP&#34;/&#62;
+            &#60;MoveJointEx pt_id=&#34;11&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;true&#34; planner_id=&#34;PTP&#34;/&#62;
+            &#60;GripperCmd side=&#34;right_hand&#34; positions=&#34;0.00, 0.00&#34; wait_time=&#34;0.5&#34; velocity=&#34;0.5&#34; effort=&#34;1.0&#34;/&#62;
+            &#60;Wait msec=&#34;1000&#34;/&#62;
+            &#60;Parallel success_threshold=&#34;2&#34; failure_threshold=&#34;1&#34;&#62;
+              &#60;MoveJointEx pt_id=&#34;12&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.3&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+              &#60;MoveJoints joints=&#34;waist_pitch_joint&#34; positions=&#34;-0.35&#34; arm_group=&#34;waist&#34; velocity_scaling=&#34;1.0&#34; acc=&#34;0.5&#34; timeout=&#34;&#34; pos_check=&#34;true&#34;/&#62;
+            &#60;/Parallel&#62;
+            &#60;SenLon SN=&#34;{barcode}&#34; usb_number=&#34;0&#34; timeout=&#34;2.0&#34; __editor_hidden=&#34;true&#34;/&#62;
+            &#60;MoveJointEx pt_id=&#34;4&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+            &#60;MoveJointEx pt_id=&#34;10&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.3&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34;/&#62;
+            &#60;MoveJointEx pt_id=&#34;2&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.5&#34; timeout=&#34;&#34; pos_check=&#34;true&#34; planner_id=&#34;PTP&#34;/&#62;
+          &#60;/Sequence&#62;
+        &#60;/IfThenElse&#62; -->
+      <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+      <MoveJointEx pt_id="9" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" timeout="" pos_check="true" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.3" velocity="0.5" effort="1.0"/>
+      <Wait msec="100"/>
+      <Parallel success_threshold="2" failure_threshold="1">
+        <MoveJoints joints="waist_pitch_joint" positions="-0.35" arm_group="waist" velocity_scaling="1.0" acc="0.5" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+      </Parallel>
+      <MoveJointEx pt_id="2" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+      <!-- BT_EDITOR_HIDDEN
+        <SenLon SN="{barcode}" usb_number="0" timeout="2.0" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <IfThenElse __editor_comment="BT_EDITOR_HIDDEN%0A%20%20%20%20%20%20%20%20%20%20%3CSequence%20__editor_comment%3D%22BT_EDITOR_HIDDEN%250A%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%253CSenLon%2520SN%253D%2522%257Bbarcode%257D%2522%2520usb_number%253D%25220%2522%2520timeout%253D%25222.0%2522%2520__editor_hidden%253D%2522true%2522%252F%253E%22%20__editor_hidden%3D%22true%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%224%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%228%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.1%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CGripperCmd%20side%3D%22right_hand%22%20positions%3D%220.029%2C%200.029%22%20wait_time%3D%220.5%22%20velocity%3D%220.5%22%20effort%3D%221.0%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CWait%20msec%3D%221000%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CParallel%20success_threshold%3D%222%22%20failure_threshold%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJoints%20joints%3D%22waist_pitch_joint%22%20positions%3D%220.0%22%20arm_group%3D%22waist%22%20velocity_scaling%3D%221.0%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2210%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FParallel%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2212%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2211%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.1%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CGripperCmd%20side%3D%22right_hand%22%20positions%3D%220.00%2C%200.00%22%20wait_time%3D%220.5%22%20velocity%3D%220.5%22%20effort%3D%221.0%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CWait%20msec%3D%221000%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CParallel%20success_threshold%3D%222%22%20failure_threshold%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2212%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJoints%20joints%3D%22waist_pitch_joint%22%20positions%3D%22-0.35%22%20arm_group%3D%22waist%22%20velocity_scaling%3D%221.0%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FParallel%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CSenLon%20SN%3D%22%7Bbarcode%7D%22%20usb_number%3D%220%22%20timeout%3D%222.0%22%20__editor_hidden%3D%22true%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%224%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%2210%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.3%22%20timeout%3D%22%22%20pos_check%3D%22%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CMoveJointEx%20pt_id%3D%222%22%20yaml_file%3D%22points_1014.yaml%22%20velocity_scaling%3D%221%22%20acc%3D%220.5%22%20timeout%3D%22%22%20pos_check%3D%22true%22%20planner_id%3D%22PTP%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2FSequence%3E" __editor_hidden="true">
+          <SenLon SN="{barcode}" usb_number="0" timeout="2.0" __editor_hidden="true"/>
+          <AlwaysSuccess/>
+          <Sequence __editor_comment="BT_EDITOR_HIDDEN%0A%20%20%20%20%20%20%20%20%20%20%20%20%3CSenLon%20SN%3D%22%7Bbarcode%7D%22%20usb_number%3D%220%22%20timeout%3D%222.0%22%20__editor_hidden%3D%22true%22%2F%3E">
+            <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+            <MoveJointEx pt_id="8" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+            <GripperCmd side="right_hand" positions="0.029, 0.029" wait_time="0.5" velocity="0.5" effort="1.0"/>
+            <Wait msec="1000"/>
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJoints joints="waist_pitch_joint" positions="0.0" arm_group="waist" velocity_scaling="1.0" acc="0.5" timeout="" pos_check="true"/>
+              <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true" planner_id="PTP"/>
+            </Parallel>
+            <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+            <MoveJointEx pt_id="11" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="true" planner_id="PTP"/>
+            <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5" velocity="0.5" effort="1.0"/>
+            <Wait msec="1000"/>
+            <Parallel success_threshold="2" failure_threshold="1">
+              <MoveJointEx pt_id="12" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJoints joints="waist_pitch_joint" positions="-0.35" arm_group="waist" velocity_scaling="1.0" acc="0.5" timeout="" pos_check="true"/>
+            </Parallel>
+            <SenLon SN="{barcode}" usb_number="0" timeout="2.0" __editor_hidden="true"/>
+            <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="" planner_id="PTP"/>
+            <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="" planner_id="PTP"/>
+            <MoveJointEx pt_id="2" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+          </Sequence>
+        </IfThenElse>
+      -->
+      <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

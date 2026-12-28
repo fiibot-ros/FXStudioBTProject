@@ -2,7 +2,16 @@
   "format": "fxstudio-bt-editor",
   "version": 3,
   "treeId": "smt_robot_recover",
-  "hiddenBranches": [],
+  "hiddenBranches": [
+    {
+      "parentPath": [
+        4,
+        1
+      ],
+      "order": 1,
+      "xml": "<NavMoveRelative x=\"-0.30\" y=\"0.0\" theta=\"0.0\" wait_time=\"0\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351868-rqjujl6cgnh\"/>"
+    }
+  ],
   "nodes": [
     {
       "path": [],
@@ -27,21 +36,21 @@
       "path": [
         2
       ],
-      "uuid": "f5c337bf-48fd-4804-9a2d-590e06845038",
+      "uuid": "node-dbd03ababa274b8497adacf929beb9fe",
       "type": "JsonGetString"
     },
     {
       "path": [
         3
       ],
-      "uuid": "05b8d31f-4035-489f-8504-73ced6b49262",
+      "uuid": "node-19d5478fccc9448fad1887946397d9a6",
       "type": "JsonGetString"
     },
     {
       "path": [
         4
       ],
-      "uuid": "d65c1606-0caa-4934-bfa8-a9431f51f292",
+      "uuid": "node-0c0549fed324482b9079c0ee3879cd22",
       "type": "Switch2"
     },
     {
@@ -49,7 +58,7 @@
         4,
         0
       ],
-      "uuid": "36084779-2c4f-47f9-bfc9-28c04d21ef8c",
+      "uuid": "node-c2ab708ec52d4dc9b59552712c75bed5",
       "type": "NavMove"
     },
     {
@@ -92,7 +101,7 @@
         4,
         2
       ],
-      "uuid": "2d3bb560-da8b-4311-8c2a-13ae6dd1e1ba",
+      "uuid": "node-69445cd1f3d745d69eb742a0a28adb3b",
       "type": "AlwaysFailure"
     },
     {

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_pick_reel_from_buffer">
+    <include path="inbound_take_out_buffer_n3.xml"/>
+    <include path="inbound_take_out_buffer.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_pick_reel_from_buffer">
+      <input_port name="put_reel_to_rack_recv"></input_port>
+      <input_port name="put_reel_to_rack_task_id"></input_port>
+      <input_port name="slot_col"></input_port>
+      <input_port name="slot_id"></input_port>
+      <input_port name="slot_id_str"></input_port>
+      <input_port name="slot_row"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_pick_reel_from_buffer">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#38;#38;#38;#38;#38;#60;Sequence __editor_hidden=&#38;#38;#38;#38;#38;#34;true&#38;#38;#38;#38;#38;#34;&#38;#38;#38;#38;#38;#62;
+          &#38;#38;#38;#38;#38;#60;SetBlackboard output_key=&#38;#38;#38;#38;#38;#34;buffer_pick_ok&#38;#38;#38;#38;#38;#34; value=&#38;#38;#38;#38;#38;#34;true&#38;#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#38;#62;
+          &#38;#38;#38;#38;#38;#60;JsonBuild fields=&#38;#38;#38;#38;#38;#34;[{&#38;#38;#38;#38;#38;#38;#34;key&#38;#38;#38;#38;#38;#38;#34;:&#38;#38;#38;#38;#38;#38;#34;task_id&#38;#38;#38;#38;#38;#38;#34;,&#38;#38;#38;#38;#38;#38;#34;input_port&#38;#38;#38;#38;#38;#38;#34;:&#38;#38;#38;#38;#38;#38;#34;{pick_reel_from_buffer_task_id}&#38;#38;#38;#38;#38;#38;#34;,&#38;#38;#38;#38;#38;#38;#34;type&#38;#38;#38;#38;#38;#38;#34;:&#38;#38;#38;#38;#38;#38;#34;string&#38;#38;#38;#38;#38;#38;#34;},{&#38;#38;#38;#38;#38;#38;#34;key&#38;#38;#38;#38;#38;#38;#34;:&#38;#38;#38;#38;#38;#38;#34;buffer_pick_ok&#38;#38;#38;#38;#38;#38;#34;,&#38;#38;#38;#38;#38;#38;#34;input_port&#38;#38;#38;#38;#38;#38;#34;:&#38;#38;#38;#38;#38;#38;#34;{buffer_pick_ok}&#38;#38;#38;#38;#38;#38;#34;,&#38;#38;#38;#38;#38;#38;#34;type&#38;#38;#38;#38;#38;#38;#34;:&#38;#38;#38;#38;#38;#38;#34;string&#38;#38;#38;#38;#38;#38;#34;}]&#38;#38;#38;#38;#38;#34; json=&#38;#38;#38;#38;#38;#34;{pick_reel_from_buffer_resp}&#38;#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#38;#62;
+          &#38;#38;#38;#38;#38;#60;Send target=&#38;#38;#38;#38;#38;#34;/fx/pick_reel_from_buffer&#38;#38;#38;#38;#38;#34; request=&#38;#38;#38;#38;#38;#34;{pick_reel_from_buffer_resp}&#38;#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#38;#62;
+        &#38;#38;#38;#38;#38;#60;/Sequence&#38;#38;#38;#38;#38;#62; -->
+      <Sequence>  <!-- 通訊 -->
+        <Recv target="/ex/pick_reel_from_buffer" timeout="3600" response="{pick_reel_from_buffer_recv}"/>
+        <JsonGetString json="{pick_reel_from_buffer_recv}" path="/task_id" required="true" default="" value="{pick_reel_from_buffer_task_id}" output_type="string"/>
+      </Sequence>
+      <Sequence>
+        <PrintStorage storage_name="buffer"/>
+        <FindSlotByState storage_name="buffer" state="1" row_direction="forward" col_direction="forward" row_group_size="1" row="{slot_row}" col="{slot_col}"/>
+        <SubTreePlus ID="calulate_slot" slot_col="{slot_col}" slot_row="{slot_row}" slot_id="{slot_id}"/>
+      </Sequence>
+      <DataTransform input="{slot_id}" output="{slot_id_str}" target_type="string"/>
+      <SubTreePlus ID="inbound_take_out_buffer_n3" slot_id_str="{slot_id_str}"/>
+      <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="0"/>
+      <Sequence>
+        <SetBlackboard output_key="buffer_pick_ok" value="true"/>
+        <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{pick_reel_from_buffer_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;buffer_pick_ok&#34;,&#34;input_port&#34;:&#34;{buffer_pick_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{pick_reel_from_buffer_resp}"/>
+        <Send target="/fx/pick_reel_from_buffer" request="{pick_reel_from_buffer_resp}"/>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>

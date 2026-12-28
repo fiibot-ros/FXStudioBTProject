@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_put_reel_to_buffer">
+    <include path="inbound_put_to_buffer_even.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_put_reel_to_buffer">
+      <input_port name="put_reel_to_buffer_recv"></input_port>
+      <input_port name="put_reel_to_buffer_resp"></input_port>
+      <input_port name="put_reel_to_buffer_task_id"></input_port>
+      <input_port name="barcode"></input_port>
+      <input_port name="x"></input_port>
+      <input_port name="y"></input_port>
+      <input_port name="theta"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_put_reel_to_buffer">
+    <Sequence>
+      <Sequence>  <!-- 通訊 -->
+        <Recv target="/ex/put_reel_to_buffer" timeout="3600.0" response="{put_reel_to_buffer_recv}"/>
+        <JsonGetString json="{put_reel_to_buffer_recv}" path="/task_id" required="true" default="" value="{put_reel_to_buffer_task_id}" output_type="string"/>
+      </Sequence>
+      <Sequence>
+        <FindSlotByState storage_name="buffer" state="0" row_direction="forward" col_direction="forward" row="{slot_row}" col="{slot_col}"/>
+        <SubTreePlus ID="calulate_slot" slot_col="{slot_col}" slot_row="{slot_row}" slot_id="{slot_id}"/>
+      </Sequence>
+      <DataTransform input="{slot_id}" output="{slot_id_str}" target_type="string"/>
+      <SubTreePlus ID="inbound_put_to_buffer_even" slot_id_str="{slot_id_str}"/>
+      <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="1"/>
+      <!-- BT_EDITOR_HIDDEN
+        <DataTransform input="{barcode}" target_type="int" output="{barcode_int}" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <SetSlotSerialNumber storage_name="buffer" row="{slot_row}" col="{slot_col}" serial_number="{barcode_int}" __editor_hidden="true"/>
+      -->
+      <PrintStorage storage_name="buffer"/>
+      <Sequence>  <!-- 通訊 -->
+        <SetBlackboard output_key="buffer_put_ok" value="true"/>
+        <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{put_reel_to_buffer_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;buffer_put_ok&#34;,&#34;input_port&#34;:&#34;{buffer_put_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{put_reel_to_buffer_resp}"/>
+        <Send target="/fx/put_reel_to_buffer" request="{put_reel_to_buffer_resp}"/>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>

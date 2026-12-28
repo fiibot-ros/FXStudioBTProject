@@ -1,0 +1,22 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "impedance_mode",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "node-1798446833126-mnza6fo0aln",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "node-1798446833126-6mzcydpgdi",
+      "type": "DualArmImpedanceConfigCmd"
+    }
+  ],
+  "source": "impedance_mode.xml",
+  "sourceDigest": "sha256:9227b8204bf38bf4bf337a5b5b8dcb1e51d16a4ded3e33dca5ce790e2e0c9baa"
+}

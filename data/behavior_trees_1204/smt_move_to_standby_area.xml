@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_move_to_standby_area">
+  <TreeNodesModel>
+    <SubTree ID="smt_move_to_standby_area">
+      <input_port name="move_to_standby_area_recv"></input_port>
+      <input_port name="move_to_standby_area_resp"></input_port>
+      <input_port name="move_to_standby_area_task_id"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_move_to_standby_area">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;NavMoveRelative x=&#34;-0.30&#34; y=&#34;0.0&#34; theta=&#34;0.0&#34; wait_time=&#34;0&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <Sequence>  <!-- 通訊 -->
+        <Recv target="/ex/move_to_standby_area" timeout="3600" response="{move_to_standby_area_recv}"/>
+        <JsonGetString json="{move_to_standby_area_recv}" path="/task_id" required="true" default="" value="{move_to_standby_area_task_id}" output_type="string"/>
+      </Sequence>
+      <!-- BT_EDITOR_HIDDEN
+        <NavMoveRelative x="-0.30" y="0.0" theta="0.0" wait_time="0" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <NavMove id="" wait_time="10006" __editor_hidden="true"/>
+      -->
+      <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <Sequence>  <!-- 通訊 -->
+        <SetBlackboard output_key="move_to_standby_area_result" value="Done"/>
+        <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{move_to_standby_area_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_standby_area_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_standby_area_resp}"/>
+        <Send target="/fx/move_to_standby_area" request="{move_to_standby_area_resp}"/>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>

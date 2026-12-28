@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_move_to_rack">
+    <include path="smt_workflow.xml"/>
+    <include path="smt_move_to_tranfer_area.xml"/>
+    <include path="smt_pick_reel.xml"/>
+    <include path="smt_scan_barcode.xml"/>
+    <include path="smt_put_reel_to_buffer.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_move_to_rack">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_move_to_rack">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#38;#38;#60;NavMove id=&#38;#38;#34;10004&#38;#38;#34; wait_time=&#38;#38;#34;10000&#38;#38;#34; __editor_hidden=&#38;#38;#34;true&#38;#38;#34;/&#38;#38;#62; -->
+      <Recv target="/ex/move_to_rack" timeout="3600.0" response="{move_to_rack_recv}"/>
+      <JsonGetString json="{move_to_rack_recv}" path="/task_id" required="true" default="" value="{move_to_rack_task_id}"/>
+      <JsonGetString json="{move_to_rack_recv}" path="/rack_layer" required="true" default="" value="{rack_layer}"/>
+      <JsonGetString json="{move_to_rack_recv}" path="/x" required="true" default="" value="{x}"/>
+      <JsonGetString json="{move_to_rack_recv}" path="/y" required="true" default="" value="{y}"/>
+      <JsonGetString json="{move_to_rack_recv}" path="/theta" required="true" default="" value="{theta}"/>
+      <!-- BT_EDITOR_HIDDEN
+        <NavMove id="10013" wait_time="10000" __editor_hidden="true"/>
+      -->
+      <SetBlackboard output_key="move_to_rack_result" value="Done"/>
+      <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{move_to_rack_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{move_to_rack_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{move_to_rack_resp}"/>
+      <Send target="/fx/move_to_rack" request="{move_to_rack_resp}"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

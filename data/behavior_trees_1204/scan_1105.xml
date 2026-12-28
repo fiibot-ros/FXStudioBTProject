@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="scan_1105">
+  <TreeNodesModel>
+    <SubTree ID="scan_1105">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="scan_1105">
+    <Sequence>
+      <SenLon SN="{SN}" usb_number="0" timeout="2.0"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

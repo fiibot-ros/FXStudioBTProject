@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="1320">
+  <TreeNodesModel>
+    <SubTree ID="1320">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="1320">
+    <Sequence>
+      <Repeat num_cycles="3">
+        <Sequence>
+          <MoveJointEx pt_id="1" yaml_file="point-00.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="2" yaml_file="point-00.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="3" yaml_file="point-00.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check="true"/>
+          <MoveJointEx pt_id="4" yaml_file="point-00.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check="true"/>
+        </Sequence>
+      </Repeat>
+      <MoveJointEx pt_id="1" yaml_file="point-00.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+    </Sequence>
+  </BehaviorTree>
+</root>

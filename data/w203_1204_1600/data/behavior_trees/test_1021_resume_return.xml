@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="test_1021_resume_return">
+  <TreeNodesModel>
+    <SubTree ID="test_1021_resume_return" />
+  </TreeNodesModel>
+  <BehaviorTree ID="test_1021_resume_return">
+    <Sequence>
+      <!--Resume after the first 12 trays have been placed and the AGV has arrived at LM1.-->
+      <BBWriteInt value="-1" out="{buffer_id}" />
+      <BBWriteInt value="0" out="{tray_id}" />
+      <ForLoop start="1" end="12" step="1" counter="{loop_count}">
+        <CounterNode var_name="tray_id" initial="0" step="1" />
+        <FormatNumber number="{tray_id}" prefix="/World/reals_" width="2" output="{reals_path}" suffix="" />
+        <BBWriteInt value="1" out="{pick_place}" />
+        <CounterNode var_name="buffer_id" initial="-1" step="1" />
+        <IntToString input="{buffer_id}" output="{buffer_id_str}" />
+        <IntToString input="{pick_place}" output="{pick_place_str}" />
+        <SubTreePlus ID="SMT_Buffer_Action" buffer_id_str="{buffer_id_str}" pick_place_str="{pick_place_str}" tray_id="{tray_id}" />
+        <IfThenElse>
+          <Fallback>
+            <CheckShelvesLevel shelves_level="{tray_id}" expected_level="1" />
+            <CheckShelvesLevel shelves_level="{tray_id}" expected_level="2" />
+            <CheckShelvesLevel shelves_level="{tray_id}" expected_level="3" />
+            <CheckShelvesLevel shelves_level="{tray_id}" expected_level="4" />
+            <CheckShelvesLevel shelves_level="{tray_id}" expected_level="5" />
+            <CheckShelvesLevel shelves_level="{tray_id}" expected_level="6" />
+          </Fallback>
+          <Sequence name="tray_return_right_1_to_6">
+            <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="22" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="23" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="24" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="25" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5" />
+            <Wait msec="500" />
+            <IsaacDetach robot_path="/World/fiibot_w2_fx" arm="right" object_path="{reals_path}" follow_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}" />
+            <MoveJointEx pt_id="21" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check="" />
+          </Sequence>
+          <Sequence name="tray_return_left_7_to_12">
+            <!-- Fill all nine left-arm point IDs before running trays 7-12; point 0 is not taught. -->
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <GripperCmd side="left_hand" positions="0.00, 0.00" wait_time="0.5" />
+            <Wait msec="500" />
+            <IsaacDetach robot_path="/World/fiibot_w2_fx" arm="left" object_path="{reals_path}" follow_path="" timeout="5" retry_interval="0.5" command_id="{isaac_command_id}" result="{isaac_result}" message="{isaac_message}" />
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" planner_id="PTP" timeout="" pos_check="" />
+            <MoveJointEx pt_id="0" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check="" />
+          </Sequence>
+        </IfThenElse>
+      </ForLoop>
+    </Sequence>
+  </BehaviorTree>
+</root>

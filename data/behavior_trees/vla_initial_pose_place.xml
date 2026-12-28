@@ -13,14 +13,14 @@
     <Sequence>
       <Switch2 variable="{rack_type}" case_1="fixed" case_2="moved">
         <Sequence>
-          <SetBlackboard output_key="waist_pose_file" value="home_pose_006_waist_fix.yaml"/>
-          <SetBlackboard output_key="head_pose_file" value="home_pose_006_head_fix.yaml"/>
-          <SetBlackboard output_key="arm_pose_file" value="home_pose_006_arms_place_fix.yaml"/>
+          <SetBlackboard output_key="waist_pose_file" value="home_pose_004_waist_fix.yaml"/>
+          <SetBlackboard output_key="head_pose_file" value="home_pose_004_head_fix.yaml"/>
+          <SetBlackboard output_key="arm_pose_file" value="home_pose_004_arms_place_fix.yaml"/>
         </Sequence>
         <Sequence>
-          <SetBlackboard output_key="waist_pose_file" value="home_pose_006_waist_move.yaml"/>
-          <SetBlackboard output_key="head_pose_file" value="home_pose_006_head_move.yaml"/>
-          <SetBlackboard output_key="arm_pose_file" value="home_pose_006_arms_place_move.yaml"/>
+          <SetBlackboard output_key="waist_pose_file" value="home_pose_004_waist_move.yaml"/>
+          <SetBlackboard output_key="head_pose_file" value="home_pose_004_head_move.yaml"/>
+          <SetBlackboard output_key="arm_pose_file" value="home_pose_004_arms_place_move.yaml"/>
         </Sequence>
         <AlwaysFailure/>
       </Switch2>
@@ -30,8 +30,9 @@
         <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
       </Parallel>
       <MoveJointEx pt_id="{rack_layer}" yaml_file="{arm_pose_file}" velocity_scaling="1" acc="0.7" planner_id="PTP" timeout="" pos_check="true"/>
-      <Wait msec="100"/>
+      <Wait msec="2000"/>
       <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <Wait msec="1500"/>
     </Sequence>
   </BehaviorTree>
 </root>

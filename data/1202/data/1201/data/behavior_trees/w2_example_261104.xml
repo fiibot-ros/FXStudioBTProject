@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="w2_example_261104">
+    <include path="subtree_337762.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="w2_example_261104">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="w2_example_261104">
+    <Sequence>
+      <SubTreePlus ID="subtree_337762"/>
+      <Sequence>
+        <Sequence>
+          <MoveJointEx pt_id="4" yaml_file="points_teach_20261104.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+          <MoveJointEx pt_id="5" yaml_file="points_teach_20261104.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+        </Sequence>
+        <MoveJointEx pt_id="6" yaml_file="points_teach_20261104.yaml" velocity_scaling="" acc="" planner_id="PTP" timeout="" pos_check=""/>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>

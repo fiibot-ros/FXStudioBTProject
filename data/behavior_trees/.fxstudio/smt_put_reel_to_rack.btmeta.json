@@ -67,28 +67,28 @@
       "path": [
         2
       ],
-      "uuid": "a824fe81-328d-4d6a-be46-98f05f18e914",
+      "uuid": "node-1798431040060-3do9vyav0lv",
       "type": "Arithmetic"
     },
     {
       "path": [
         3
       ],
-      "uuid": "80016552-fc9c-4adb-b473-2a707c6141a9",
+      "uuid": "node-1798431040060-g2r88rckoj",
       "type": "DataTransform"
     },
     {
       "path": [
         4
       ],
-      "uuid": "6767f9d3-3219-4d2f-91a8-a6a28cf7e936",
+      "uuid": "node-1798431040060-aq48b2ru75t",
       "type": "NavMove"
     },
     {
       "path": [
         5
       ],
-      "uuid": "node-1797505351701-k7w8u1gi1k",
+      "uuid": "node-1798431040060-0r4qwr8cygtn",
       "type": "Sequence"
     },
     {
@@ -96,7 +96,7 @@
         5,
         0
       ],
-      "uuid": "node-1797505351701-jjqzduxydgd",
+      "uuid": "node-1798431040060-688n9bxt77f",
       "type": "IfThenElse"
     },
     {
@@ -105,7 +105,7 @@
         0,
         0
       ],
-      "uuid": "node-1797505351701-q0kes41msvo",
+      "uuid": "node-1798431040060-ell3c3tcctq",
       "type": "vlaExecute"
     },
     {
@@ -114,7 +114,7 @@
         0,
         1
       ],
-      "uuid": "node-1797505351701-nipn7p76sx8",
+      "uuid": "node-1798431040060-vye1u8ksm7",
       "type": "Sequence"
     },
     {
@@ -124,7 +124,7 @@
         1,
         0
       ],
-      "uuid": "node-1797505351701-21ne95r1k7z",
+      "uuid": "node-1798431040060-cewbsz6c7jc",
       "type": "DataTransform"
     },
     {
@@ -134,7 +134,7 @@
         1,
         1
       ],
-      "uuid": "node-1797505351701-5d1kmhil79f",
+      "uuid": "node-1798431040060-ux7qlxixp1",
       "type": "Parallel"
     },
     {
@@ -145,7 +145,7 @@
         1,
         0
       ],
-      "uuid": "node-1797505351701-ipw2nd2hgd",
+      "uuid": "node-1798431040060-gch21kren25",
       "type": "NavMove"
     },
     {
@@ -156,7 +156,7 @@
         1,
         1
       ],
-      "uuid": "node-1797505351701-4m9cb7usqbj",
+      "uuid": "node-1798431040060-nuc1h6h1qli",
       "type": "GripperCmd"
     },
     {
@@ -167,7 +167,7 @@
         1,
         2
       ],
-      "uuid": "node-1797505351701-l4vqxsyrvk",
+      "uuid": "node-1798431040060-fg6xdbclndu",
       "type": "Sequence"
     },
     {
@@ -179,7 +179,7 @@
         2,
         0
       ],
-      "uuid": "node-1797505351701-e24pu5v9jk",
+      "uuid": "node-1798431040060-dc9uctdqspg",
       "type": "DualArmImpedanceConfigCmd"
     },
     {
@@ -191,7 +191,7 @@
         2,
         1
       ],
-      "uuid": "node-1797505351701-ddwqoxlxuvh",
+      "uuid": "node-1798431040060-ubygnwo56nb",
       "type": "MoveJointEx"
     },
     {
@@ -203,7 +203,7 @@
         2,
         2
       ],
-      "uuid": "node-1797505351701-xhro1cnfwf",
+      "uuid": "node-1798431040060-n9y56srojo",
       "type": "MoveJointEx"
     },
     {
@@ -213,7 +213,7 @@
         1,
         2
       ],
-      "uuid": "node-1797505351701-8a8znjsdl",
+      "uuid": "node-1798431040060-eojeow2inx6",
       "type": "SetBlackboard"
     },
     {
@@ -223,7 +223,7 @@
         1,
         3
       ],
-      "uuid": "node-1797505351701-ydu28entugp",
+      "uuid": "node-1798431040060-ycrfn4mszfk",
       "type": "JsonBuild"
     },
     {
@@ -233,7 +233,7 @@
         1,
         4
       ],
-      "uuid": "node-1797505351701-9aor17olsgf",
+      "uuid": "node-1798431040060-znpe8riets",
       "type": "Send"
     },
     {
@@ -242,7 +242,7 @@
         0,
         2
       ],
-      "uuid": "node-1797505351701-kpz6ghzpe6a",
+      "uuid": "node-1798431040060-ttdy9xinm6b",
       "type": "Sequence"
     },
     {
@@ -252,7 +252,7 @@
         2,
         0
       ],
-      "uuid": "node-1797505351701-aj59bvtiyfk",
+      "uuid": "node-1798431040060-65zyfyunnl8",
       "type": "SetBlackboard"
     },
     {
@@ -262,7 +262,7 @@
         2,
         1
       ],
-      "uuid": "node-1797505351701-5tu7yaw882x",
+      "uuid": "node-1798431040060-pxeavcilo1s",
       "type": "JsonBuild"
     },
     {
@@ -272,7 +272,7 @@
         2,
         2
       ],
-      "uuid": "node-1797505351701-z61uvkewpc",
+      "uuid": "node-1798431040060-cmfh3h6p01p",
       "type": "Send"
     },
     {
@@ -282,10 +282,10 @@
         2,
         3
       ],
-      "uuid": "node-1797505351701-orh588sa8rf",
+      "uuid": "node-1798431040060-2ttvvy8zeho",
       "type": "AlwaysFailure"
     }
   ],
   "source": "smt_put_reel_to_rack.xml",
-  "sourceDigest": "sha256:089475570db82ad827ab265549a63dd1814e69f0fdf22b171a0362cdbd8c2dbc"
+  "sourceDigest": "sha256:a4bb69dc044f11a856ef6d93c265cc83dc31b647163c2a2e450015e6ffd909fc"
 }

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="subtree_scan_odd_261127">
+  <TreeNodesModel>
+    <SubTree ID="subtree_scan_odd_261127">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="subtree_scan_odd_261127">
+    <Sequence>
+      <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.6" timeout="" pos_check="true" planner_id="PTP"/>
+      <MoveJointEx pt_id="9" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" timeout="" pos_check="true" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.3" velocity="0.5" effort="1.0"/>
+      <Wait msec="100"/>
+      <Parallel success_threshold="2" failure_threshold="1">
+        <MoveJoints joints="waist_pitch_joint" positions="-0.35" arm_group="waist" velocity_scaling="1.0" acc="0.5" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+      </Parallel>
+      <MoveJointEx pt_id="2" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="true" planner_id="PTP"/>
+      <MoveJointEx pt_id="4" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="true" planner_id="PTP"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

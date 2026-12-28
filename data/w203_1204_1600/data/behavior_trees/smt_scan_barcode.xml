@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_scan_barcode">
+    <include path="smt_workflow.xml"/>
+    <include path="smt_move_to_tranfer_area.xml"/>
+    <include path="smt_pick_reel.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_scan_barcode">
+      <input_port name="scan_barcode_recv"></input_port>
+      <input_port name="scan_barcode_resp"></input_port>
+      <input_port name="scan_barcode_task_id"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_scan_barcode">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;NavMoveRelative x=&#34;-0.30&#34; y=&#34;0.0&#34; theta=&#34;0.0&#34; wait_time=&#34;0&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <Recv target="/ex/scan_barcode" timeout="3600" response="{scan_barcode_recv}"/>
+      <JsonGetString json="{scan_barcode_recv}" path="/task_id" required="true" default="" value="{scan_barcode_task_id}"/>
+      <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <!-- BT_EDITOR_HIDDEN
+        <Wait msec="3000" __editor_hidden="true"/>
+      -->
+      <NavMoveRelative x="-0.30" y="0.0" theta="0.0" wait_time="0"/>
+      <!-- BT_EDITOR_HIDDEN
+        <NavMove id="10003" wait_time="10000" __editor_hidden="true"/>
+      -->
+      <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <SubTreePlus ID="subtree_scan_261107" barcode="{barcode}"/>
+      <SetBlackboard output_key="scan_ok" value="true"/>
+      <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{scan_barcode_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;barcode&#34;,&#34;input_port&#34;:&#34;{barcode}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;scan_ok&#34;,&#34;input_port&#34;:&#34;{scan_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{scan_barcode_resp}"/>
+      <Send target="/fx/scan_barcode" request="{scan_barcode_resp}"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

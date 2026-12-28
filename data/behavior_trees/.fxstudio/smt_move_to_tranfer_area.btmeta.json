@@ -2,7 +2,13 @@
   "format": "fxstudio-bt-editor",
   "version": 3,
   "treeId": "smt_move_to_tranfer_area",
-  "hiddenBranches": [],
+  "hiddenBranches": [
+    {
+      "parentPath": [],
+      "order": 1,
+      "xml": "<NavMove id=\"11162\" wait_time=\"10000\" __editor_hidden=\"true\" __editor_uuid=\"node-1797655028897-jq8pazbfikt\"/>"
+    }
+  ],
   "nodes": [
     {
       "path": [],
@@ -52,14 +58,14 @@
       "path": [
         1
       ],
-      "uuid": "node-1797655028897-jq8pazbfikt",
+      "uuid": "node-1798431039624-nwfgnfsakc",
       "type": "NavMove"
     },
     {
       "path": [
         2
       ],
-      "uuid": "node-1797505351395-136jc0qi5vwg",
+      "uuid": "node-1798431039624-gfa1mm8kkv",
       "type": "Sequence"
     },
     {
@@ -67,7 +73,7 @@
         2,
         0
       ],
-      "uuid": "node-1797505351395-3z1wbusrof1",
+      "uuid": "node-1798431039624-3nf2kq0w03r",
       "type": "SetBlackboard"
     },
     {
@@ -75,7 +81,7 @@
         2,
         1
       ],
-      "uuid": "node-1797505351395-mc9vrszwo2h",
+      "uuid": "node-1798431039624-6nq8mqx89mc",
       "type": "JsonBuild"
     },
     {
@@ -83,7 +89,7 @@
         2,
         2
       ],
-      "uuid": "node-1797505351395-4vw0er8kugu",
+      "uuid": "node-1798431039624-7coxsycorh9",
       "type": "Send"
     }
   ],

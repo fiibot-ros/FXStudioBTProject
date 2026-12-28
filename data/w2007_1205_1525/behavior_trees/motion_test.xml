@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="motion_test">
+  <TreeNodesModel>
+    <SubTree ID="motion_test">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="motion_test">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;MoveBaseToPose target_x=&#34;-2.33&#34; target_y=&#34;-3.931&#34; target_theta=&#34;0.0286233997&#34; position_tolerance=&#34;0.005&#34; angle_tolerance=&#34;0.0087&#34; minimum_translation=&#34;0.001&#34; minimum_rotation=&#34;0.0005&#34; max_retry=&#34;10&#34; action_timeout=&#34;10&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <MoveBaseToPose target_x="-2.346" target_y="-3.171" target_theta="0.0003490659" position_tolerance="0.005" angle_tolerance="0.0087" minimum_translation="0.0005" minimum_rotation="0.0005" max_retry="10" action_timeout="10"/>
+      <!-- BT_EDITOR_HIDDEN
+        <MoveBaseToPose target_x="-2.323" target_y="-3.53" target_theta="-0.0015707963" position_tolerance="0.005" angle_tolerance="0.0087" minimum_translation="0.001" minimum_rotation="0.0005" max_retry="10" action_timeout="10" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <MoveBaseToPose target_x="-2.33" target_y="-3.931" target_theta="0.0286233997" position_tolerance="0.005" angle_tolerance="0.0087" minimum_translation="0.001" minimum_rotation="0.0005" max_retry="10" action_timeout="10" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <MoveBaseToPose target_x="-2.296" target_y="-4.326" target_theta="0.0174532925" position_tolerance="0.005" angle_tolerance="0.0087" minimum_translation="0.001" minimum_rotation="0.0005" max_retry="10" action_timeout="10" __editor_hidden="true"/>
+      -->
+    </Sequence>
+  </BehaviorTree>
+</root>

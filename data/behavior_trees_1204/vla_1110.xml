@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="vla_1110">
+  <TreeNodesModel>
+    <SubTree ID="vla_1110">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="vla_1110">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;vlaExecute policy_host=&#34;127.0.0.1&#34; policy_port=&#34;5555&#34; instruction=&#34;pick the reel from the slot corresponding to the blue light&#34; open_loop_horizon=&#34;10&#34; stage_confidence_threshold=&#34;0.9&#34; stage_confirmation_frames=&#34;2&#34; policy_api_token=&#34;&#34; results_dir=&#34;&#34; max_timesteps=&#34;15000000&#34; mode=&#34;non-fusion&#34; buffer_horizon=&#34;3&#34; fusion_horizon=&#34;3&#34; debug=&#34;false&#34; verbose_log=&#34;false&#34; initial_stage=&#34;0&#34; stage_max=&#34;5&#34; stage_reset_delay=&#34;10.0&#34; command_route=&#34;controller&#34; timeout=&#34;60.0&#34; arm_mode=&#34;right&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <GripperCmd side="right_hand" positions="0.015, 0.015" wait_time="0.1"/>
+      <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="121" yaml_file="points_1014.yaml" velocity_scaling="1" acc="points_1014.yaml" planner_id="PTP" timeout="" pos_check=""/>
+      <Wait msec="1000"/>
+      <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="121" yaml_file="points_1014.yaml" velocity_scaling="1" acc="points_1014.yaml" planner_id="PTP" timeout="" pos_check=""/>
+      <vlaExecute policy_host="127.0.0.1" policy_port="5555" instruction="pick the reel from the slot corresponding to the blue light" open_loop_horizon="10" stage_confidence_threshold="0.9" stage_confirmation_frames="2" policy_api_token="" results_dir="" max_timesteps="15000000" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_reset_delay="10.0" command_route="controller" timeout="60.0" arm_mode="right"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

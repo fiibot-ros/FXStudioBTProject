@@ -25,8 +25,6 @@
       <DataTransform input="{slot_id}" output="{slot_id_str}" target_type="string"/>
       <SubTreePlus ID="inbound_put_to_buffer_even" slot_id_str="{slot_id_str}"/>
       <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="1"/>
-      <DataTransform input="{barcode}" target_type="int" output="{barcode_int}"/>
-      <SetSlotSerialNumber storage_name="buffer" row="{slot_row}" col="{slot_col}" serial_number="{barcode_int}"/>
       <PrintStorage storage_name="buffer"/>
       <Sequence>
         <SetBlackboard output_key="buffer_put_ok" value="true"/>

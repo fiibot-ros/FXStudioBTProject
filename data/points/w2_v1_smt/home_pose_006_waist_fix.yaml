@@ -31,7 +31,7 @@ points:
   - waist_pitch_joint
   - waist_yaw_joint
   joint_positions:
-  - 0.8207969970703125
+  - 0.7983
   - -0.08722916169969855
   - 0.0
   ee_pose: null
@@ -43,7 +43,7 @@ points:
   - waist_pitch_joint
   - waist_yaw_joint
   joint_positions:
-  - 0.5747969970703125
+  - 0.5488
   - -0.08722916169969855
   - 0.0
   ee_pose: null
@@ -55,7 +55,7 @@ points:
   - waist_pitch_joint
   - waist_yaw_joint
   joint_positions:
-  - 0.3287969970703125
+  - 0.2992
   - -0.08722916169969855
   - 0.0
   ee_pose: null
@@ -67,7 +67,7 @@ points:
   - waist_pitch_joint
   - waist_yaw_joint
   joint_positions:
-  - 0.08279699707031252
+  - 0.0497
   - -0.08722916169969855
   - 0.0
   ee_pose: null

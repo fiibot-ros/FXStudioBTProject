@@ -1,0 +1,209 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "smt_scan_barcode",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "bdde2e39-4e43-496b-bfcf-ec106247f3a3",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "fe7a688d-f03c-4de0-ab7a-6e9fb5fe601b",
+      "type": "Sequence",
+      "comment": "通訊"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "430a4818-919f-44b1-a61f-2dca8ccfcf23",
+      "type": "Recv"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "08dd27e9-0456-4a37-9c32-d6a02852832b",
+      "type": "JsonGetString"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "6df7827b-d41a-4bea-9197-610780e576d4",
+      "type": "DualArmImpedanceConfigCmd"
+    },
+    {
+      "path": [
+        2
+      ],
+      "uuid": "d1f11984-b041-496f-a2d1-57eefe3608c0",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        2,
+        0
+      ],
+      "uuid": "b60d8e38-fa55-4210-8707-2943c57ca3c6",
+      "type": "NavMoveRelative"
+    },
+    {
+      "path": [
+        2,
+        1
+      ],
+      "uuid": "f38322eb-d739-403b-92e0-50645f161e8b",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "uuid": "88ad92b6-d5e4-4ddd-af5e-5d8f98ec3a98",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        2,
+        1,
+        1
+      ],
+      "uuid": "728bd193-5bb4-4195-9e44-9c08b72a013b",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        3
+      ],
+      "uuid": "9b34cfb5-41c2-46e2-bcbe-dd8db9503bbd",
+      "type": "CountSlotsByState"
+    },
+    {
+      "path": [
+        4
+      ],
+      "uuid": "7ba75623-5518-4c6a-a2ac-9a1884168de8",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        5
+      ],
+      "uuid": "c39216af-7c85-4ad9-be61-401ad11081e3",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        6
+      ],
+      "uuid": "ef7a5035-91ef-4fa0-98dd-1e2e96e38496",
+      "type": "Arithmetic"
+    },
+    {
+      "path": [
+        7
+      ],
+      "uuid": "2d117cc9-3e0a-42f6-a667-7079864f8990",
+      "type": "DataTransform"
+    },
+    {
+      "path": [
+        8
+      ],
+      "uuid": "6442f563-b098-4e27-ba31-608a7ca987c8",
+      "type": "IfThenElse"
+    },
+    {
+      "path": [
+        8,
+        0
+      ],
+      "uuid": "6672f6c2-fff2-4f8c-9bd6-1da436e51774",
+      "type": "StrCompare"
+    },
+    {
+      "path": [
+        8,
+        1
+      ],
+      "uuid": "b5720786-f1d0-4a10-879d-2862f4b64490",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        8,
+        1,
+        0
+      ],
+      "uuid": "b7c473ba-b141-47b7-a9a0-7d837ef78202",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        8,
+        2
+      ],
+      "uuid": "946a39c6-08d1-40ce-8008-dda1c825e5b9",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        8,
+        2,
+        0
+      ],
+      "uuid": "3ae73001-5d15-4bdd-882a-bd1af68d6f9d",
+      "type": "SubTreePlus"
+    },
+    {
+      "path": [
+        9
+      ],
+      "uuid": "96bd476e-9eac-4725-84b9-4b8d032ca4e7",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        10
+      ],
+      "uuid": "98eeec35-2696-484c-9e4f-82e09955cea8",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        10,
+        0
+      ],
+      "uuid": "9d90acb6-659d-4909-913f-959ec9f4659e",
+      "type": "SetBlackboard"
+    },
+    {
+      "path": [
+        10,
+        1
+      ],
+      "uuid": "f64284e6-2577-48fd-b3bc-b7ba8a9275a1",
+      "type": "JsonBuild"
+    },
+    {
+      "path": [
+        10,
+        2
+      ],
+      "uuid": "2391f29d-1107-4eb7-9047-4a4167e5a94d",
+      "type": "Send"
+    }
+  ],
+  "source": "smt_scan_barcode.xml",
+  "sourceDigest": "sha256:286f50bec93d471e0b0814814cf3bb58df7b1fa5dd59102f912663dcebcc3784"
+}

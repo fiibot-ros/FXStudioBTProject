@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="test_1113">
+    <include path="subtree_scan_261107.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="test_1113">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="test_1113">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;MoveJointEx pt_id=&#34;5&#34; yaml_file=&#34;points_1014.yaml&#34; velocity_scaling=&#34;1&#34; acc=&#34;0.1&#34; timeout=&#34;&#34; pos_check=&#34;&#34; planner_id=&#34;PTP&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <NavMove id="10009" wait_time="10000"/>
+      <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <!-- BT_EDITOR_HIDDEN
+        <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true" __editor_hidden="true"/>
+      -->
+      <Sequence>  <!-- BT_EDITOR_HIDDEN
+          &#38;#38;#38;#38;#38;#38;#38;#38;#38;#60;NavMove id=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;10003&#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; wait_time=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;10000&#38;#38;#38;#38;#38;#38;#38;#38;#38;#34; __editor_hidden=&#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;true&#38;#38;#38;#38;#38;#38;#38;#38;#38;#34;/&#38;#38;#38;#38;#38;#38;#38;#38;#38;#62; -->
+        <Wait msec="1000"/>
+        <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+        <GripperCmd side="right_hand" positions=" 0.01525,  0.01525" wait_time="0.1"/>
+        <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.39679,-0.0872,-0.0" arm_group="waist" velocity_scaling="0.9" acc="0.2" timeout="" pos_check="true"/>
+        <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.330" arm_group="head" velocity_scaling="0.9" acc="0.05" timeout="" pos_check="true"/>
+        <MoveJointEx pt_id="125" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" planner_id="PTP" timeout="" pos_check="true"/>
+        <Wait msec="1000"/>
+        <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+        <MoveJointEx pt_id="125" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" planner_id="PTP" timeout="" pos_check="false"/>
+        <Wait msec="5000"/>
+        <NavMove id="10008" wait_time="10000"/>
+        <vlaExecute policy_host="127.0.0.1" policy_port="5555" instruction="pick the reel from the slot corresponding to the blue light" open_loop_horizon="10" stage_confidence_threshold="0.9" stage_confirmation_frames="2" policy_api_token="" results_dir="" max_timesteps="15000000" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_reset_delay="10.0" command_route="controller" timeout="60.0" arm_mode="right"/>
+        <Wait msec="1000"/>
+        <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+        <NavMove id="10009" wait_time="10000"/>
+        <Wait msec="5000"/>
+      </Sequence>
+      <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <SubTreePlus ID="subtree_scan_261107" SN="{SN}"/>
+      <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.8,0.0,0.0" arm_group="waist" velocity_scaling="0.9" acc="0.3" timeout="" pos_check="true"/>
+      <MoveJointContinueEx point_ids="16,17,18,19,37" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="31" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointEx pt_id="32" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="LIN"/>
+      <GripperCmd side="right_hand" positions="0.00, 0.00" wait_time="0.5"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="31" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.05" timeout="" pos_check="" planner_id="LIN"/>
+      <MoveJointContinueEx point_ids="37,19,18,17,16,5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true"/>
+      <!-- BT_EDITOR_HIDDEN
+        <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP" __editor_hidden="true"/>
+      -->
+      <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check=""/>
+      <NavMove id="10011" wait_time="10000"/>
+      <MoveJointContinueEx point_ids="16,17,18,19,37" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="31" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.05" timeout="" pos_check="" planner_id="LIN"/>
+      <MoveJointEx pt_id="33" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5"/>
+      <Wait msec="1000"/>
+      <MoveJointEx pt_id="31" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <MoveJointContinueEx point_ids="37,19,18,17,16,5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="true"/>
+      <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.44779,-0.0872,-0.0" arm_group="waist" velocity_scaling="0.9" acc="0.2" timeout="" pos_check="true"/>
+      <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.330" arm_group="head" velocity_scaling="0.9" acc="0.05" timeout="" pos_check="true"/>
+      <MoveJointEx pt_id="127" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <Wait msec="2000"/>
+      <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+      <Wait msec="2000"/>
+      <MoveJointEx pt_id="127" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+      <NavMove id="10010" wait_time="10000"/>
+      <vlaExecute policy_host="127.0.0.1" policy_port="5556" policy_api_token="" instruction="put the white plate into the slot above the blue light" results_dir="" max_timesteps="15000000" open_loop_horizon="10" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_confidence_threshold="0.9" stage_confirmation_frames="2" stage_reset_delay="10.0" arm_mode="right" command_route="controller" timeout="60.0"/>
+      <NavMove id="10011" wait_time="10000"/>
+      <NavMove id="10009" wait_time="10000"/>
+      <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

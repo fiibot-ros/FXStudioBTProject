@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="get_sub_order_info">
+    <include path="calulate_slot.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="get_sub_order_info">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="get_sub_order_info">
+    <Sequence>
+      <Recv target="/ex/selected_sub_order_info" timeout="3600.0" response="{selected_sub_order_info_recv}"/>
+      <JsonGetString json="{selected_sub_order_info_recv}" path="/task_id" required="true" default="" value="{task_id}"/>
+      <JsonGetString json="{selected_sub_order_info_recv}" path="/order_type" required="true" default="" value="{order_type}"/>
+      <JsonGetInt json="{selected_sub_order_info_recv}" path="/reel_count" required="true" default="0" value="{reel_count}"/>
+      <SetBlackboard output_key="selected_sub_order_info_result" value="done"/>
+      <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;result&#34;,&#34;input_port&#34;:&#34;{selected_sub_order_info_result}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{selected_sub_order_info_resp}"/>
+      <Send target="/fx/selected_sub_order_info" request="{selected_sub_order_info_resp}"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

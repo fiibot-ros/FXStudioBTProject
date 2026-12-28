@@ -1,0 +1,61 @@
+{
+  "format": "fxstudio-bt-editor",
+  "version": 3,
+  "treeId": "test1",
+  "hiddenBranches": [],
+  "nodes": [
+    {
+      "path": [],
+      "uuid": "node-1798011167744-qdl3ay60ltb",
+      "type": "Sequence"
+    },
+    {
+      "path": [
+        0
+      ],
+      "uuid": "node-1798011123156-tdathh1o8gf",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        0,
+        0
+      ],
+      "uuid": "node-1798011123156-9lze9br2omg",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        0,
+        1
+      ],
+      "uuid": "node-1798011123156-gdf2ksvhltk",
+      "type": "MoveJointEx"
+    },
+    {
+      "path": [
+        1
+      ],
+      "uuid": "node-1798011159544-mv18l7pd1ge",
+      "type": "Parallel"
+    },
+    {
+      "path": [
+        1,
+        0
+      ],
+      "uuid": "node-1798011159544-nh0axn3v8qd",
+      "type": "MoveJoints"
+    },
+    {
+      "path": [
+        1,
+        1
+      ],
+      "uuid": "node-1798011159544-78z7l92fgml",
+      "type": "MoveJointEx"
+    }
+  ],
+  "source": "test1",
+  "sourceDigest": "sha256:7c64f817953042e3c3bd0e1dc88f5a86c4dc3dd138df52ceae61d1289c647f80"
+}

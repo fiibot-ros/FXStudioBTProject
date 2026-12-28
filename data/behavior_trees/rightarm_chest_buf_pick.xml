@@ -14,9 +14,10 @@
         <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="20.0" pos_check="" planner_id="PTP"/>
       </Parallel>
       <MoveJointContinueEx point_ids="286,287,288,289" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="20.0" pos_check="true"/>
-      <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5" velocity="0.5" effort="1.0"/>
+      <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5" velocity="0.5" effort="0.5"/>
       <Wait msec="500"/>
-      <MoveJointContinueEx point_ids="10,5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="20.0" pos_check=""/>
+      <MoveJointEx pt_id="10" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="" planner_id="LIN"/>
+      <MoveJointEx pt_id="5" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.7" timeout="" pos_check="" planner_id="PTP"/>
     </Sequence>
   </BehaviorTree>
 </root>

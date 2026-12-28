@@ -21,7 +21,7 @@
       <DataTransform input="{site_id_front_int}" target_type="string" output="{site_id_front_str}"/>
       <NavMove id="{site_id_front_str}" wait_time="10000"/>
       <IfThenElse>
-        <vlaExecute policy_host="127.0.0.1" policy_port="5555" instruction="pick the reel from the slot corresponding to the blue light" open_loop_horizon="15" stage_confidence_threshold="0.89" stage_confirmation_frames="1" policy_api_token="" results_dir="" max_timesteps="15000000" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_reset_delay="10.0" command_route="controller" timeout="40.0" arm_mode="right" offset="-0.0055"/>
+        <vlaExecute policy_host="127.0.0.1" policy_port="5555" instruction="pick the reel from the slot corresponding to the blue light" open_loop_horizon="15" stage_confidence_threshold="0.89" stage_confirmation_frames="1" policy_api_token="" results_dir="" max_timesteps="15000000" mode="non-fusion" buffer_horizon="3" fusion_horizon="3" debug="false" verbose_log="false" initial_stage="0" stage_max="5" stage_reset_delay="10.0" command_route="controller" timeout="40.0" arm_mode="right" offset="-0.001" dynamic_offset="0" dynamic_nudge="0" debug_mode="1"/>
         <Sequence>
           <SetBlackboard output_key="pick_ok" value="true"/>
           <JsonBuild fields="[{&#34;key&#34;:&#34;task_id&#34;,&#34;input_port&#34;:&#34;{pick_reel_task_id}&#34;,&#34;type&#34;:&#34;string&#34;},{&#34;key&#34;:&#34;pick_ok&#34;,&#34;input_port&#34;:&#34;{pick_ok}&#34;,&#34;type&#34;:&#34;string&#34;}]" json="{pick_reel_resp}"/>

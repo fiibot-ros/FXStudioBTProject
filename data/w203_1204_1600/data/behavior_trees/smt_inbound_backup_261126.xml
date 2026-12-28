@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="smt_inbound_backup_261126">
+    <include path="calulate_slot.xml"/>
+    <include path="subtree_scan_261107.xml"/>
+    <include path="inbound_put_to_buffer.xml"/>
+    <include path="inbound_take_out_buffer.xml"/>
+  <TreeNodesModel>
+    <SubTree ID="smt_inbound_backup_261126">
+      <input_port name="reel_count"></input_port>
+      <input_port name="task_id"></input_port>
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="smt_inbound_backup_261126">
+    <Sequence>  <!-- BT_EDITOR_HIDDEN
+        &#60;SetSlotState storage_name=&#34;buffer&#34; row=&#34;1&#34; col=&#34;3&#34; state=&#34;1&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+      <RemoveStorage storage_name="buffer"/>
+      <AddStorage storage_name="buffer" rows="4" cols="3" state="empty"/>
+      <ClearStorage storage_name="buffer"/>
+      <!-- BT_EDITOR_HIDDEN
+        <SetSlotState storage_name="buffer" row="1" col="1" state="1" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <SetSlotState storage_name="buffer" row="1" col="2" state="1" __editor_hidden="true"/>
+      -->
+      <!-- BT_EDITOR_HIDDEN
+        <SetSlotState storage_name="buffer" row="1" col="3" state="1" __editor_hidden="true"/>
+      -->
+      <PrintStorage storage_name="buffer"/>
+      <SetBlackboard output_key="reel_count" value="12"/>
+      <ForLoop start="1" end="{reel_count}" step="1" counter="{counter}">
+        <Sequence>
+          <Sequence>
+            <SetBlackboard output_key="rack_layer" value="3"/>
+            <Switch5 variable="{rack_layer}" case_1="1" case_2="2" case_3="3" case_4="4" case_5="5">
+              <AlwaysSuccess/>
+              <AlwaysSuccess/>
+              <Sequence>
+                <Wait msec="1000"/>
+                <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+                <GripperCmd side="right_hand" positions=" 0.01525,  0.01525" wait_time="0.1"/>
+                <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.44779,-0.0872,-0.0" arm_group="waist" velocity_scaling="0.9" acc="0.2" timeout="" pos_check="true"/>
+                <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.360" arm_group="head" velocity_scaling="1" acc="0.05" timeout="" pos_check="true"/>
+                <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1.5" acc="0.5" planner_id="PTP" timeout="" pos_check="true"/>
+                <MoveJointEx pt_id="121" yaml_file="points_1014.yaml" velocity_scaling="2" acc="0.5" planner_id="PTP" timeout="" pos_check="true"/>
+                <Wait msec="800"/>
+                <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+                <MoveJointEx pt_id="121" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" planner_id="PTP" timeout="" pos_check="false"/>
+                <Wait msec="4000"/>
+              </Sequence>
+              <AlwaysSuccess/>
+              <AlwaysSuccess/>
+              <AlwaysFailure/>
+            </Switch5>
+          </Sequence>
+          <Sequence>
+            <GripperCmd side="right_hand" positions="0.03, 0.03" wait_time="0.1"/>
+          </Sequence>
+          <Sequence>
+            <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+            <Wait msec="2000"/>
+            <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="0.9" acc="0.2" timeout="" pos_check="" planner_id="PTP"/>
+            <MoveJointEx pt_id="20" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.3" timeout="" pos_check="" planner_id="PTP"/>
+            <SubTreePlus ID="subtree_scan_261107" barcode="{barcode}"/>
+          </Sequence>
+          <Sequence>  <!-- BT_EDITOR_HIDDEN
+              &#60;SetSlotSerialNumber storage_name=&#34;buffer&#34; row=&#34;{slot_row}&#34; col=&#34;{slot_col}&#34; serial_number=&#34;{barcode}&#34; __editor_hidden=&#34;true&#34;/&#62; -->
+            <Sequence>
+              <FindSlotByState storage_name="buffer" state="0" row_direction="forward" col_direction="forward" row="{slot_row}" col="{slot_col}"/>
+              <SubTreePlus ID="calulate_slot" slot_col="{slot_col}" slot_row="{slot_row}" slot_id="{slot_id}"/>
+            </Sequence>
+            <IntToString input="{slot_id}" output="{slot_id_str}"/>
+            <SubTreePlus ID="inbound_put_to_buffer" slot_id_str="{slot_id_str}"/>
+            <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="1"/>
+            <!-- BT_EDITOR_HIDDEN
+              <SetSlotSerialNumber storage_name="buffer" row="{slot_row}" col="{slot_col}" serial_number="{barcode}" __editor_hidden="true"/>
+            -->
+            <PrintStorage storage_name="buffer"/>
+          </Sequence>
+        </Sequence>
+      </ForLoop>
+      <ForLoop start="1" end="{reel_count}" step="1" counter="{counter}">
+        <Sequence>
+          <Sequence>
+            <FindSlotByState storage_name="buffer" state="1" row_direction="forward" col_direction="backward" row="{slot_row}" col="{slot_col}"/>
+            <SubTreePlus ID="calulate_slot" slot_col="{slot_col}" slot_row="{slot_row}" slot_id="{slot_id}"/>
+            <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+            <Wait msec="3000"/>
+          </Sequence>
+          <Sequence>
+            <Sequence>
+              <FindSlotByState storage_name="buffer" state="1" row_direction="forward" col_direction="backward" row="{slot_row}" col="{slot_col}"/>
+              <SubTreePlus ID="calulate_slot" slot_col="{slot_col}" slot_row="{slot_row}" slot_id="{slot_id}"/>
+              <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+            </Sequence>
+            <IntToString input="{slot_id}" output="{slot_id_str}"/>
+            <SubTreePlus ID="inbound_take_out_buffer" slot_id_str="{slot_id_str}"/>
+            <SetSlotState storage_name="buffer" row="{slot_row}" col="{slot_col}" state="0"/>
+            <PrintStorage storage_name="buffer"/>
+            <Sequence>
+              <MoveJoints joints="jack_joint,waist_pitch_joint,waist_yaw_joint" positions="0.39679,-0.0872,-0.0" arm_group="waist" velocity_scaling="0.9" acc="0.2" timeout="" pos_check="true"/>
+              <MoveJoints joints="head_yaw_joint,head_pitch_joint" positions="-0.17,0.330" arm_group="head" velocity_scaling="0.9" acc="0.05" timeout="" pos_check="true"/>
+              <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <MoveJointEx pt_id="123" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <DualArmImpedanceConfigCmd mode="1" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+              <MoveJointEx pt_id="123" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+              <GripperCmd side="right_hand" positions="0.0, 0.0" wait_time="0.1"/>
+              <DualArmImpedanceConfigCmd mode="0" left_joint_stiffness="12,12,12,8,4,4,4" left_joint_damping="1,1,1,1,1,1,1" right_joint_stiffness="12,12,12,8,4,4,4" right_joint_damping="1,1,1,1,1,1,1" left_cartesian_stiffness="2000,2000,2000,100,100,100" left_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" right_cartesian_stiffness="2000,2000,2000,100,100,100" right_cartesian_damping="0.1,0.1,0.1,0.1,0.1,0.1" left_mass="0" right_mass="0" left_com="0,0,0" right_com="0,0,0" wait_time="0.1"/>
+              <MoveJointEx pt_id="122" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.1" timeout="" pos_check="" planner_id="PTP"/>
+            </Sequence>
+          </Sequence>
+        </Sequence>
+      </ForLoop>
+    </Sequence>
+  </BehaviorTree>
+</root>

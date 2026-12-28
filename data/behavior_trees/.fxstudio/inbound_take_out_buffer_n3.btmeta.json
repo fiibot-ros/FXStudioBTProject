@@ -2,7 +2,50 @@
   "format": "fxstudio-bt-editor",
   "version": 3,
   "treeId": "inbound_take_out_buffer_n3",
-  "hiddenBranches": [],
+  "hiddenBranches": [
+    {
+      "parentPath": [
+        1
+      ],
+      "order": 0,
+      "xml": "<MoveJoints joints=\"jack_joint,waist_pitch_joint,waist_yaw_joint\" positions=\"0.6,0.0,0.0\" arm_group=\"waist\" velocity_scaling=\"0.9\" acc=\"0.3\" timeout=\"20.0\" pos_check=\"false\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351810-c0yywkj39wp\"/>"
+    },
+    {
+      "parentPath": [
+        3
+      ],
+      "order": 0,
+      "xml": "<MoveJoints joints=\"jack_joint,waist_pitch_joint,waist_yaw_joint\" positions=\"0.6,0.0,0.0\" arm_group=\"waist\" velocity_scaling=\"0.9\" acc=\"0.3\" timeout=\"20.0\" pos_check=\"true\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351810-j3qvupfjx5\"/>"
+    },
+    {
+      "parentPath": [
+        5
+      ],
+      "order": 0,
+      "xml": "<MoveJoints joints=\"jack_joint,waist_pitch_joint,waist_yaw_joint\" positions=\"0.6,0.0,0.0\" arm_group=\"waist\" velocity_scaling=\"0.9\" acc=\"0.3\" timeout=\"20.0\" pos_check=\"true\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351810-za2hyq187er\"/>"
+    },
+    {
+      "parentPath": [
+        7
+      ],
+      "order": 0,
+      "xml": "<MoveJoints joints=\"jack_joint,waist_pitch_joint,waist_yaw_joint\" positions=\"0.8,0.0,0.0\" arm_group=\"waist\" velocity_scaling=\"0.9\" acc=\"0.3\" timeout=\"20.0\" pos_check=\"false\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351810-z9v0xcvfzdn\"/>"
+    },
+    {
+      "parentPath": [
+        9
+      ],
+      "order": 0,
+      "xml": "<MoveJoints joints=\"jack_joint,waist_pitch_joint,waist_yaw_joint\" positions=\"0.8,0.0,0.0\" arm_group=\"waist\" velocity_scaling=\"0.9\" acc=\"0.3\" timeout=\"20.0\" pos_check=\"false\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351810-4dohrlst2np\"/>"
+    },
+    {
+      "parentPath": [
+        11
+      ],
+      "order": 0,
+      "xml": "<MoveJoints joints=\"jack_joint,waist_pitch_joint,waist_yaw_joint\" positions=\"0.8,-0.0,0.0\" arm_group=\"waist\" velocity_scaling=\"0.9\" acc=\"0.9\" timeout=\"20.0\" pos_check=\"\" __editor_hidden=\"true\" __editor_uuid=\"node-1797505351810-5f5i23ekgt\"/>"
+    }
+  ],
   "nodes": [
     {
       "path": [],
@@ -168,14 +211,6 @@
         1,
         0
       ],
-      "uuid": "node-1797505351810-c0yywkj39wp",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        1,
-        1
-      ],
       "uuid": "node-1797505351810-wovmx4safrp",
       "type": "SubTreePlus"
     },
@@ -338,14 +373,6 @@
         3,
         0
       ],
-      "uuid": "node-1797505351810-j3qvupfjx5",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        3,
-        1
-      ],
       "uuid": "node-1797505351810-817owqdit1r",
       "type": "SubTreePlus"
     },
@@ -507,14 +534,6 @@
       "path": [
         5,
         0
-      ],
-      "uuid": "node-1797505351810-za2hyq187er",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        5,
-        1
       ],
       "uuid": "node-1797505351810-hk2tc8ch4pi",
       "type": "SubTreePlus"
@@ -704,14 +723,6 @@
         7,
         0
       ],
-      "uuid": "node-1797505351810-z9v0xcvfzdn",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        7,
-        1
-      ],
       "uuid": "node-1797505351810-uurvx9wr77p",
       "type": "SubTreePlus"
     },
@@ -897,14 +908,6 @@
       "path": [
         9,
         0
-      ],
-      "uuid": "node-1797505351810-4dohrlst2np",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        9,
-        1
       ],
       "uuid": "node-1797505351810-pjjyn7103d",
       "type": "SubTreePlus"
@@ -1092,14 +1095,6 @@
         11,
         0
       ],
-      "uuid": "node-1797505351810-5f5i23ekgt",
-      "type": "MoveJoints"
-    },
-    {
-      "path": [
-        11,
-        1
-      ],
       "uuid": "node-1797505351810-rtc7d6bvl2f",
       "type": "SubTreePlus"
     },
@@ -1112,5 +1107,5 @@
     }
   ],
   "source": "inbound_take_out_buffer_n3.xml",
-  "sourceDigest": "sha256:a0fd8cf0a7a6bafe5926087ff5890663c0c693969f3cf8f6195787fac9278205"
+  "sourceDigest": "sha256:f9d95548612e9c89be31037711c6c7c72837a44c250b4ccd0461aa48ecfd1996"
 }

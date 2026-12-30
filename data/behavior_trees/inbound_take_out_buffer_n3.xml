@@ -19,7 +19,7 @@
           <GripperCmd side="right_hand" positions="0.01, 0.01" wait_time="0.5" velocity="0.5" effort="1.0"/>
           <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5" velocity="0.5" effort="1.0"/>
         </Parallel>
-        <MoveJointEx pt_id="265" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.05" timeout="20.0" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="265" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" timeout="20.0" pos_check="true" planner_id="PTP"/>
         <GripperCmd side="right_hand" positions="0.03, 0.03" wait_time="0.5" velocity="0.5" effort="1.0"/>
         <GripperCmd side="left_hand" positions="0.03, 0.03" wait_time="0.5" velocity="0.5" effort="1.0"/>
         <Wait msec="500"/>
@@ -67,7 +67,7 @@
           <GripperCmd side="right_hand" positions="0.01, 0.01" wait_time="0.5" velocity="0.5" effort="1.0"/>
           <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5" velocity="0.5" effort="1.0"/>
         </Parallel>
-        <MoveJointEx pt_id="263" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.05" timeout="20.0" pos_check="true" planner_id="PTP"/>
+        <MoveJointEx pt_id="263" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" timeout="20.0" pos_check="true" planner_id="PTP"/>
         <GripperCmd side="right_hand" positions="0.29, 0.29" wait_time="0.5" velocity="0.5" effort="1.0"/>
         <GripperCmd side="left_hand" positions="0.29, 0.29" wait_time="0.5" velocity="0.5" effort="1.0"/>
         <Wait msec="500"/>

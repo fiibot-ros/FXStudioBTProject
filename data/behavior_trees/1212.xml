@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root main_tree_to_execute="1212">
+  <TreeNodesModel>
+    <SubTree ID="1212">
+    </SubTree>
+  </TreeNodesModel>
+  <BehaviorTree ID="1212">
+    <Sequence>
+      <GripperCmd side="right_hand" positions="0.03, 0.03" velocity="0.5" effort="1.0" wait_time="0.1"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

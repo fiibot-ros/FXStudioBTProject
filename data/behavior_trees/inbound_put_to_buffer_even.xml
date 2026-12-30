@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root main_tree_to_execute="inbound_put_to_buffer_even">
   <include path="calulate_slot.xml" />
   <include path="subtree_scan_261107.xml" />
@@ -47,8 +47,8 @@
         <MoveJointEx pt_id="243" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.8" timeout="" pos_check="false" planner_id="PTP" />
         <MoveJointEx pt_id="244" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.2" timeout="" pos_check="true" planner_id="PTP" />
         <Parallel success_threshold="2" failure_threshold="1">
-          <GripperCmd side="right_hand" positions="0.0, 0.0" wait_time="0.5" velocity="0.8" effort="1.0" />
-          <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.5" velocity="0.8" effort="1.0" />
+          <GripperCmd side="right_hand" positions="0.0, 0.0" wait_time="0.1" velocity="0.8" effort="1.0"/>
+          <GripperCmd side="left_hand" positions="0.01, 0.01" wait_time="0.1" velocity="0.8" effort="1.0"/>
         </Parallel>
         <Wait msec="300" />
         <MoveJointEx pt_id="243" yaml_file="points_1014.yaml" velocity_scaling="1" acc="0.5" timeout="" pos_check="false" planner_id="PTP" />
